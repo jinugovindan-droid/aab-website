@@ -669,7 +669,19 @@ function EInvoiceExplainedBody({ onNav }) {
       </blockquote>
 
       <h2 style={H3}>3. What is in scope</h2>
-      <p>The mandate covers <strong>business-to-business (B2B)</strong> and <strong>business-to-government (B2G)</strong> transactions — and it applies to both sides of each transaction: the supplier that issues, and the customer that receives (so a business that only sells to consumers is still in scope for the B2B invoices it receives from suppliers). Business-to-consumer (B2C) invoicing is currently optional. A short list of transactions is excluded — chiefly VAT-exempt or zero-rated financial services, international airline passenger and (transitionally) air-cargo transport, and government transactions in a sovereign capacity that are not in competition with the private sector — so businesses in those sectors should take specific advice. The rules apply across the UAE — including free zone companies — based on annual revenue thresholds, under Ministerial Decisions 243 and 244 of 2025 (as amended in 2026) issued by the Ministry of Finance.</p>
+      <p>The mandate covers <strong>business-to-business (B2B)</strong> and <strong>business-to-government (B2G)</strong> transactions — and it applies to both sides of each transaction: the supplier that issues, and the customer that receives (so a business that only sells to consumers is still in scope for the B2B invoices it receives from suppliers). Business-to-consumer (B2C) invoicing is currently optional. A short list of transactions is excluded. Ministerial Decision No.&nbsp;269 of 2026 (announced 21&nbsp;December&nbsp;2026, in force on publication in the Official Gazette) rewrote the list in Article&nbsp;4(1) of Ministerial Decision 243 of 2025. It now covers:</p>
+      <ul>
+        <li>government transactions in a sovereign capacity that are not in competition with the private sector;</li>
+        <li>international airline passenger transport where an electronic ticket is issued, and the airline’s ancillary passenger services where an Electronic Miscellaneous Document is issued;</li>
+        <li>international air cargo where an airway bill is issued, for 24 months from the date the e-invoicing system becomes effective;</li>
+        <li>VAT-exempt financial services, including those zero-rated under Article&nbsp;42 of the VAT Executive Regulation;</li>
+        <li>transactions between members of the same VAT tax group, for 24 months from 1&nbsp;January&nbsp;2027;</li>
+        <li><strong>new:</strong> the duties a board member performs for that board or its committees, in a government entity or a private company;</li>
+        <li><strong>new:</strong> transactions by an individual who is not a Taxable Person;</li>
+        <li><strong>new:</strong> imports through a VAT-registered import agent (Article&nbsp;50 of the VAT Executive Regulation), with the agent’s related fees, where the customs value is AED&nbsp;1,000 or less and the goods clear customs by 30&nbsp;June&nbsp;2027;</li>
+        <li>any other transaction the Minister determines.</li>
+      </ul>
+      <p>Businesses in those sectors should take specific advice. The rules apply across the UAE — including free zone companies — based on annual revenue thresholds, under Ministerial Decisions 243 and 244 of 2025 (as amended in 2026) issued by the Ministry of Finance.</p>
 
       <h2 style={H3}>4. Why the UAE is doing this</h2>
       <p>Structured e-invoicing gives the tax authority near-real-time visibility of transactions, reduces VAT leakage and fraud, and cuts the manual effort of matching invoices on both sides. For compliant businesses the upside is real: fewer disputes, faster reconciliation, and a clean audit trail that already lines up with what the FTA holds.</p>

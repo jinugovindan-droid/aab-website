@@ -140,7 +140,7 @@
     },
     {
       slug: 'fta-decision-13-supplier-verification',
-      seoTitle: 'FTA Decision 13 of 2026: Supplier Checks Before Input VAT', seoDesc: 'In force since 1 October 2026. Enter two numbers to see which supplier checks apply to a purchase, the three thresholds, and what the Decision leaves open.',
+      seoTitle: 'FTA Decision No. 13 of 2026: Supplier Checks for Input VAT', seoDesc: 'FTA Decision No. 13 of 2026, in force since 1 October: which supplier checks apply before you claim input VAT, the three thresholds, and a free checker.',
       tag: 'VAT', date: '20 Aug 2026', updated: '21 Dec 2026', read: '10 min',
       title: 'Supplier checks before you claim input VAT: what changes on 1 October 2026.',
       author: 'Jinu Kurikesu', reviewer: 'Jinu Govindan', reference: 'FTA Decision No. 13 of 2026; Article 54 bis of Federal Decree-Law No. 8 of 2017 on VAT, as inserted by Federal Decree-Law No. 16 of 2025; Federal Decree-Law No. 28 of 2022 on Tax Procedures',
@@ -206,7 +206,7 @@
       seoTitle: 'UAE E-Invoicing Explained: Peppol 5-Corner Guide', seoDesc: 'Plain-English guide to the UAE’s mandatory B2B and B2G e-invoicing: what actually changes, why, and how the Peppol 5-corner model reshapes invoicing.',
       tag: 'E-Invoicing', date: '17 Nov 2025', read: '7 min',
       title: 'UAE e-invoicing explained: a plain-English guide for businesses.',
-      author: 'CA Kiran Prasad S', reviewer: 'Jinu Govindan', reference: 'Ministerial Decisions 243 and 244 of 2025 (as amended by MD 66 of 2026), UAE Ministry of Finance', updated: '20 Jul 2026',
+      author: 'CA Kiran Prasad S', reviewer: 'Jinu Govindan', reference: 'Ministerial Decisions 243 and 244 of 2025 (as amended by MD 66 of 2026 and MD 269 of 2026), UAE Ministry of Finance', updated: '21 Dec 2026',
       excerpt: 'The UAE is moving to mandatory structured e-invoicing for B2B and B2G transactions. What that actually means, why it is happening, and how the OpenPeppol 5-corner model changes the way you issue an invoice.',
       published: true,
     },
@@ -438,8 +438,8 @@
       description: 'Project feasibility studies in the UAE — financial modelling, sensitivity and scenario analysis, and a clear pre-investment recommendation for new ventures.',
     },
     'service-strategic-advisory': {
-      title: 'Strategic Financial Advisory Dubai — Board-Level Support',
-      description: 'Board-level financial advisory in the UAE — accounting policy selection, complex transactions, restructuring and defensible Board-grade positions.',
+      title: 'Accounting Policy & Strategic Advisory UAE — Board-Level',
+      description: 'Accounting policy advisory and strategic financial advice for UAE boards — policy selection, complex transactions, restructuring and defensible positions.',
     },
     'service-ct-filing': {
       title: 'Corporate Tax Return Filing UAE — Deadline & EmaraTax',
