@@ -10,7 +10,7 @@ function IndustriesPage({ onNav }) {
     d: 'Statutory filings, regulatory submissions and Auditor General queries. We work to public-sector procurement standards and clearance protocols.',
     tags: ['Statutory', 'Procurement', 'Performance audit'],
     cases: ['Federal entity · 18-month statutory remediation', 'Emirate authority · annual statutory'],
-    note: { slug: 'fta-decision-15-corporate-tax-exemption', label: 'Government-owned companies: Corporate Tax exemption catch-up by 31 October 2026 →' } },
+    note: { slug: 'fta-decision-15-corporate-tax-exemption', label: 'Government-owned companies: Corporate Tax exemption now 90 business days after year-end →' } },
   { id: 'ent', n: '02', t: 'Large enterprises',
     d: 'Group consolidations, Corporate Tax compliance and M&A advisory. Custom controls per legal entity, with intercompany elimination logs.',
     tags: ['Consolidation', 'CT', 'M&A', 'Group reporting'],
@@ -152,6 +152,9 @@ function AboutPage({ onNav }) {
   { name: 'Jinu Kurikesu', role: 'Audit Manager', bio: 'CMA. Finance professional with 8+ years heading Accounts, Finance and Corporate divisions. Expert in Construction, Manufacturing, Retail and Trading industries.' },
   { name: 'CA Kiran Prasad S', role: 'Accounts, Audit & Taxation Manager', bio: 'B.Com · ACA. 10+ years across accounting, auditing and taxation. 3 years Big 4 experience at KPMG in Audit (Wealth and Asset Management) — disciplined risk and controls focus.' },
   { name: 'Ratheesh Manoharan', role: 'Manager · IT Operations', bio: 'ITIL V3 Certified Professional. IT Service Delivery Management, Quality Assurance, Design and Implementations.' }];
+  // Founded 2017: the count moves on by itself each January.
+  const years = new Date().getFullYear() - 2017;
+  const yearsWord = ['Nine', 'Ten', 'Eleven', 'Twelve', 'Thirteen', 'Fourteen', 'Fifteen'][years - 9] || String(years);
 
   return (
     <div>
@@ -170,7 +173,7 @@ function AboutPage({ onNav }) {
           </h1>
           <div className="aa-stack-sm" style={{ display: 'grid', gridTemplateColumns: '1.4fr 1fr', gap: 64, marginTop: 48 }}>
             <p style={{ fontSize: 18, color: 'rgba(255,255,255,0.85)', lineHeight: 1.6, margin: 0 }}>
-              Authentic Accounting and Bookkeeping L.L.C was founded in 2017 to do compliance and advisory the way an audit committee would want it done — written down, reviewed twice, archived in full. Nine years on, we deliver a thousand-plus engagements a year against the same control framework that started us.
+              Authentic Accounting and Bookkeeping L.L.C was founded in 2017 to do compliance and advisory the way an audit committee would want it done — written down, reviewed twice, archived in full. {yearsWord} years on, we deliver a thousand-plus engagements a year against the same control framework that started us.
             </p>
             <div style={{ borderTop: '2px solid var(--aa-cyan)', paddingTop: 18 }}>
               <div className="eyebrow" style={{ marginBottom: 12, color: 'var(--aa-cyan-200)' }}>Operating principles</div>
@@ -191,7 +194,7 @@ function AboutPage({ onNav }) {
         <div className="container">
           <div className="section-head">
             <div className="section-head__eyebrow">Trajectory</div>
-            <h2>Nine years, no shortcuts.</h2>
+            <h2>{yearsWord} years, no shortcuts.</h2>
           </div>
           {(() => {
             // TTM engagements per milestone year. Anchors: 2018 = the 70
@@ -706,7 +709,7 @@ function DeadlinesRoadmap() {
         <svg
           viewBox="0 0 720 480"
           role="img"
-          aria-label="Roadmap of the UAE e-invoicing deadlines drawn as a road. The road starts today with a readiness check and ASP shortlist. Stop 1: 30 October 2026, Phase 1 businesses with revenue of 50 million dirhams or more must appoint their Accredited Service Provider. Stop 2: 1 January 2027, Phase 1 goes live for large businesses. Stop 3: 31 March 2027, Phase 2 businesses under 50 million and Phase 3 government entities must appoint their ASP. Stop 4: 1 July 2027, Phase 2 goes live for businesses under 50 million dirhams. Stop 5: 1 October 2027, Phase 3 goes live for government entities, and all mandate phases are live."
+          aria-label="Roadmap of the UAE e-invoicing deadlines drawn as a road. The road starts with a readiness check and ASP shortlist. Stop 1: 30 October 2026, now passed, the date by which Phase 1 businesses with revenue of 50 million dirhams or more had to appoint their Accredited Service Provider. Stop 2: 1 January 2027, Phase 1 goes live for large businesses. Stop 3: 31 March 2027, Phase 2 businesses under 50 million and Phase 3 government entities must appoint their ASP. Stop 4: 1 July 2027, Phase 2 goes live for businesses under 50 million dirhams. Stop 5: 1 October 2027, Phase 3 goes live for government entities, and all mandate phases are live."
           style={{ display: 'block', width: '100%', minWidth: 560, height: 'auto' }}
         >
           {/* Road + centre line */}
@@ -945,78 +948,101 @@ function ChoosingASPBody({ onNav }) {
         <div className="eyebrow eyebrow--charcoal" style={{ marginBottom: 8 }}>In short</div>
         <ul style={{ margin: 0, paddingLeft: 20, display: 'grid', gap: 6, fontSize: 15.5, lineHeight: 1.6 }}>
           <li>You cannot issue a compliant UAE e-invoice on your own. It goes through an <strong>Accredited Service Provider</strong>, which validates it, sends it over Peppol and reports the data to the FTA.</li>
-          <li><strong>Pre-approved is not accredited.</strong> At the Ministry&rsquo;s 12&nbsp;October&nbsp;2026 update, 65 providers were accredited under Article&nbsp;16 and five were pre-approved and under final assessment.</li>
-          <li>Businesses with revenue of AED&nbsp;50&nbsp;million or more must appoint one by <strong>30&nbsp;October&nbsp;2026</strong> and go live on 1&nbsp;January&nbsp;2027. Put the accreditation number in the contract.</li>
+          <li><strong>One stage now: accredited.</strong> Ministerial Decision No.&nbsp;168 of 2026 removed the pre-approval stage from 1&nbsp;October&nbsp;2026. At the Ministry&rsquo;s 21&nbsp;December&nbsp;2026 update, 92 providers were accredited.</li>
+          <li>Businesses with revenue of AED&nbsp;50&nbsp;million or more had to appoint one by <strong>30&nbsp;October&nbsp;2026</strong> and go live on 1&nbsp;January&nbsp;2027; everyone else appoints by 31&nbsp;March&nbsp;2027. Put the accreditation number in the contract.</li>
         </ul>
       </div>
 
       <h2 style={H3}>What an ASP actually does</h2>
       <p>In the 5-corner model, your ASP is the corner that turns your invoice data into a compliant structured document, validates it, transmits it over the Peppol network to your counterparty’s ASP, and reports the required data to the Federal Tax Authority. It sits between your accounting system and the official network — so its reliability becomes your reliability.</p>
 
-      <h2 style={H3}>“Pre-approved” is not “accredited”</h2>
-      <p>Ministerial Decision No. 64 of 2025 defines two distinct stages, and providers routinely blur them in their marketing. <strong>Pre-approval (Article 15)</strong> means the Ministry of Finance has vetted the provider — Peppol credentials, technical conformance testing, trial runs on the FTA platform, signed undertakings — and listed it while it completes accreditation. Under Article 4, a pre-approved provider may already operate — sign clients, onboard them and provide e-invoicing services — but <em>only on condition</em> that it obtains full accreditation within the timeline the Ministry sets; if it does not, it must stop. <strong>Accreditation (Article 16)</strong> is that full grant, made only after complete technical and operational testing. The practical point for you: your go-live must not depend on a provider still stuck at pre-approval.</p>
+      <h2 style={H3}>From two stages to one: Ministerial Decision 168 of 2026</h2>
+      <p>Until 30 September 2026, Ministerial Decision No. 64 of 2025 ran two stages: <strong>pre-approval</strong>, after which a provider could already sign and onboard clients on condition that it went on to be accredited, and full <strong>accreditation</strong>, granted after complete technical and operational testing. Providers blurred the two in their marketing. <strong>Ministerial Decision No. 168 of 2026</strong>, in force from 1 October 2026, repealed MD 64 of 2025 and its amendments and removed the pre-approval stage: a provider must now complete assessment and testing before it is accredited at all. Providers that had been pre-approved had 30 days from 1 October to complete; otherwise their preliminary approval ended. The flexibility that MD 56 of 2026 had added &mdash; building on third-party Peppol products and outsourcing parts of the service &mdash; was kept. The practical point for you is simpler than it was: if a provider is not on the accredited register, it cannot be your ASP.</p>
 
       <div style={{ background: 'var(--aa-surface-off)', border: '1px solid var(--aa-rule)', padding: 24, margin: '28px 0 8px' }}>
         <div className="eyebrow eyebrow--charcoal" style={{ marginBottom: 8 }}>Why your contract should care</div>
         <p style={{ margin: 0, fontSize: 15, color: 'var(--aa-charcoal)', lineHeight: 1.65 }}>
-          The Ministry now publishes an <strong>accredited (Article 16) register</strong>: at its 12 October 2026 update it listed 65 accredited providers, with a further five pre-approved and under final assessment. That changes the contract question rather than removing it. If the provider you are talking to is on the accredited list, ask for its accreditation number and write it into the engagement. If it is on the pre-approved list, make the engagement <strong>accreditation-contingent</strong>: full Article-16 accreditation comfortably before your go-live as a contractual milestone, with exit and migration rights — at no penalty to you — if it is missed. A provider that stalls at the technical stage must be their problem, not yours on go-live morning. Have a lawyer review the engagement terms before you sign.
+          The Ministry publishes the <strong>accredited register</strong> under Article 13 of Ministerial Decision No. 168 of 2026: at its 21 December 2026 update it listed 92 providers, each with an accreditation number. Ask the provider you are talking to for its number, check it against the register, and write it into the engagement &mdash; with exit and migration rights, at no penalty to you, if the provider loses its accreditation. A provider that fails at the technical stage must be their problem, not yours on go-live morning. Have a lawyer review the engagement terms before you sign.
         </p>
         <p style={{ margin: '14px 0 0', fontSize: 15, color: 'var(--aa-charcoal)', lineHeight: 1.65 }}>
-          <strong>Where to check, in practice:</strong> the public register is the MoF’s accredited service providers page at <a href="https://mof.gov.ae/en/about-us/initiatives/einvoicing/einvoicing-accredited-service-providers-asps/" target="_blank" rel="noopener" style={{ color: 'var(--aa-cyan-text)', fontWeight: 600 }}>mof.gov.ae</a>, which carries the accredited list (with each provider’s accreditation number) and, below it, the pre-approved providers still under final assessment. It is dated at the top; check the date before you rely on it.</p>
+          <strong>Where to check, in practice:</strong> the public register is the MoF’s accredited service providers page at <a href="https://mof.gov.ae/en/about-us/initiatives/einvoicing/einvoicing-accredited-service-providers-asps/" target="_blank" rel="noopener" style={{ color: 'var(--aa-cyan-text)', fontWeight: 600 }}>mof.gov.ae</a>, which carries the accredited list with each provider’s accreditation number. It is dated at the top; check the date before you rely on it.</p>
       </div>
 
       <h2 style={H3}>The accredited list, for reference</h2>
-      <p>The Ministry’s register as at its <strong>12 October 2026</strong> update — <strong>65 accredited providers</strong> under Article 16, alphabetical, names as published by the MoF. The Ministry updates the page as providers complete accreditation, so treat this as a snapshot and confirm a provider’s current status and accreditation number on the <a href="https://mof.gov.ae/en/about-us/initiatives/einvoicing/einvoicing-accredited-service-providers-asps/" target="_blank" rel="noopener" style={{ color: 'var(--aa-cyan-text)', fontWeight: 600 }}>MoF page</a> before you sign anything.</p>
+      <p>The Ministry’s register as at its <strong>21 December 2026</strong> update — <strong>92 accredited providers</strong>, alphabetical, names as published by the MoF. The Ministry updates the page as providers are accredited, so treat this as a snapshot and confirm a provider’s current status and accreditation number on the <a href="https://mof.gov.ae/en/about-us/initiatives/einvoicing/einvoicing-accredited-service-providers-asps/" target="_blank" rel="noopener" style={{ color: 'var(--aa-cyan-text)', fontWeight: 600 }}>MoF page</a> before you sign anything.</p>
       <div style={{ border: '1px solid var(--aa-rule)', background: '#fff', padding: '20px 24px', margin: '20px 0 8px' }}>
         <ol style={{ margin: 0, paddingLeft: 22, columns: '2 240px', columnGap: 40, fontSize: 13.5, color: 'var(--aa-charcoal)', lineHeight: 1.9 }}>
           {[
+            'Abcore Technology - L.L.C - S.P.C',
             'Advintek Consulting Services LLC',
+            'Amazon Web Services EMEA SARL (Branch)',
             'Ardentax IT Solutions - FZCO',
+            'Avalara Gulf Technologies LLC',
+            'Azdan Business Analytics',
             'Azentio Software Orion (Middle East) FZ-LLC',
             'BBIT Accqrate Technology FZCO',
             'BDO Digital Solutions FZ-LLC',
             'Bee Aura Tech FZ LLC',
             'Casim L.L.C-FZ',
-            'Citytech Software',
+            'Chaturvedi Software House L.L.C',
+            'Citytech Software DMCC',
             'Cloud Consulting LLC-FZ (DocFlow)',
             'Comarch Middle East FZ LLC',
             'Complyance Electronics L.L.C',
             'Covoro AI – FZCO',
-            'Cygnet Digital IT Solutions L.L.C',
+            'Cygnet Digital IT Solution L.L.C',
             'Dariba Technologies LLC',
             'Data Hub Integrated Solutions Moro LLC',
             'Defmacro Software DMCC (ClearTax)',
             'Deloitte & Touche - M E',
+            'Dofort Biztech L.L.C',
             'DP World Digital GCC FZE',
+            'Ecosio Emea Information Technology Services - FZCO',
             'EDICOM Middle East Services',
+            'ELITE COMPUTER SYSTEMS AND SOFTWARE DESIGNING - L.L.C',
             'EY Consulting LLC',
             'Flick Network L.L.C',
             'Focus Softnet',
+            'Fonoa Gulf Technology Services LLC',
+            'Fyient Line Technology LLC',
             'Fynamics Techno Solutions – FZCO',
+            'Gaambit Global Audit & Advisory Services LLC',
+            'Global Experts of Information Technology Consultants',
+            'GSS Management Consultancy',
+            'GURUSOFT HUB IT SOLUTIONS L.L.C',
             'Hamt Information Technology L.L.C (EVATRA)',
             'Hamwi Computer Software',
             'Infinite IT Solutions FZCO',
+            'Infocus Technologies L.L.C-FZ',
             'Information Dynamics LLC',
             'InvoiceNow biz - F.Z.C',
             'InvoiceQ For Information Technology Limited',
+            'KASA Advisory Services',
             'KGRN Chartered Accountants',
             'KPI Suitetech DMCC',
             'LightIdea Information Technology L.L.C',
             'Mac & Ross Chartered Accountants LLC',
             'Marmin AI Software Design LLC',
+            'MARS IT Solutions L.L.C - FZ',
             'McBitss Technologies CO LLC SOC',
             'Microvista Technologies LLC',
             'Moore JFC Consulting LLC',
             'Namiri Technology Services L.L.C',
             'New Age Software Limited',
+            'Osmena Information Technology L.L.C',
             'Orchida Soft Computer Systems LLC',
             'Oxinus Holding Limited',
             'PACT Software Services LLC',
             'Pagero Gulf FZ-LLC',
+            'Platform ACube Technologies LLC (A-Cube)',
+            'Qvalia Technologies',
             'Ravera EInvoicing Services - FZCO',
+            'Resilience Tax Consultant LLC',
             'RTC Novatech Solutions',
             'SAP Middle East & North Africa LLC',
+            'Samsotech LLC',
             'Skill Quotient Technologies',
+            'SNB Accounting Management & Tax Consultancy LLC',
             'Spendconsole FZ LLC',
             'SunTec (Xelerate) Business Solutions DMCC',
             'Suntech Business Solutions DMCC',
@@ -1026,28 +1052,29 @@ function ChoosingASPBody({ onNav }) {
             'Taxlabs.ai',
             'Techventures Information Technology Services',
             'TronStride FZC',
+            'UHY James Advisory LLC',
             'Unified SSK Information Technology L.L.C',
+            'UTC Information Technology Network Services Co. L.L.C.',
             'VATit Consultant Gulf Ltd',
             'Veutel International FZC LLC',
             'Victorian Fin Technology L.L.C',
             'Vostok Trading LLC',
             'Wafeq FZ-LLC',
+            'Web Masters LLC',
             'Webtel Technologies solutions- FZCO',
+            'Young Global Technologies L.L.C-FZ',
             'Zennovate IT Solutions',
             'Zoho Software Trading LLC',
           ].map((n) => <li key={n}>{n}</li>)}
         </ol>
       </div>
-      <p style={{ fontSize: 14, color: 'var(--aa-charcoal-800)', lineHeight: 1.65, margin: '16px 0 0' }}>
-        <strong>Pre-approved, under final assessment (5):</strong> Avalara Gulf Technologies LLC, Fyient Line Technology LLC, Global Experts of Information Technology Consultants, SNB Accounting Management &amp; Tax Consultancy LLC, UHY James Advisory LLC. These may sign and onboard clients under Article 4 of Ministerial Decision No. 64 of 2025, but are not yet accredited — the contractual milestone above applies.
-      </p>
       <p style={{ fontSize: 13, color: 'var(--aa-steel)', lineHeight: 1.6, margin: '10px 0 0' }}>
-        Source: UAE Ministry of Finance, eInvoicing Accredited Service Providers (last updated 12 October 2026). Since the 17 September update, seven providers have moved from pre-approved to accredited and four have joined the accredited list directly. Listing here is a reference, not an endorsement or recommendation of any provider — suitability depends on your systems, volumes and transaction profile.
+        Source: UAE Ministry of Finance, eInvoicing Accredited Service Providers, as published on 21 December 2026. At the 12 October 2026 update the register showed 65 accredited providers and five pre-approved; all five are now accredited. Listing here is a reference, not an endorsement or recommendation of any provider — suitability depends on your systems, volumes and transaction profile.
       </p>
 
       <h2 style={H3}>Questions to ask before you sign</h2>
       <ul style={{ margin: '8px 0 0', paddingLeft: 20, lineHeight: 1.7 }}>
-        <li><strong>Accreditation status.</strong> Where exactly is the provider on the Ministry of Finance path — pre-approved (Article 15) or fully accredited (Article 16)? Ask to see it confirmed, not implied, and have your contract reflect the answer.</li>
+        <li><strong>Accreditation status.</strong> Is the provider on the Ministry of Finance accredited register, and what is its accreditation number? Ask to see it confirmed, not implied, and have your contract reflect the answer.</li>
         <li><strong>Integration with your system.</strong> Does it have a tested connector for your ERP or accounting software (Tally, Zoho, SAP, Microsoft Dynamics, Oracle, QuickBooks, etc.), or will integration be custom work?</li>
         <li><strong>Coverage.</strong> Can it handle your full transaction profile — credit notes, multi-currency, partial deliveries, high volumes?</li>
         <li><strong>Support and SLAs.</strong> What happens when a transmission fails at month-end? What are the response times and uptime guarantees?</li>
@@ -1060,12 +1087,12 @@ function ChoosingASPBody({ onNav }) {
       </blockquote>
 
       <h2 style={H3}>Already appointed? Before 1 January 2027</h2>
-      <p>For Phase&nbsp;1 businesses &mdash; revenue of AED&nbsp;50&nbsp;million or more &mdash; the appointment is due by 30&nbsp;October and go-live is 1&nbsp;January&nbsp;2027. The weeks in between are where most problems surface:</p>
+      <p>For Phase&nbsp;1 businesses &mdash; revenue of AED&nbsp;50&nbsp;million or more &mdash; the appointment was due by 30&nbsp;October and go-live is 1&nbsp;January&nbsp;2027. The weeks in between are where most problems surface:</p>
       <ul style={{ margin: '8px 0 0', paddingLeft: 20, lineHeight: 1.7 }}>
-        <li><strong>Confirm the status in writing.</strong> Accredited, with its accreditation number on the register, or pre-approved and under final assessment &mdash; and what your contract says happens if accreditation is not completed.</li>
+        <li><strong>Confirm the status in writing.</strong> Accredited, with its accreditation number on the register &mdash; and what your contract says happens if the provider loses its accreditation.</li>
         <li><strong>Map every invoice type you issue.</strong> Tax invoices, credit notes, self-billed and reverse-charge documents, exports and zero-rated supplies, each mapped to the data the system will require.</li>
         <li><strong>Clean your master data.</strong> Customer and supplier TRNs, addresses and identifiers are what most rejections turn on.</li>
-        <li><strong>Test end to end before December.</strong> Issue, receive, reject and correct, using real documents from your own ledger.</li>
+        <li><strong>Test end to end before go-live.</strong> Issue, receive, reject and correct, using real documents from your own ledger.</li>
         <li><strong>Agree who watches the rejections.</strong> Someone has to own the exceptions queue from the first day, not just the provider.</li>
       </ul>
       <p style={{ fontSize: 14, color: 'var(--aa-charcoal-800)', margin: '14px 0 0' }}>We do not sell or resell an e-invoicing platform. Our part is the independent side of the decision: shortlisting providers against your transaction profile, reviewing the contract and testing the set-up.</p>
@@ -2022,12 +2049,12 @@ function SupplierVerificationBody({ onNav }) {
       <p style={LEAD}>FTA Decision No.&nbsp;13 of 2026 was issued on 22&nbsp;July&nbsp;2026, appeared on the Federal Tax Authority&rsquo;s website on 20&nbsp;August, and took effect on <strong>1&nbsp;October&nbsp;2026</strong>. It sets out the checks a business must run on its suppliers, and on individual purchases, before deducting input VAT. No FTA guide has been published alongside it. This note is written from the Authority&rsquo;s own text, and it starts with what the Decision does <em>not</em> do, because that is where the practical answer lies.</p>
 
       <div style={{ borderLeft: '3px solid var(--aa-cyan)', background: 'var(--aa-surface-off)', padding: '16px 20px', margin: '0 0 28px' }}>
-        <div className="eyebrow eyebrow--charcoal" style={{ marginBottom: 8 }}>In force since 1 October 2026 &middot; what to do this month (updated 12 October 2026)</div>
+        <div className="eyebrow eyebrow--charcoal" style={{ marginBottom: 8 }}>In force since 1 October 2026 &middot; what to do now (updated 21 December 2026)</div>
         <ul style={{ margin: 0, paddingLeft: 20, display: 'grid', gap: 6, fontSize: 15.5, lineHeight: 1.6 }}>
           <li><strong>The checks now apply to every purchase you deduct input VAT on.</strong> A supply under AED&nbsp;10,000 can be disregarded unless your rolling 12-month spend with that supplier exceeds AED&nbsp;100,000; above AED&nbsp;375,000 with one supplier, the bank confirmation and the reputation review are added.</li>
           <li><strong>The Article&nbsp;5(4) policy should already exist.</strong> If it does not, write it now and name who implements, reviews and supervises the checks.</li>
           <li><strong>For each new supplier from 1&nbsp;October</strong>, keep the verification evidence with the first invoice, not in a separate folder you will have to rebuild later.</li>
-          <li><strong>Cash.</strong> The Minister&rsquo;s decision setting the cash threshold under Article&nbsp;54(3) of the Executive Regulation had still not been published on 12&nbsp;October&nbsp;2026. Keep tagging cash-settled purchases so the claim above it can be excluded when it is.</li>
+          <li><strong>Cash.</strong> The threshold is now set. Ministerial Decision No.&nbsp;256 of 2026 bars input VAT on a supply paid, or intended to be paid, in cash above AED&nbsp;100,000, with a second threshold of AED&nbsp;1,000,000 for all such supplies in twelve consecutive months, for supplies dated on or after 1&nbsp;January&nbsp;2027. {ilink('cash-payments-input-vat-2027', 'The cash threshold, explained →')}</li>
         </ul>
       </div>
 
@@ -2109,6 +2136,7 @@ function SupplierVerificationBody({ onNav }) {
       <p>Article&nbsp;4 asks you to satisfy yourself that there is a genuine commercial rationale for the transaction; that price and margin are justifiable against the market; that the supply is not outside the supplier&rsquo;s licensed activity; and, where a third party or intermediary is involved, that there is a reasonable commercial explanation for their role. For <strong>goods</strong> it adds authenticity and origin, and the validity of the supplier&rsquo;s ownership or right to dispose. The Decision says what to verify. It sets no documentary standard for how &mdash; so do not accept that a certificate of origin has suddenly become mandatory.</p>
       <p><strong>Payment carries its own condition, in mandatory language.</strong> The consideration &ldquo;shall be paid by electronic means&rdquo;. Cash is not prohibited &mdash; the clause expressly contemplates it &mdash; but a cash payment must rest on a documented commercial reason, be easily verifiable, and fall within &ldquo;the thresholds specified in the applicable Tax legislation&rdquo;. We went looking for that threshold. The word &ldquo;cash&rdquo; does not appear anywhere in the VAT Law itself, and the one mention of it in the Tax Procedures Law is about settling a disputed amount with the Authority &mdash; not a ceiling on what you may pay a supplier. So two of the three conditions are workable today, and the third points at a figure we have not been able to find.</p>
       <p><strong>Update, 11 September 2026.</strong> The threshold now has a home. Cabinet Decision No.&nbsp;149 of 2026, issued on 1&nbsp;September, adds a Clause&nbsp;3 to Article&nbsp;54 of the VAT Executive Regulation, in force from 1&nbsp;October &mdash; the same day as this Decision: input tax may not be recovered on any supply whose value exceeds an amount to be set in a decision of the Minister of Finance, where the consideration is paid <em>or intended to be paid</em> in cash, in accordance with the controls in that decision. The amount itself is still to come; at the date of this update the Minister&rsquo;s decision had not been published. Two things follow. The cash condition above no longer points at nothing &mdash; it points at a ministerial threshold that will also, on its own and without any evasion in the chain, bar the input tax above it. And &ldquo;intended to be paid&rdquo; puts the test at the point of claim, not at settlement. {ilink('vat-executive-regulation-amendments-october-2026', 'Every amendment in Cabinet Decision 149, article by article →')}</p>
+      <p><strong>Update, 21 December 2026.</strong> The figure is published. Ministerial Decision No.&nbsp;256 of 2026, issued on 25&nbsp;November, sets the threshold at <strong>AED&nbsp;100,000</strong> for each supply paid, or intended to be paid, in cash and, without prejudice to that, <strong>AED&nbsp;1,000,000</strong> for all such supplies during twelve consecutive months. It applies to supplies with a date of supply on or after 1&nbsp;January&nbsp;2027. Cash includes any means that does not let the transfer be verified through a licensed financial institution; splitting a supply, or issuing several invoices or making several payments, to stay under the threshold is not permitted; and the Authority can ask for evidence of how a supply was paid. So the third condition of the payment test now has its numbers. {ilink('cash-payments-input-vat-2027', 'Ministerial Decision 256, in full →')}</p>
 
       <h2 style={H3}>The one document that has had to exist since 1 October</h2>
       <p>Article&nbsp;5(4) requires a documented policy for these verification procedures, stating the powers and responsibilities of the persons implementing, reviewing and supervising them, kept with your tax records.</p>
@@ -2139,10 +2167,10 @@ function SupplierVerificationBody({ onNav }) {
         <li><strong>Build the supplier file</strong> for both upper buckets: identification, incorporation, place of business, risk-indicator notes. Add the bank confirmation and the reputation review for the top bucket &mdash; and start the bank letters early, because they run on someone else&rsquo;s turnaround.</li>
         <li><strong>Write the Article&nbsp;5(4) policy</strong> and name who implements, who reviews and who supervises.</li>
         <li><strong>Put the Article&nbsp;4 checks into the purchase-invoice approval workflow.</strong> They run on every invoice, and nobody will do them as a separate monthly exercise.</li>
-        <li><strong>Decide your position on cash payments</strong> now, in writing, while it is a policy choice rather than an audit answer &mdash; and tag cash-settled purchase invoices in the ledger, because from 1&nbsp;October the Executive Regulation bars input tax on cash purchases above a threshold the Minister is to set (Article&nbsp;54(3), added by Cabinet Decision No.&nbsp;149 of 2026).</li>
+        <li><strong>Decide your position on cash payments</strong> now, in writing, while it is a policy choice rather than an audit answer &mdash; and tag cash-settled purchase invoices in the ledger, because the Executive Regulation bars input tax on cash purchases above the Minister&rsquo;s threshold (Article&nbsp;54(3), added by Cabinet Decision No.&nbsp;149 of 2026) &mdash; AED&nbsp;100,000 a supply from 1&nbsp;January&nbsp;2027 under Ministerial Decision No.&nbsp;256 of 2026.</li>
       </ul>
 
-      {artNote('Written on 20 August 2026 from the FTA’s published text of Decision No. 13 of 2026 and the consolidated VAT Law published by the Ministry of Finance (the consolidation of 28 November 2025, which carries Article 54 bis as inserted by Federal Decree-Law No. 16 of 2025). Article 54 bis is quoted from the UAE legislation portal, uaelegislation.gov.ae. Tax Evasion is defined at Article 1 of Federal Decree-Law No. 28 of 2022 on Tax Procedures. The FTA had issued no guidance on this Decision at that date, and we found no published commentary on it. Updated 11 September 2026 for Cabinet Decision No. 149 of 2026, which adds Article 54(3) to the Executive Regulation from 1 October 2026; the Minister’s decision setting the cash threshold had not been published at that date. Checked again on 22 September 2026: the FTA’s page for the Decision still carries the text alone, with no guide or clarification, and the cash threshold is still to be set. The English texts are unofficial translations; the Arabic governs. We will update this page again when the threshold or FTA guidance is published. General information on published law, not advice on your own position.')}
+      {artNote('Written on 20 August 2026 from the FTA’s published text of Decision No. 13 of 2026 and the consolidated VAT Law published by the Ministry of Finance (the consolidation of 28 November 2025, which carries Article 54 bis as inserted by Federal Decree-Law No. 16 of 2025). Article 54 bis is quoted from the UAE legislation portal, uaelegislation.gov.ae. Tax Evasion is defined at Article 1 of Federal Decree-Law No. 28 of 2022 on Tax Procedures. The FTA had issued no guidance on this Decision at that date, and we found no published commentary on it. Updated 11 September 2026 for Cabinet Decision No. 149 of 2026, which adds Article 54(3) to the Executive Regulation from 1 October 2026; the Minister’s decision setting the cash threshold had not been published at that date. Checked again on 22 September 2026: the FTA’s page for the Decision still carries the text alone, with no guide or clarification, and the cash threshold is still to be set. The English texts are unofficial translations; the Arabic governs. Updated 21 December 2026 for Ministerial Decision No. 256 of 2026 (issued 25 November 2026), which sets the cash threshold for supplies dated on or after 1 January 2027. We will update this page again when FTA guidance is published. General information on published law, not advice on your own position.')}
 
       <div style={{ marginTop: 28, borderTop: '1px solid var(--aa-rule)', paddingTop: 20 }}>
         <div className="eyebrow eyebrow--charcoal" style={{ marginBottom: 12 }}>Related</div>
@@ -2324,12 +2352,12 @@ function ERAmendments2026Body({ onNav }) {
 
   return (
     <div className="container" style={ART}>
-      <p style={LEAD}>Cabinet Decision No.&nbsp;149 of 2026 was issued on <strong>1&nbsp;September</strong> and amends the VAT Executive Regulation from <strong>1&nbsp;October&nbsp;2026</strong> &mdash; the same day FTA Decision&nbsp;13 started. It touches twelve points. Most are narrow. Three are not: input VAT on purchases paid in <strong>cash</strong> above a threshold the Minister has yet to set; <strong>staff accommodation</strong> taken out of the rule that keeps input VAT on mandatory employee benefits recoverable; and, from the first tax year beginning after 1&nbsp;October&nbsp;2027, a <strong>partial-exemption ratio</strong> that runs on turnover instead of on input tax. This page goes through every amended article against the Ministry&rsquo;s consolidated text, with the date each one bites.</p>
+      <p style={LEAD}>Cabinet Decision No.&nbsp;149 of 2026 was issued on <strong>1&nbsp;September</strong> and amends the VAT Executive Regulation from <strong>1&nbsp;October&nbsp;2026</strong> &mdash; the same day FTA Decision&nbsp;13 started. It touches twelve points. Most are narrow. Three are not: input VAT on purchases paid in <strong>cash</strong> above a threshold the Minister has since set at AED&nbsp;100,000 a supply, from 1&nbsp;January&nbsp;2027; <strong>staff accommodation</strong> taken out of the rule that keeps input VAT on mandatory employee benefits recoverable; and, from the first tax year beginning after 1&nbsp;October&nbsp;2027, a <strong>partial-exemption ratio</strong> that runs on turnover instead of on input tax. This page goes through every amended article against the Ministry&rsquo;s consolidated text, with the date each one bites.</p>
 
       <div style={{ borderLeft: '3px solid var(--aa-cyan)', background: 'var(--aa-surface-off)', padding: '16px 20px', margin: '0 0 28px' }}>
-        <div className="eyebrow eyebrow--charcoal" style={{ marginBottom: 8 }}>In force since 1 October 2026 &middot; where things stand (updated 12 October 2026)</div>
+        <div className="eyebrow eyebrow--charcoal" style={{ marginBottom: 8 }}>In force since 1 October 2026 &middot; where things stand (updated 21 December 2026)</div>
         <ul style={{ margin: 0, paddingLeft: 20, display: 'grid', gap: 6, fontSize: 15.5, lineHeight: 1.6 }}>
-          <li><strong>Cash.</strong> Article&nbsp;54(3) is in force, but the Minister&rsquo;s decision setting the threshold had still not been published on 12&nbsp;October&nbsp;2026. Keep tagging cash-settled purchases.</li>
+          <li><strong>Cash.</strong> The threshold is set: Ministerial Decision No.&nbsp;256 of 2026 fixes AED&nbsp;100,000 a supply, and AED&nbsp;1,000,000 for all cash-paid supplies in twelve consecutive months, for supplies dated on or after 1&nbsp;January&nbsp;2027. {ilink('cash-payments-input-vat-2027', 'The detail →')}</li>
           <li><strong>Staff accommodation</strong> is outside the exception for mandatory benefits unless a MoHRE decision or directive requires it; housing under a contract or policy now has to meet the accommodation case in FTA Decision&nbsp;17.</li>
           <li><strong>Composite supplies, medical products and the Capital Assets Scheme</strong> rules in the amended Regulation have applied since 1&nbsp;October.</li>
           <li><strong>Partially exempt?</strong> The turnover-based ratio starts with the first tax year commencing after 1&nbsp;October&nbsp;2027. This year&rsquo;s figures are the ones to model it on.</li>
@@ -2347,7 +2375,7 @@ function ERAmendments2026Body({ onNav }) {
             </tr>
           </thead>
           <tbody>
-            <tr><td className="aa-num" style={NUM}><strong>54(3)</strong> new</td><td style={TD}>No input tax recovery on a supply whose value exceeds an amount the Minister will set, where the consideration is paid or intended to be paid in cash</td><td style={NUM}>1 Oct 2026</td></tr>
+            <tr><td className="aa-num" style={NUM}><strong>54(3)</strong> new</td><td style={TD}>No input tax recovery on a supply whose value exceeds the amount set by the Minister, where the consideration is paid or intended to be paid in cash (AED 100,000 a supply, and AED 1,000,000 in twelve months, for supplies from 1 January 2027: Ministerial Decision No. 256 of 2026)</td><td style={NUM}>1 Oct 2026</td></tr>
             <tr><td className="aa-num" style={NUM}><strong>53(1)(c)(1)</strong></td><td style={TD}>Benefits that labour legislation makes mandatory &mdash; now expressly including financial and non-financial free zones &mdash; stay recoverable, <em>except employee accommodation</em>, unless MoHRE decisions or directives make it mandatory</td><td style={NUM}>1 Oct 2026</td></tr>
             <tr><td className="aa-num" style={NUM}><strong>53(1)(c)(2)</strong></td><td style={TD}>Benefits provided under a contract or documented policy stay recoverable &ldquo;in accordance with the cases and conditions specified by the Authority&rdquo; &mdash; now six cases, set by FTA Decision No.&nbsp;17 of 2026</td><td style={NUM}>1 Oct 2026</td></tr>
             <tr><td className="aa-num" style={NUM}><strong>4(6)</strong> new</td><td style={TD}>A supply whose components are interconnected and cannot be separated may not be treated as multiple supplies; it is a single composite supply, taxed as its principal component</td><td style={NUM}>1 Oct 2026</td></tr>
@@ -2369,7 +2397,8 @@ function ERAmendments2026Body({ onNav }) {
         &ldquo;Input Tax may not be recovered on any supply which has a value exceeding the amount specified in a decision issued by the Minister where the consideration is paid or intended to be paid in cash, in accordance with the controls specified in that decision.&rdquo;
       </blockquote>
       <p>Three things in that sentence deserve a slow read. The <strong>amount is not in the Regulation</strong>; it comes in a decision of the Minister of Finance that had not been published when this was written. The block attaches where consideration is paid <strong>&ldquo;or intended to be paid&rdquo;</strong> in cash &mdash; so the test is at the point of claim, not at settlement, and an invoice you plan to settle in cash is caught before a note has changed hands. And the clause is a stand-alone bar on recovery: it does not depend on tax evasion in the chain the way Article&nbsp;54&nbsp;bis does. Decision&nbsp;13 asks you to document a commercial reason for paying cash; from 1&nbsp;October, above the Minister&rsquo;s figure and subject to whatever controls that decision sets, the input tax is simply not recoverable.</p>
-      <p>What this means in practice depends entirely on the figure, so we will not guess at it. The policy decision does not: a business that pays suppliers in cash above small sums needs a written position now, and a way of flagging those invoices in the purchase ledger so that the claim is not made by default.</p>
+      <p><strong>Update, 21 December 2026 &mdash; the figure.</strong> Ministerial Decision No.&nbsp;256 of 2026, issued on 25&nbsp;November, sets the amount at <strong>AED&nbsp;100,000</strong> for each supply and, separately, <strong>AED&nbsp;1,000,000</strong> for all supplies paid, or intended to be paid, in cash during twelve consecutive months. It applies to supplies with a date of supply on or after 1&nbsp;January&nbsp;2027. Its controls define cash by traceability &mdash; any means that does not let the transfer be verified through a licensed financial institution &mdash; forbid splitting a supply or its payment to stay under the figure, and require evidence of the payment method on request. {ilink('cash-payments-input-vat-2027', 'Ministerial Decision 256, explained →')}</p>
+      <p>With the figure known, the practical point is plain: a business that pays suppliers in cash above small sums needs a written position now, and a way of flagging those invoices in the purchase ledger so that the claim is not made by default.</p>
 
       <h2 style={H3}>Staff accommodation</h2>
       <p>Article&nbsp;53 lists the input tax that cannot be recovered. Since 2018, goods and services bought for employees&rsquo; personal benefit have been blocked. The exceptions now number four: where labour law makes providing them mandatory; where a contract or documented policy provides them, from 1&nbsp;October only in the cases and on the conditions the Authority specifies; health insurance within stated limits; and deemed supplies. The first two are rewritten. The first now covers benefits mandatory &ldquo;under the applicable labour legislation in the State or any free zone, including financial and non-financial free zones&rdquo; &mdash; which settles a point for DIFC and ADGM employers &mdash; but it then carves out <strong>accommodation provided by the employer to its employees</strong>, &ldquo;unless the provision of such accommodation is mandatory pursuant to the decisions or directives issued by the Ministry of Human Resources and Emiratisation&rdquo;.</p>
@@ -2419,7 +2448,7 @@ function ERAmendments2026Body({ onNav }) {
 
       <h2 style={H3}>What to do now</h2>
       <ul>
-        <li><strong>Decide your cash position in writing</strong> and tag cash-settled purchase invoices in the ledger, so that when the Minister&rsquo;s figure lands the claim above it is already excluded rather than corrected later.</li>
+        <li><strong>Decide your cash position in writing</strong> and tag cash-settled purchase invoices in the ledger, so that from 1&nbsp;January&nbsp;2027 the claim above AED&nbsp;100,000 a supply, or past AED&nbsp;1,000,000 in twelve months, is excluded rather than corrected later.</li>
         <li><strong>List every case where you recover VAT on staff accommodation</strong>, and for each one establish whether the housing is mandatory under a MoHRE decision or directive, or provided under contract or policy. Only the first keeps the recovery without further conditions from 1&nbsp;October; the second has to meet case&nbsp;3 of FTA Decision&nbsp;17, or case&nbsp;4 where a new employee&rsquo;s temporary housing lasts no longer than 30 days.</li>
         <li><strong>Test the other staff benefits you recover VAT on</strong> &mdash; transport, meals, phones, parking &mdash; against Decision&nbsp;17&rsquo;s cases, and look for any option to take cash instead in offer letters and HR policies.</li>
         <li><strong>Review bundled pricing</strong> for any package whose elements carry different rates, and record why the elements do or do not stand alone.</li>
@@ -2428,7 +2457,7 @@ function ERAmendments2026Body({ onNav }) {
       </ul>
       <p>Our {link('service-vat-filing', 'VAT return filing')} work covers the apportionment calculation and the annual wash-up; the {link('service-vat', 'VAT page')} has the checker for whether you need to be registered at all.</p>
 
-      {artNote('Written on 11 September 2026 from the consolidated English text of Cabinet Decision No. 52 of 2017 and its amendments published by the Ministry of Finance in September 2026, which incorporates Cabinet Decision No. 149 of 2026 (issued 1 September 2026, in force 1 October 2026; the Article 55 apportionment provisions apply from the first tax year commencing after 1 October 2027), and from the Ministry’s announcement of the amendments on 8 September 2026 as reported. The current standard apportionment formula is as set out in the FTA’s VAT Guide on Input Tax Apportionment (VATGIT1). At the date of writing the Minister of Finance’s decision setting the cash-payment threshold had not been published and the FTA had issued no guidance on the amendments. The English text is not an official translation; the Arabic governs. Updated on 28 September 2026 to add FTA Decision No. 17 of 2026, which specifies the cases and conditions under Article 53(1)(c)(2), read in the Authority’s published text; the Minister’s cash-threshold decision had still not been published at that date. We will update this page when it is. General information on published law, not advice on your own position.')}
+      {artNote('Written on 11 September 2026 from the consolidated English text of Cabinet Decision No. 52 of 2017 and its amendments published by the Ministry of Finance in September 2026, which incorporates Cabinet Decision No. 149 of 2026 (issued 1 September 2026, in force 1 October 2026; the Article 55 apportionment provisions apply from the first tax year commencing after 1 October 2027), and from the Ministry’s announcement of the amendments on 8 September 2026 as reported. The current standard apportionment formula is as set out in the FTA’s VAT Guide on Input Tax Apportionment (VATGIT1). At the date of writing the Minister of Finance’s decision setting the cash-payment threshold had not been published and the FTA had issued no guidance on the amendments. The English text is not an official translation; the Arabic governs. Updated on 28 September 2026 to add FTA Decision No. 17 of 2026, which specifies the cases and conditions under Article 53(1)(c)(2), read in the Authority’s published text; the Minister’s cash-threshold decision had still not been published at that date. Updated on 21 December 2026 for Ministerial Decision No. 256 of 2026 (issued 25 November 2026), which sets the threshold for supplies dated on or after 1 January 2027. General information on published law, not advice on your own position.')}
 
       <div style={{ marginTop: 28, borderTop: '1px solid var(--aa-rule)', paddingTop: 20 }}>
         <div className="eyebrow eyebrow--charcoal" style={{ marginBottom: 12 }}>Related</div>
@@ -2459,13 +2488,13 @@ function CTExemptionApplications2026Body({ onNav }) {
 
   return (
     <div className="container" style={ART}>
-      <p style={LEAD}>FTA Decision No.&nbsp;15 of 2026 was issued on <strong>8&nbsp;September</strong> and has applied since <strong>15&nbsp;September&nbsp;2026</strong>. It replaces FTA Decision No.&nbsp;7 of 2023, the procedure every exempt fund, pension scheme and exempt-owned company has followed for three years. The window to apply for exemption is longer &mdash; <strong>90 business days</strong> after the tax period ends, not 60. And there are three catch-up deadlines for periods that have already passed, the nearest of them <strong>31&nbsp;October&nbsp;2026</strong>, for companies wholly owned by a government entity.</p>
+      <p style={LEAD}>FTA Decision No.&nbsp;15 of 2026 was issued on <strong>8&nbsp;September</strong> and has applied since <strong>15&nbsp;September&nbsp;2026</strong>. It replaces FTA Decision No.&nbsp;7 of 2023, the procedure every exempt fund, pension scheme and exempt-owned company has followed for three years. The window to apply for exemption is longer &mdash; <strong>90 business days</strong> after the tax period ends, not 60. And there are three catch-up deadlines for periods that have already passed: <strong>31&nbsp;October&nbsp;2026</strong> for companies wholly owned by a government entity, now closed, and <strong>31&nbsp;December&nbsp;2026</strong> for two more.</p>
 
       <div style={{ borderLeft: '3px solid var(--aa-cyan)', background: 'var(--aa-surface-off)', padding: '16px 20px', margin: '0 0 28px' }}>
-        <div className="eyebrow eyebrow--charcoal" style={{ marginBottom: 8 }}>In force since 15 September 2026 &middot; the dates that remain (updated 12 October 2026)</div>
+        <div className="eyebrow eyebrow--charcoal" style={{ marginBottom: 8 }}>In force since 15 September 2026 &middot; the dates (updated 21 December 2026)</div>
         <ul style={{ margin: 0, paddingLeft: 20, display: 'grid', gap: 6, fontSize: 15.5, lineHeight: 1.6 }}>
-          <li><strong>31&nbsp;October&nbsp;2026</strong> &mdash; last day for a UAE company wholly owned and controlled by a government entity or a government controlled entity to apply for exemption for any tax period that ended before 1&nbsp;January&nbsp;2026 (Art.&nbsp;3(5)).</li>
-          <li><strong>31&nbsp;December&nbsp;2026</strong> &mdash; foreign companies owned by exempt owners that are eligible with retrospective effect (Art.&nbsp;3(2)(a)), and qualifying limited partnerships and their companies for 2025 periods ending on or before 31&nbsp;August&nbsp;2026 (Art.&nbsp;3(3)).</li>
+          <li><strong>31&nbsp;October&nbsp;2026</strong> (passed) &mdash; was the last day for a UAE company wholly owned and controlled by a government entity or a government controlled entity to apply for exemption for any tax period that ended before 1&nbsp;January&nbsp;2026 (Art.&nbsp;3(5)).</li>
+          <li><strong>31&nbsp;December&nbsp;2026</strong> &mdash; the catch-ups still open: foreign companies owned by exempt owners that are eligible with retrospective effect (Art.&nbsp;3(2)(a)), and qualifying limited partnerships and their companies for 2025 periods ending on or before 31&nbsp;August&nbsp;2026 (Art.&nbsp;3(3)).</li>
           <li><strong>Every other application</strong> &mdash; after the tax period ends and within 90 business days of its end (Art.&nbsp;3(1)). Work the date out from the federal holiday list for that year.</li>
         </ul>
       </div>
@@ -2503,7 +2532,7 @@ function CTExemptionApplications2026Body({ onNav }) {
       <p style={{ marginTop: 16, fontSize: 15, color: 'var(--aa-steel-700)' }}>Article numbers are those of each Decision. The English texts are the Authority&rsquo;s unofficial translations; the Arabic governs.</p>
 
       <h2 style={H3}>31 October: government-owned companies</h2>
-      <p>This is the date to act on first. Article&nbsp;3(5) lets a UAE company that is <strong>wholly owned and controlled by a government entity or a government controlled entity</strong> apply for exemption for <strong>any tax period that ended before 1&nbsp;January&nbsp;2026</strong>, provided it met the conditions in that period &mdash; and the application must be in by <strong>31&nbsp;October&nbsp;2026</strong>.</p>
+      <p>This window has now closed. Article&nbsp;3(5) let a UAE company that is <strong>wholly owned and controlled by a government entity or a government controlled entity</strong> apply for exemption for <strong>any tax period that ended before 1&nbsp;January&nbsp;2026</strong>, provided it met the conditions in that period &mdash; and the application must be in by <strong>31&nbsp;October&nbsp;2026</strong>.</p>
       <p>Under the 2023 Decision, a company in that position had 60 business days after each year-end. For a 31&nbsp;December&nbsp;2024 year-end that window closed in the spring of 2025, and for a 2025 year-end it has closed too. The catch-up reopens both, and any period back to the start of Corporate Tax, in one filing window. If approved, the exemption runs from the start of the tax period named in the application (Art.&nbsp;3(6)).</p>
       <p>Two details matter in practice. The clause is written as an exception to the parent-first rule in Article&nbsp;3(4), which makes sense: a government entity does not itself apply for exemption, so there is no parent application to wait for. And the conditions are the ordinary paragraph (h) conditions &mdash; wholly owned and controlled, and doing the owner&rsquo;s work, holding its assets or doing only what is ancillary to it &mdash; tested for each period you name, on the facts of that period.</p>
 
@@ -2533,10 +2562,10 @@ function CTExemptionApplications2026Body({ onNav }) {
       <h2 style={H3}>What the Decision leaves out</h2>
       <p>The 2023 Decision allowed the Authority to ask an exempt person for an annual declaration that it still met the conditions. The new Decision does not repeat that clause. The underlying rule in Article&nbsp;4(5) of the Law has not moved: an exempt person that fails a condition at any time in a tax period ceases to be exempt from the start of that period. The evidence that the conditions held all year is still yours to keep, whether or not anyone asks for it.</p>
 
-      <h2 style={H3}>What to do before 31 October</h2>
+      <h2 style={H3}>What to do now</h2>
       <ul>
-        <li><strong>If your company is wholly owned by a government entity or a government controlled entity</strong>, list every tax period that ended before 1&nbsp;January&nbsp;2026 for which no exemption was granted, test the paragraph (h) conditions for each, and file by 31&nbsp;October.</li>
-        <li><strong>If you are a foreign company owned by an exempt owner, or a qualifying limited partnership</strong>, diarise 31&nbsp;December and start now: for the partnership, a missed first period costs five.</li>
+        <li><strong>If your company is wholly owned by a government entity or a government controlled entity</strong>, the Article&nbsp;3(5) catch-up for periods that ended before 1&nbsp;January&nbsp;2026 closed on 31&nbsp;October; for every later period, apply within the ordinary 90 business days.</li>
+        <li><strong>If you are a foreign company owned by an exempt owner, or a qualifying limited partnership</strong>, the deadline is 31&nbsp;December&nbsp;2026: for the partnership, a missed first period costs five.</li>
         <li><strong>If you run a group under a fund or pension scheme</strong>, file the owner first, then the subsidiaries.</li>
         <li><strong>For every tax period from here on</strong>, the date to diarise is 90 business days after the year-end, worked out from that year&rsquo;s holiday list.</li>
       </ul>
@@ -2612,9 +2641,9 @@ function EmployeeBenefitsInputTax2026Body({ onNav }) {
       <p style={LEAD}>FTA Decision No.&nbsp;17 of 2026 was issued on <strong>9&nbsp;September</strong> and took effect on <strong>1&nbsp;October&nbsp;2026</strong>, the same day as the amended Article&nbsp;53 of the VAT Executive Regulation. From that day, the exception that keeps input VAT on benefits given to staff under a contract or documented policy recoverable applies only &ldquo;in accordance with the cases and conditions specified by the Authority&rdquo;. This Decision is those cases. There are <strong>six</strong>: transport, food and drink for staff living in remote areas, accommodation, up to 30 days&rsquo; housing for new employees, phones and home internet, and parking. Each comes with conditions, and <strong>all</strong> of them must be met. Three of the cases share a test worth checking first: the employee must not be able to take cash instead.</p>
 
       <div style={{ borderLeft: '3px solid var(--aa-cyan)', background: 'var(--aa-surface-off)', padding: '16px 20px', margin: '0 0 28px' }}>
-        <div className="eyebrow eyebrow--charcoal" style={{ marginBottom: 8 }}>In force since 1 October 2026 &middot; what to do this month (updated 12 October 2026)</div>
+        <div className="eyebrow eyebrow--charcoal" style={{ marginBottom: 8 }}>In force since 1 October 2026 &middot; what to keep doing (updated 21 December 2026)</div>
         <ul style={{ margin: 0, paddingLeft: 20, display: 'grid', gap: 6, fontSize: 15.5, lineHeight: 1.6 }}>
-          <li><strong>Supplies from 1&nbsp;October follow the six cases.</strong> A quarterly return for August to October covers both rules, so, on our reading, split the staff-benefit input tax by date of supply before you claim it.</li>
+          <li><strong>Supplies from 1&nbsp;October follow the six cases.</strong> Where a return period straddles 1&nbsp;October, split the staff-benefit input tax by date of supply before you claim it, on our reading; check the returns already filed for those periods.</li>
           <li><strong>Remove any cash alternative</strong> from offer letters and policies where you rely on the transport, food or accommodation case, and record the operational reason for any housing in the contract or policy.</li>
           <li><strong>The phone, internet and parking policies</strong> have to exist, and be working, for the period the claim covers.</li>
         </ul>
@@ -2842,6 +2871,15 @@ function OctoberChangesBody({ onNav }) {
     <div className="container" style={ART}>
       <p style={LEAD}>Four things change for UAE businesses before the end of October 2026, and they arrive within a month of each other. From <strong>1&nbsp;October&nbsp;2026</strong>, FTA Decision&nbsp;13 sets the checks to run on suppliers before input VAT is deducted &mdash; and, from the same day, the VAT Executive Regulation is amended: input VAT is lost on purchases paid in cash above a threshold the Minister is to set, and staff accommodation leaves the exception for mandatory staff benefits unless a MoHRE decision or directive requires it, while FTA Decision&nbsp;17 sets the six cases, accommodation among them, in which staff benefits provided under a contract or policy keep their input VAT. By <strong>30&nbsp;October</strong>, larger businesses must have appointed an e-invoicing service provider. And a new standard for how accounting records are kept has already applied since <strong>30&nbsp;July</strong>. Around them sit the routine Corporate Tax and VAT dates that fall in the same weeks, and a one-off catch-up deadline for companies owned by a government entity. This page puts all of it on one line, in order, with a link to the detail on each.</p>
 
+      <div style={{ borderLeft: '3px solid var(--aa-cyan)', background: 'var(--aa-surface-off)', padding: '16px 20px', margin: '0 0 28px' }}>
+        <div className="eyebrow eyebrow--charcoal" style={{ marginBottom: 8 }}>Update, 21 December 2026 &middot; what has happened since</div>
+        <ul style={{ margin: 0, paddingLeft: 20, display: 'grid', gap: 6, fontSize: 15.5, lineHeight: 1.6 }}>
+          <li><strong>30 October has passed.</strong> A Phase&nbsp;1 business that has not appointed an e-invoicing provider should do so now: under Cabinet Decision No.&nbsp;173 of 2026, which replaced Cabinet Decision No.&nbsp;106 of 2025, the penalty runs for each month it continues. Go-live is still 1&nbsp;January&nbsp;2027. {link('einv-deadline', 'What now →')}</li>
+          <li><strong>The cash threshold is set.</strong> Ministerial Decision No.&nbsp;256 of 2026: AED&nbsp;100,000 a supply, and AED&nbsp;1,000,000 for all cash-paid supplies in twelve consecutive months, for supplies dated on or after 1&nbsp;January&nbsp;2027. {ilink('cash-payments-input-vat-2027', 'The detail →')}</li>
+          <li><strong>The 31 October exemption catch-up has closed.</strong> The two 31&nbsp;December catch-ups in FTA Decision&nbsp;15 remain.</li>
+        </ul>
+      </div>
+
       <OctoberTimeline />
 
       <h2 style={H3}>The dates, in order</h2>
@@ -2963,7 +3001,69 @@ function OctoberChangesBody({ onNav }) {
   );
 }
 
+// ---- Ministerial Decision 256 of 2026: the cash threshold for input VAT ----
+function CashThresholdInputVat2027Body({ onNav }) {
+  const link = (page, label) => (
+    <a href={pathForPage(page)} onClick={(e) => { e.preventDefault(); onNav(page); }}
+      style={{ color: 'var(--aa-cyan-text)', fontWeight: 600, textDecoration: 'none' }}>{label}</a>
+  );
+  const ilink = (slug, label) => (
+    <a href={pathForInsight(slug)} onClick={(e) => { e.preventDefault(); onNav('insight', slug); }}
+      style={{ color: 'var(--aa-cyan-text)', fontWeight: 600, textDecoration: 'none' }}>{label}</a>
+  );
+  return (
+    <div className="container" style={ART}>
+      <p style={LEAD}>Ministerial Decision No.&nbsp;256 of 2026, issued on 25&nbsp;November and announced by the Ministry of Finance on 9&nbsp;December, puts a figure on the cash rule that has sat in the VAT Executive Regulation since 1&nbsp;October. Input VAT is not recoverable on a supply paid, or intended to be paid, in cash above <strong>AED&nbsp;100,000</strong>, and the Decision adds a second threshold of <strong>AED&nbsp;1,000,000</strong> for all such supplies over twelve consecutive months. It applies to supplies with a date of supply on or after <strong>1&nbsp;January&nbsp;2027</strong>.</p>
+
+      <div style={{ borderLeft: '3px solid var(--aa-cyan)', background: 'var(--aa-surface-off)', padding: '16px 20px', margin: '0 0 28px' }}>
+        <div className="eyebrow eyebrow--charcoal" style={{ marginBottom: 8 }}>In short &middot; applies from 1 January 2027</div>
+        <ul style={{ margin: 0, paddingLeft: 20, display: 'grid', gap: 6, fontSize: 15.5, lineHeight: 1.6 }}>
+          <li><strong>AED&nbsp;100,000 for each supply</strong> paid, or intended to be paid, in cash (Art.&nbsp;3(1)).</li>
+          <li><strong>AED&nbsp;1,000,000 for all such supplies</strong> during twelve consecutive months, without prejudice to the first figure (Art.&nbsp;3(2)).</li>
+          <li><strong>Cash is wider than notes and coins:</strong> it includes any means that does not let the transfer be verified through a licensed financial institution (Art.&nbsp;4(1)).</li>
+          <li><strong>No splitting.</strong> Dividing the consideration or the supply, issuing several invoices or making several payments to keep under the threshold is not permitted (Art.&nbsp;4(2)).</li>
+          <li><strong>Keep the evidence</strong> of how each supply was paid: the Authority can ask for it (Art.&nbsp;4(3)).</li>
+        </ul>
+      </div>
+
+      <h2 style={H3}>Where the rule comes from</h2>
+      <p>Cabinet Decision No.&nbsp;149 of 2026 added a Clause&nbsp;3 to Article&nbsp;54 of the VAT Executive Regulation from 1&nbsp;October&nbsp;2026: input tax may not be recovered on any supply whose value exceeds the amount set in a decision of the Minister, where the consideration is paid or intended to be paid in cash, in accordance with the controls in that decision. Until now the amount was missing. This Decision supplies it, and the controls. {ilink('vat-executive-regulation-amendments-october-2026', 'Every amendment in Cabinet Decision 149 →')}</p>
+
+      <h2 style={H3}>Two thresholds</h2>
+      <p>Article&nbsp;3 sets the per-supply figure at AED&nbsp;100,000 and then, &ldquo;without prejudice to Clause&nbsp;1&rdquo;, a figure of AED&nbsp;1,000,000 &ldquo;for all Supplies for which the Consideration is paid, or intended to be paid, in cash during (12) twelve consecutive months&rdquo;. The Decision does not say whether the twelve-month figure is counted supplier by supplier or across everything a business buys, and it does not say which supplies in the period lose recovery once the total is passed. Read literally, it covers all such supplies. Until the Federal Tax Authority publishes guidance, the prudent course is to track cash-paid purchases on a rolling twelve-month total as well as invoice by invoice.</p>
+
+      <h2 style={H3}>What counts as cash</h2>
+      <p>Article&nbsp;4(1) defines a cash payment by what can be traced, not by what changes hands: banknotes, coins, &ldquo;or any other means that does not enable verification of the transfer of Consideration through a licensed financial institution&rdquo;. A bank transfer or a card payment settled through a licensed bank can be verified in that sense. A settlement through a channel no licensed institution records may not be, whatever it is called.</p>
+
+      <h2 style={H3}>Intended to be paid</h2>
+      <p>The rule reaches consideration &ldquo;intended to be paid&rdquo; in cash, so the question is asked when the input tax is claimed, not when the money moves: an invoice you plan to settle in cash is caught before it is paid. It also sits alongside {ilink('fta-decision-13-supplier-verification', 'FTA Decision 13')}, whose payment condition already asks for a documented commercial reason for any cash payment, for the payment to be easily verifiable, and for it to fall within the thresholds in the tax legislation. Those thresholds now exist.</p>
+
+      <h2 style={H3}>What to do before 1 January</h2>
+      <ul>
+        <li><strong>Find the suppliers you pay in cash</strong>, and the amounts over the last twelve months.</li>
+        <li><strong>Move regular cash payments above AED&nbsp;100,000 to bank transfer</strong>, or decide in writing that the input tax on them will not be claimed.</li>
+        <li><strong>Flag cash-paid purchase invoices in the ledger</strong>, so the claim is excluded by default and the twelve-month total can be run at each return.</li>
+        <li><strong>Keep the payment evidence with the invoice</strong> &mdash; the bank reference, or the reason the payment was made in cash.</li>
+      </ul>
+      <p>Our {link('service-vat', 'VAT compliance and filing')} work includes the input-tax review that goes with each return.</p>
+
+      {artNote('Written on 21 December 2026 from the Ministry of Finance’s published English text of Ministerial Decision No. 256 of 2026 (issued 25 November 2026, applying to supplies with a date of supply on or after 1 January 2027), Article 54(3) of Cabinet Decision No. 52 of 2017 as added by Cabinet Decision No. 149 of 2026, and FTA Decision No. 13 of 2026. The FTA had issued no guidance on the Decision at that date. The English text is an unofficial translation; the Arabic governs. General information on published law, not advice on your own position.')}
+
+      <div style={{ marginTop: 28, borderTop: '1px solid var(--aa-rule)', paddingTop: 20 }}>
+        <div className="eyebrow eyebrow--charcoal" style={{ marginBottom: 12 }}>Related</div>
+        <ul style={{ margin: 0, paddingLeft: 0, listStyle: 'none', display: 'grid', gap: 8, fontSize: 15 }}>
+          <li>{ilink('vat-executive-regulation-amendments-october-2026', 'The VAT Executive Regulation changes, article by article →')}</li>
+          <li>{ilink('fta-decision-13-supplier-verification', 'Supplier checks before you claim input VAT →')}</li>
+          <li>{ilink('fta-decision-17-employee-benefits-input-vat', 'Staff benefits and input VAT: the six cases →')}</li>
+          <li>{link('service-vat', 'UAE VAT compliance and filing →')}</li>
+        </ul>
+      </div>
+    </div>
+  );
+}
+
 const INSIGHT_BODIES = {
+  'cash-payments-input-vat-2027': CashThresholdInputVat2027Body,
   'taxp010-free-zone-designated-zone': FreeZoneDesignatedZone2026Body,
   'fta-decision-17-employee-benefits-input-vat': EmployeeBenefitsInputTax2026Body,
   'fta-decision-15-corporate-tax-exemption': CTExemptionApplications2026Body,

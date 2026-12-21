@@ -170,7 +170,7 @@ function HomeHero({ onNav }) {
           position: 'relative', zIndex: 2,
         }}>
           <HeroStat value="1,200+"   label="Engagements delivered" />
-          <HeroStat value="9 yrs"    label="Continuous practice" />
+          <HeroStat value={(new Date().getFullYear() - 2017) + ' yrs'} label="Continuous practice" />
           <HeroStat value="7"        label="Emirates served" />
           <HeroStat value="2 line"   label="Review on every deliverable" last />
         </div>

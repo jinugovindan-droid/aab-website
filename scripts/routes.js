@@ -73,6 +73,16 @@
   // render an honest "in preparation" state so a card never shows the wrong note.
   const INSIGHTS = [
     {
+      slug: 'cash-payments-input-vat-2027',
+      seoTitle: 'Ministerial Decision 256 of 2026: Cash Purchases and Input VAT', seoDesc: 'From 1 January 2027: AED 100,000 a supply and AED 1 million in 12 months. The cash thresholds for input VAT, what counts as cash, and what to do now.',
+      tag: 'VAT', date: '21 Dec 2026', read: '5 min',
+      title: 'Cash-paid purchases and input VAT from 1 January 2027: Ministerial Decision 256 sets the threshold.',
+      author: 'Jinu Kurikesu', reviewer: 'Jinu Govindan', reference: 'Ministerial Decision No. 256 of 2026 on the Financial Threshold and Controls Relating to Disallowance of Input Tax Recovery Where the Consideration is Paid, or Intended to be Paid, in Cash; Article 54(3) of Cabinet Decision No. 52 of 2017 as added by Cabinet Decision No. 149 of 2026; FTA Decision No. 13 of 2026',
+      excerpt: 'Ministerial Decision 256 of 2026 puts a figure on the cash rule in Article 54(3) of the VAT Executive Regulation: no input VAT on a supply paid, or intended to be paid, in cash above AED 100,000, with a second threshold of AED 1,000,000 for all such supplies in 12 consecutive months. It applies to supplies dated on or after 1 January 2027. What counts as cash, the rule against splitting, and what to do before January.',
+      chips: ['AED 100,000', 'AED 1m in 12 months', 'From 1 Jan 2027'],
+      published: true,
+    },
+    {
       slug: 'taxp010-free-zone-designated-zone',
       seoTitle: 'FTA TAXP010: Free Zone vs Designated Zone (CT, VAT, Excise)', seoDesc: 'FTA TAXP010: a VAT designated zone is not automatically a Corporate Tax designated zone. The four zone tests, and what free-zone distributors must check.',
       tag: 'Corporate Tax', date: '12 Oct 2026', read: '6 min',
@@ -85,7 +95,7 @@
     {
       slug: 'fta-decision-17-employee-benefits-input-vat',
       seoTitle: 'FTA Decision 17 of 2026: VAT on Staff Housing & Benefits', seoDesc: 'FTA Decision 17 of 2026: the six cases, from staff housing to phones and parking, in which input VAT on contract or policy benefits stays recoverable.',
-      tag: 'VAT', date: '28 Sep 2026', updated: '12 Oct 2026', read: '7 min',
+      tag: 'VAT', date: '28 Sep 2026', updated: '21 Dec 2026', read: '7 min',
       title: 'Staff benefits and input VAT from 1 October: the six cases in FTA Decision 17 of 2026, and the cash-allowance test.',
       author: 'Jinu Kurikesu', reviewer: 'Jinu Govindan', reference: 'FTA Decision No. 17 of 2026 on the Cases and Conditions for the Recovery of Input Tax Incurred on Employee Expenses; Article 53 of Cabinet Decision No. 52 of 2017, the Executive Regulation of Federal Decree-Law No. 8 of 2017 on VAT, as amended by Cabinet Decision No. 149 of 2026',
       excerpt: 'FTA Decision 17 of 2026, in force from 1 October, sets the cases in which input VAT on benefits given to staff under a contract or documented policy stays recoverable: transport, food and drink for staff living in remote areas, accommodation, up to 30 days’ housing for new employees, phones and home internet, and parking. Every condition in a case must be met. For accommodation other than a new joiner’s stay of up to 30 days, it must be related to the operational requirements of the work rather than part of the employee’s benefits or ordinary compensation, and the employee must not be able to take a cash allowance instead.',
@@ -95,7 +105,7 @@
     {
       slug: 'fta-decision-15-corporate-tax-exemption',
       seoTitle: 'FTA Decision 15 of 2026: Corporate Tax Exemption Deadlines', seoDesc: 'FTA Decision 15 of 2026 replaces the 2023 rules: 90 business days to apply for Corporate Tax exemption, and catch-ups due 31 October and 31 December 2026.',
-      tag: 'Corporate Tax', date: '24 Sep 2026', updated: '12 Oct 2026', read: '8 min',
+      tag: 'Corporate Tax', date: '24 Sep 2026', updated: '21 Dec 2026', read: '8 min',
       title: 'Corporate Tax exemption applications: 90 business days now, and a 31 October catch-up for government-owned companies.',
       author: 'Jinu Kurikesu', reviewer: 'Jinu Govindan', reference: 'FTA Decision No. 15 of 2026 on the Provisions of Exemption from Corporate Tax, repealing FTA Decision No. 7 of 2023; Articles 4 and 51 of Federal Decree-Law No. 47 of 2022; Cabinet Decision No. 34 of 2025; Cabinet Decision No. 55 of 2025; Cabinet Decision No. 1 of 2026',
       excerpt: 'FTA Decision 15 of 2026, in force from 15 September, replaces the 2023 procedure for applying for Corporate Tax exemption. Qualifying investment funds, pension funds, exempt-owned companies and persons exempted by Cabinet decision now have 90 business days after the tax period ends, not 60. Three catch-up deadlines reopen periods already past: 31 October 2026 for companies wholly owned by a government entity, and 31 December 2026 for foreign companies owned by exempt owners and for qualifying limited partnerships.',
@@ -103,17 +113,17 @@
     },
     {
       slug: 'vat-executive-regulation-amendments-october-2026',
-      seoTitle: 'UAE VAT Changes from 1 October 2026: Cabinet Decision 149', seoDesc: 'In force since 1 October 2026: the cash-purchase rule (threshold still to be set), staff housing, composite supplies, and the apportionment change in 2028.',
-      tag: 'VAT', date: '11 Sep 2026', updated: '12 Oct 2026', read: '9 min',
+      seoTitle: 'UAE VAT Changes from 1 October 2026: Cabinet Decision 149', seoDesc: 'In force since 1 October 2026: the cash-purchase rule (AED 100,000 threshold from 2027), staff housing, composite supplies, and the apportionment change in 2028.',
+      tag: 'VAT', date: '11 Sep 2026', updated: '21 Dec 2026', read: '9 min',
       title: 'The VAT Executive Regulation changes on 1 October 2026 — every amended article, and the one that waits until 2028.',
       author: 'Jinu Kurikesu', reviewer: 'Jinu Govindan', reference: 'Cabinet Decision No. 149 of 2026 amending Cabinet Decision No. 52 of 2017, the Executive Regulation of Federal Decree-Law No. 8 of 2017 on VAT (consolidated text published by the Ministry of Finance, September 2026); Article 54 of Federal Decree-Law No. 8 of 2017; FTA VAT Guide on Input Tax Apportionment (VATGIT1); FTA Decision No. 17 of 2026',
-      excerpt: 'Issued on 1 September and in force from 1 October 2026, Cabinet Decision 149 touches twelve points in the VAT Executive Regulation. Most are narrow. Three are not: input VAT lost on purchases paid in cash above a threshold the Minister has yet to set, staff accommodation taken out of the mandatory-benefits exception unless MoHRE mandates it, with housing under a contract or policy now held to FTA Decision 17’s conditions, and — from the first tax year starting after 1 October 2027 — a partial-exemption ratio that runs on turnover instead of input tax. Every article, checked against the Ministry’s text, with a worked example of the 2027 switch.',
+      excerpt: 'Issued on 1 September and in force from 1 October 2026, Cabinet Decision 149 touches twelve points in the VAT Executive Regulation. Most are narrow. Three are not: input VAT lost on purchases paid in cash above a threshold since set at AED 100,000 a supply from 1 January 2027, staff accommodation taken out of the mandatory-benefits exception unless MoHRE mandates it, with housing under a contract or policy now held to FTA Decision 17’s conditions, and — from the first tax year starting after 1 October 2027 — a partial-exemption ratio that runs on turnover instead of input tax. Every article, checked against the Ministry’s text, with a worked example of the 2027 switch.',
       published: true,
     },
     {
       slug: 'uae-tax-changes-october-2026',
       seoTitle: 'UAE Tax & Reporting Changes October 2026: Every Deadline', seoDesc: 'Decisions 13 and 17 and the amended VAT Regulation from 1 October, the 30 October e-invoicing deadline, Decision 4 records rules, CT and VAT dates.',
-      tag: 'Compliance', date: '6 Sep 2026', updated: '28 Sep 2026', read: '7 min',
+      tag: 'Compliance', date: '6 Sep 2026', updated: '21 Dec 2026', read: '7 min',
       title: 'What changes in UAE tax and reporting in October 2026: the dates, in order.',
       author: 'Jinu Kurikesu', reviewer: 'Jinu Govindan', reference: 'FTA Decisions No. 4, No. 13, No. 15 and No. 17 of 2026; Cabinet Decision No. 149 of 2026 amending the VAT Executive Regulation; Article 54 bis of Federal Decree-Law No. 8 of 2017; Federal Decree-Law No. 47 of 2022; Federal Decree-Law No. 28 of 2022 and Cabinet Decision No. 74 of 2023 as amended by Cabinet Decision No. 17 of 2026; Ministry of Finance e-invoicing timeline',
       excerpt: 'FTA decisions on supplier checks, staff benefits and Corporate Tax exemptions, a Cabinet Decision amending the VAT Executive Regulation and one e-invoicing deadline arrive within weeks of each other, with the routine Corporate Tax and VAT dates around them. Decision 4 has applied since 30 July; Decisions 13 and 17 and Cabinet Decision 149 start on 1 October; Phase 1 businesses appoint an ASP by 30 October; government-owned companies apply for the exemption catch-up by 31 October. Every date on one line, in order, with the detail behind each.',
@@ -131,7 +141,7 @@
     {
       slug: 'fta-decision-13-supplier-verification',
       seoTitle: 'FTA Decision 13 of 2026: Supplier Checks Before Input VAT', seoDesc: 'In force since 1 October 2026. Enter two numbers to see which supplier checks apply to a purchase, the three thresholds, and what the Decision leaves open.',
-      tag: 'VAT', date: '20 Aug 2026', updated: '12 Oct 2026', read: '10 min',
+      tag: 'VAT', date: '20 Aug 2026', updated: '21 Dec 2026', read: '10 min',
       title: 'Supplier checks before you claim input VAT: what changes on 1 October 2026.',
       author: 'Jinu Kurikesu', reviewer: 'Jinu Govindan', reference: 'FTA Decision No. 13 of 2026; Article 54 bis of Federal Decree-Law No. 8 of 2017 on VAT, as inserted by Federal Decree-Law No. 16 of 2025; Federal Decree-Law No. 28 of 2022 on Tax Procedures',
       excerpt: 'FTA Decision No. 13 of 2026 takes effect on 1 October and reached the FTA website on 20 August. It does not make input VAT conditional on supplier checks; both limbs of Article 54 bis require tax evasion in the chain. What it removes is the defence that you could not have known. The three thresholds, the AED 10,000 let-off that switches itself off, and the two points the Decision leaves open.',
@@ -175,11 +185,11 @@
     },
     {
       slug: 'choosing-accredited-service-provider-asp',
-      seoTitle: 'UAE E-Invoicing ASP List: 65 Accredited Providers (Oct 2026)', seoDesc: 'The Ministry of Finance accredited service provider list for UAE e-invoicing: 65 providers at 12 October 2026, 5 under final assessment, and what to ask.',
-      tag: 'E-Invoicing', date: '22 Jan 2026', updated: '12 Oct 2026', read: '6 min',
+      seoTitle: 'UAE E-Invoicing ASP List: 92 Accredited Providers (Dec 2026)', seoDesc: 'The Ministry of Finance list of accredited e-invoicing service providers: 92 at 21 December 2026 under MD 168 of 2026, and what to ask before you sign.',
+      tag: 'E-Invoicing', date: '22 Jan 2026', updated: '21 Dec 2026', read: '6 min',
       title: 'Choosing an Accredited Service Provider (ASP) for UAE e-invoicing.',
-      author: 'CA Kiran Prasad S', reviewer: 'Jinu Govindan', reference: 'Ministerial Decisions 243 and 244 of 2025 (as amended by MD 66 of 2026) and MD 64 of 2025 (as amended by MD 56 of 2026), UAE Ministry of Finance; MoF eInvoicing Accredited Service Providers register (17 September 2026)', updated: '22 Sep 2026',
-      excerpt: 'Every in-scope business must appoint an Accredited Service Provider to transmit its e-invoices. What an ASP does, pre-approved vs accredited status, the full MoF accredited list (65 providers, 12 October 2026) with the 5 still under assessment, and the questions to ask before you sign.',
+      author: 'CA Kiran Prasad S', reviewer: 'Jinu Govindan', reference: 'Ministerial Decisions 243 and 244 of 2025 (as amended by MD 197 and MD 66 of 2026) and Ministerial Decision 168 of 2026, UAE Ministry of Finance; MoF eInvoicing Accredited Service Providers register (21 December 2026)',
+      excerpt: 'Every in-scope business must appoint an Accredited Service Provider to transmit its e-invoices. What an ASP does, what changed when Ministerial Decision 168 of 2026 removed the pre-approval stage, the full MoF accredited list (92 providers, 21 December 2026), and the questions to ask before you sign.',
       published: true,
     },
     {
@@ -472,8 +482,8 @@
       description: 'On-site fixed asset tagging, bookkeeping, VAT and Corporate Tax filing for Umm Al Quwain businesses — served from Dubai across all seven emirates since 2017.',
     },
     'einv-deadline': {
-      title: '30 October 2026 UAE E-Invoicing Deadline — Who Must Act',
-      description: 'By 30 October 2026, UAE businesses with revenue of AED 50M+ must appoint an Accredited Service Provider. Who is caught, the penalties, and what to do now.',
+      title: '30 October 2026 UAE E-Invoicing Deadline — Missed It? What Now',
+      description: 'The 30 October 2026 ASP deadline for AED 50M+ businesses has passed. The penalties under Cabinet Decision 173 of 2026, and what to do before go-live.',
     },
     'service-transfer-pricing': {
       title: 'Transfer Pricing Services Dubai & UAE — Master & Local File',
@@ -484,8 +494,8 @@
       description: 'Mandatory VAT registration above AED 375,000, voluntary from AED 187,500 — the EmaraTax application, document pack and TRN, run as one reviewed engagement.',
     },
     'e-invoicing': {
-      title: 'UAE E-Invoicing Readiness — ASP, Peppol & 2026 Deadlines',
-      description: 'Get ready for the 30 October 2026 UAE e-invoicing deadline — ASP selection, Peppol readiness, process design and a free readiness PDF.',
+      title: 'UAE E-Invoicing Readiness — ASP, Peppol & 2027 Go-Live',
+      description: 'Get ready for UAE e-invoicing go-live: 1 January 2027 for AED 50M+ businesses, 1 July 2027 for others. ASP selection, Peppol readiness and a free PDF.',
     },
     industries: {
       title: 'Industries — Accounting & Advisory by Sector, UAE',
@@ -653,9 +663,9 @@
     { q: 'Is e-invoicing mandatory in the UAE?',
       a: 'Yes. The UAE is introducing mandatory structured e-invoicing for business-to-business (B2B) and business-to-government (B2G) transactions, under Ministerial Decisions 243 and 244 of 2025. Business-to-consumer (B2C) invoicing is currently optional. The rollout is phased by annual revenue.' },
     { q: 'When is the UAE e-invoicing deadline for my business?',
-      a: 'It depends on your annual revenue. Businesses with revenue of AED 50 million or more must appoint an Accredited Service Provider (ASP) by 30 October 2026 and go live on 1 January 2027. Businesses under AED 50 million appoint by 31 March 2027 and go live on 1 July 2027. Government entities appoint by 31 March 2027 and go live on 1 October 2027.' },
+      a: 'It depends on your annual revenue. Businesses with revenue of AED 50 million or more had to appoint an Accredited Service Provider (ASP) by 30 October 2026 and go live on 1 January 2027. Businesses under AED 50 million appoint by 31 March 2027 and go live on 1 July 2027. Government entities appoint by 31 March 2027 and go live on 1 October 2027.' },
     { q: 'What is an Accredited Service Provider (ASP)?',
-      a: 'An ASP is a provider accredited under the UAE Ministry of Finance’s framework (Article 16 of Ministerial Decision 64 of 2025) to transmit e-invoices through the official network. Every in-scope business must appoint one. Providers currently appear on the Ministry’s pre-approved (Article 15) list while they complete full accreditation, so verify a provider’s current status before you sign.' },
+      a: 'An ASP is a provider accredited by the UAE Ministry of Finance, under Ministerial Decision 168 of 2026, to transmit e-invoices through the official network. Every in-scope business must appoint one. Since 1 October 2026 there is a single accreditation stage and no separate pre-approved list, so check that a provider is on the Ministry’s accredited register, with its accreditation number, before you sign.' },
     { q: 'What is the 5-corner (OpenPeppol) model?',
       a: 'The UAE uses the OpenPeppol "5-corner" model: each invoice is exchanged as structured data between your ASP and your counterparty’s ASP, with the Federal Tax Authority as a reporting corner — replacing PDFs and paper.' },
     { q: 'Will PDF or paper invoices still be valid?',
@@ -663,7 +673,7 @@
     { q: 'Does a free zone company have to comply?',
       a: 'Yes. The mandate applies to B2B and B2G transactions across the UAE, including free zone companies, based on the same revenue thresholds.' },
     { q: 'What is the legal basis for UAE e-invoicing?',
-      a: 'Ministerial Decision 243 of 2025 establishes the system and MD 244 of 2025 sets the phased timeline (as amended by MD 66 of 2026); ASP accreditation is governed by MD 64 of 2025, as amended by MD 56 of 2026 — all issued by the UAE Ministry of Finance under the framework created by Federal Decree-Laws 16 and 17 of 2024.' },
+      a: 'Ministerial Decision 243 of 2025 establishes the system (as amended by MD 197 of 2026) and MD 244 of 2025 sets the phased timeline (as amended by MD 66 of 2026); ASP accreditation is governed by MD 168 of 2026, which replaced MD 64 of 2025 — all issued by the UAE Ministry of Finance under the framework created by Federal Decree-Laws 16 and 17 of 2024.' },
     { q: 'How do I get my business ready?',
       a: 'Assess your transaction scope, appoint an Accredited Service Provider, map your ERP / accounting-system fields to the required e-invoice format, and run end-to-end testing before your go-live date.' },
   ];
@@ -1021,7 +1031,7 @@
     { q: 'What is the Corporate Tax rate in the UAE?',
       a: 'UAE Corporate Tax applies at 9% on taxable income above AED 375,000, with a 0% rate on taxable income up to that level. Qualifying free zone persons can access a 0% rate on qualifying income, subject to conditions. Our UAE Corporate Tax service handles registration, the period computation and return filing, including free-zone (QFZP) analysis where relevant.' },
     { q: 'When does e-invoicing become mandatory in the UAE?',
-      a: 'UAE e-invoicing goes live in phases by revenue: businesses with annual revenue of AED 50 million or more go live on 1 January 2027, after appointing an Accredited Service Provider by 30 October 2026; other businesses follow on 1 July 2027 and government entities on 1 October 2027. Our E-Invoicing support service covers readiness assessment, ASP selection and ERP data preparation ahead of your dates.' },
+      a: 'UAE e-invoicing goes live in phases by revenue: businesses with annual revenue of AED 50 million or more go live on 1 January 2027 (their deadline to appoint an Accredited Service Provider was 30 October 2026); other businesses follow on 1 July 2027 and government entities on 1 October 2027. Our E-Invoicing support service covers readiness assessment, ASP selection and ERP data preparation ahead of your dates.' },
   ];
 
   // /industries FAQ — single source for FAQPage JSON-LD + visible Q&A. Sync with prerender.py.
@@ -1230,14 +1240,14 @@
 
   // /e-invoicing/30-october-2026 FAQ — single source for FAQPage JSON-LD + visible Q&A. Sync with prerender.py.
   const EINV_DEADLINE_FAQ = [
-    { q: 'Who must act by 30 October 2026?',
-      a: 'Businesses with annual revenue of AED 50 million or more — Phase 1 of the UAE e-invoicing mandate. They must have appointed an Accredited Service Provider by that date, ahead of their 1 January 2027 go-live. Businesses under AED 50 million have until 31 March 2027 to appoint, with go-live on 1 July 2027; government entities also appoint by 31 March 2027, going live 1 October 2027.' },
+    { q: 'Who had to act by 30 October 2026?',
+      a: 'Businesses with annual revenue of AED 50 million or more — Phase 1 of the UAE e-invoicing mandate. They had to appoint an Accredited Service Provider by that date, ahead of their 1 January 2027 go-live; a business that has not done so should appoint one now. Businesses under AED 50 million have until 31 March 2027 to appoint, with go-live on 1 July 2027; government entities also appoint by 31 March 2027, going live 1 October 2027.' },
     { q: 'What is the penalty for missing the ASP-appointment deadline?',
-      a: 'Cabinet Decision 106 of 2025 sets AED 5,000 per month for failing to appoint an Accredited Service Provider in time — and it attaches to the appointment deadline itself, before go-live. Once the system is live, late issuance carries AED 100 per invoice (capped at AED 5,000 a month) and notification failures AED 1,000 per day. The appointment penalty is the first one the regime can charge.' },
+      a: 'Cabinet Decision 173 of 2026, which replaced Cabinet Decision 106 of 2025, sets AED 5,000 for failing to implement the e-invoicing system, including failing to appoint an Accredited Service Provider, and a further AED 5,000 for each month or part of a month the failure continues, up to AED 50,000 in any 12 consecutive months. Once the system is live, each e-invoice or e-credit note not issued and transmitted costs AED 100 (capped at AED 5,000 a month), and failing to tell your provider about changes to the data registered with the FTA costs AED 250 a day (capped at AED 5,000 a month).' },
     { q: 'Can we appoint any provider on the Ministry’s list?',
-      a: 'Check status on the Ministry of Finance register. Since September 2026 it lists accredited (Article 16) service providers with their accreditation numbers — 65 at its 12 October 2026 update — and, separately, pre-approved (Article 15) providers still under final assessment. Pre-approval is not accreditation: a pre-approved provider may sign and onboard you, but accreditation is granted separately under Article 16 of MD 64 of 2025 (as amended by MD 56 of 2026). Write the accreditation number into the agreement, or make accreditation before go-live a contractual milestone.' },
-    { q: 'Is 30 October just about signing a contract?',
-      a: 'Appointing the ASP is the legal obligation, but the work behind it is integration: cleaning master data (TRNs, legal names, addresses), mapping your ERP fields to the e-invoice format and testing end to end before the 1 January 2027 go-live. Providers onboard clients in queues, and selecting late compresses exactly the stages that need the most time — which is why the appointment date sits two months before go-live.' },
+      a: 'Check the Ministry of Finance register before you sign. Ministerial Decision 168 of 2026, in force from 1 October 2026, replaced the two-stage regime of MD 64 of 2025: there is no longer a pre-approved stage, and providers that had been pre-approved had 30 days to complete accreditation. The register now lists accredited providers only, each with an accreditation number — 92 at its 21 December 2026 update. Write the accreditation number into the agreement.' },
+    { q: 'We missed 30 October. What now?',
+      a: 'Appoint an accredited provider now. The penalty for not implementing the system runs for each month or part of a month until you comply, and appointment is only the start: cleaning master data (TRNs, legal names, addresses), mapping your ERP fields to the e-invoice format and testing end to end still have to happen before the 1 January 2027 go-live. Providers onboard clients in queues, so ask for a committed onboarding date in writing.' },
   ];
 
   // /services/transfer-pricing FAQ — single source for FAQPage JSON-LD + visible Q&A. Sync with prerender.py.
@@ -1292,7 +1302,7 @@
     'e-invoicing': {
       h: 'UAE e-invoicing deadlines and readiness — the short answer',
       text:
-      'UAE e-invoicing replaces PDF and paper invoices for in-scope B2B and B2G transactions with structured e-invoices exchanged through Accredited Service Providers and reported to the FTA in near-real time. Go-live is phased: 1 January 2027 for businesses with revenue of AED 50 million or more, 1 July 2027 for other businesses, and 1 October 2027 for government entities. The first deadline lands earlier — Phase 1 businesses must appoint an Accredited Service Provider by 30 October 2026.',
+      'UAE e-invoicing replaces PDF and paper invoices for in-scope B2B and B2G transactions with structured e-invoices exchanged through Accredited Service Providers and reported to the FTA in near-real time. Go-live is phased: 1 January 2027 for businesses with revenue of AED 50 million or more, 1 July 2027 for other businesses, and 1 October 2027 for government entities. Phase 1 businesses had to appoint an Accredited Service Provider by 30 October 2026; other businesses and government entities appoint by 31 March 2027.',
     },
     'service-ct-filing': {
       h: 'When is corporate tax return filing due in the UAE?',
@@ -1312,7 +1322,7 @@
     'service-tax-advisory': {
       h: 'What does tax advisory cover in the UAE?',
       text:
-      'UAE tax advisory is standing counsel across Corporate Tax (9% above AED 375,000 of taxable income, 0% below), VAT at 5%, transfer pricing and e-invoicing — phased go-lives from 1 January 2027, with the first ASP appointment due 30 October 2026. A good advisor turns each judgement call — QFZP status, CT–VAT interplay, related-party pricing — into a documented position your Board and the FTA can review.',
+      'UAE tax advisory is standing counsel across Corporate Tax (9% above AED 375,000 of taxable income, 0% below), VAT at 5%, transfer pricing and e-invoicing — phased go-lives from 1 January 2027, with the next ASP appointments due by 31 March 2027. A good advisor turns each judgement call — QFZP status, CT–VAT interplay, related-party pricing — into a documented position your Board and the FTA can review.',
     },
     'location-abu-dhabi': {
       h: 'Can a Dubai accounting firm handle VAT and Corporate Tax in Abu Dhabi?',
@@ -1345,9 +1355,9 @@
       'Authentic Accounting provides on-site fixed asset tagging, bookkeeping, VAT and Corporate Tax filing for Umm Al Quwain businesses from its Dubai (Al Nahda 1) office — serving all seven emirates since 2017, with no UAQ branch needed. UAE tax is federal: VAT at 5% and Corporate Tax at 9% above AED 375,000 taxable income are filed on EmaraTax identically in every emirate. Asset verification and tagging are done at your facility — we travel to the site.',
     },
     'einv-deadline': {
-      h: 'What happens on 30 October 2026 — the UAE e-invoicing deadline',
+      h: 'What 30 October 2026 meant — and what to do if you missed it',
       text:
-      'By 30 October 2026, UAE businesses with annual revenue of AED 50 million or more must have appointed an Accredited Service Provider (ASP) for e-invoicing — the first binding deadline of the mandate, under Ministerial Decision 244 of 2025 as amended by MD 66 of 2026. Penalties under Cabinet Decision 106 of 2025 attach as each deadline passes: a missed appointment costs AED 5,000 per month, and it bites before the 1 January 2027 go-live.',
+      'By 30 October 2026, UAE businesses with annual revenue of AED 50 million or more had to appoint an Accredited Service Provider (ASP) for e-invoicing — the first binding deadline of the mandate, under Ministerial Decision 244 of 2025 as amended by MD 66 of 2026. A business that has not appointed one is exposed under Cabinet Decision 173 of 2026: AED 5,000, then AED 5,000 for each further month or part of a month, up to AED 50,000 in 12 months — and go-live is still 1 January 2027.',
     },
     'service-transfer-pricing': {
       h: 'UAE transfer pricing documentation — the short answer',

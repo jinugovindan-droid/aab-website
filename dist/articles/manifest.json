@@ -1,11 +1,12 @@
 {
+ "cash-payments-input-vat-2027": "cash-payments-input-vat-2027.22525f3f7f.js",
  "taxp010-free-zone-designated-zone": "taxp010-free-zone-designated-zone.87d10384d7.js",
- "fta-decision-17-employee-benefits-input-vat": "fta-decision-17-employee-benefits-input-vat.137ca8cc33.js",
- "fta-decision-15-corporate-tax-exemption": "fta-decision-15-corporate-tax-exemption.c15b2f97c5.js",
- "vat-executive-regulation-amendments-october-2026": "vat-executive-regulation-amendments-october-2026.b5a6f11efb.js",
- "uae-tax-changes-october-2026": "uae-tax-changes-october-2026.b3c113a27d.js",
+ "fta-decision-17-employee-benefits-input-vat": "fta-decision-17-employee-benefits-input-vat.7d86aa3820.js",
+ "fta-decision-15-corporate-tax-exemption": "fta-decision-15-corporate-tax-exemption.bd96707bc9.js",
+ "vat-executive-regulation-amendments-october-2026": "vat-executive-regulation-amendments-october-2026.764ba7ad3e.js",
+ "uae-tax-changes-october-2026": "uae-tax-changes-october-2026.14aedb6173.js",
  "fta-decision-4-accounting-records": "fta-decision-4-accounting-records.c7896440b1.js",
- "fta-decision-13-supplier-verification": "fta-decision-13-supplier-verification.0769b675e8.js",
+ "fta-decision-13-supplier-verification": "fta-decision-13-supplier-verification.fa5f915736.js",
  "small-business-relief-evidence-test": "small-business-relief-evidence-test.9651eb6dc8.js",
  "small-business-relief-extended-2029": "small-business-relief-extended-2029.259a258c2b.js",
  "ifrs-financial-statements-uae": "ifrs-financial-statements-uae.58d0b40ae1.js",
@@ -28,6 +29,6 @@
  "free-zone-qualifying-income": "free-zone-qualifying-income.bad76cdd15.js",
  "uae-e-invoicing-explained": "uae-e-invoicing-explained.4ac04a3fb7.js",
  "uae-e-invoicing-deadlines-phases": "uae-e-invoicing-deadlines-phases.e9007fcdde.js",
- "choosing-accredited-service-provider-asp": "choosing-accredited-service-provider-asp.ee8396ce66.js",
+ "choosing-accredited-service-provider-asp": "choosing-accredited-service-provider-asp.9d44463cfc.js",
  "prepare-erp-for-uae-e-invoicing": "prepare-erp-for-uae-e-invoicing.c952ed0e2d.js"
 }

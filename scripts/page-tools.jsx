@@ -846,7 +846,7 @@ function VatToolBody({ onNav, tool, part, embed }) {
       ['VATP046 — Amendments to the VAT Decree-Law (FTA, 2026): the articles amended in 2024 and 2026', 'https://tax.gov.ae//Datafolder/Files/Guides/VAT/PublicClarifications/VATP046%20-%20Amendments%20to%20VAT%20Decree-Law%20-%2009%202026.pdf'],
       ['VATP004 — Use of exchange rates for VAT purposes (FTA)', 'https://tax.gov.ae/DataFolder/Files/Pdf/04-use-of-exchange-rates.pdf'],
       ['Cabinet Decision No. 40 of 2017 on administrative penalties, as consolidated November 2025 — Table 3', 'https://tax.gov.ae/Datafolder/Files/Legislation/2025/Cabinet%20Decision%20No.%2040%20of%202017%20and%20its%20amendments%20-%20publishing%2011%202025.pdf'],
-      ['UAE Electronic Invoicing Guidelines V1.1 (Ministry of Finance, 1 June 2026), §12.2 — rounding at invoice level', 'https://mof.gov.ae/wp-content/uploads/2026/06/UAE-Electronic-Invoicing-Guidelines_V-1.1-01June2026.pdf'],
+      ['UAE Electronic Invoicing Guidelines V2.1 (Ministry of Finance, 25 November 2026), §12.2 — rounding at invoice level', 'https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoicing-Guidelines_En.pdf'],
     ],  };
   if (part === 'meta') return META;
   // Integer fils throughout — no floating-point rounding surprises — with the

@@ -2,7 +2,7 @@
 // Last-updated date is rendered at the top of each page.
 const { pathForPage: pathForPolicyPage } = window.AARoutes;
 
-const POLICY_LAST_UPDATED = '24 May 2026';
+const POLICY_LAST_UPDATED = '27 June 2026';
 
 // Shared chrome — hero + container — keeps both pages visually consistent.
 function PolicyHero({ eyebrow, title, intro }) {

@@ -152,7 +152,7 @@ function EInvoicingPage({ onNav, formOnly, onClose }) {
     // ===== PAGE 2 — the essentials (catchy, one page) =====
     doc.addPage(); y = 60;
     heading('What is changing');
-    para('From your go-live date, a valid invoice is no longer a PDF or a print-out. It is a structured XML file (Peppol PINT AE), validated and exchanged between accredited providers and reported to the Federal Tax Authority in near-real time — and it must be issued and transmitted within 14 days, counted from the date of supply (an advance payment can start the clock earlier).', { gap: 10 });
+    para('From your go-live date, a valid invoice is no longer a PDF or a print-out. It is a structured XML file (Peppol PINT AE), validated and exchanged between accredited providers and reported to the Federal Tax Authority in near-real time — and it must be issued and transmitted within 14 business days of the transaction (Ministerial Decision 197 of 2026).', { gap: 10 });
     bullet('Paper, PDF and email attachments are NOT valid e-invoices — even when the VAT figures are correct.');
     bullet('B2B and B2G are in scope, including free zones; B2C is out of scope for now. Assume you are in scope unless a specific exclusion applies.');
 
@@ -185,15 +185,15 @@ function EInvoicingPage({ onNav, formOnly, onClose }) {
     doc.setFillColor(charcoal[0], charcoal[1], charcoal[2]); doc.rect(M, y, colW, 60, 'F');
     setC(cyan); doc.setFont('helvetica', 'bold'); doc.setFontSize(9);
     doc.text('THE COST OF WAITING', M + 16, y + 17);
-    const pen = [['AED 5,000 / mo', 'No ASP appointed in time'], ['AED 100 / invoice', 'Late issuance · cap 5k/mo'], ['AED 1,000 / day', 'Notification failures']];
+    const pen = [['AED 5,000 + 5k / mo', 'No system or ASP · cap 50k / 12 mo'], ['AED 100 / invoice', 'Not issued · cap 5k/mo'], ['AED 250 / day', 'ASP not told of changes · cap 5k/mo']];
     const pcw = (colW - 32) / 3;
     pen.forEach((pp, i) => { const px = M + 16 + i * pcw; doc.setTextColor(255, 255, 255); doc.setFont('helvetica', 'bold'); doc.setFontSize(12); doc.text(pp[0], px, y + 38); setC(steel); doc.setFont('helvetica', 'normal'); doc.setFontSize(7.5); doc.text(pp[1], px, y + 50); });
     y += 68;
     setC(steel); doc.setFont('helvetica', 'normal'); doc.setFontSize(7.5);
-    doc.text('Penalties (Cabinet Decision 106 of 2025) start as each deadline passes — the ASP-appointment date is first, before go-live.', M, y); y += 16;
+    doc.text('Penalties (Cabinet Decision 173 of 2026, replacing CD 106 of 2025) — the system / ASP penalty runs monthly until you comply.', M, y); y += 16;
 
     heading('Your next moves');
-    bullet(f.asp === 'appointed' ? 'Validate your appointed ASP — set-up, connectivity and accreditation.' : 'Appoint a Service Provider from the current MoF pre-approved list (see mof.gov.ae for the latest list).');
+    bullet(f.asp === 'appointed' ? 'Validate your appointed ASP — set-up, connectivity and accreditation.' : 'Appoint an Accredited Service Provider from the MoF register (see mof.gov.ae for the latest list).');
     bullet('Clean your master data — TRNs, legal names and addresses vs FTA records — and map your ' + (f.erp ? f.erp : 'ERP / accounting') + ' fields to the e-invoice format.');
     bullet('Run a pilot 60–90 days before your go-live date — and let us take you from scope assessment to go-live.');
 
@@ -206,7 +206,7 @@ function EInvoicingPage({ onNav, formOnly, onClose }) {
     doc.text('Phone / WhatsApp: +971 4 396 0399  ·  +971 56 548 4635', M + 16, y + 40);
     doc.text('info@aaccounting.me   ·   www.aaccounting.me/e-invoicing', M + 16, y + 56); y += 84;
     ensure(34); setC(steel); doc.setFont('helvetica', 'normal'); doc.setFontSize(7.5);
-    doc.splitTextToSize('Legal basis: MD 243 of 2025 (system) and MD 244 of 2025 (timeline, as amended by MD 66 of 2026), with MD 64 of 2025 / MD 56 of 2026 (ASP accreditation) and the UAE e-Invoicing Guidelines v1.1. General guidance, not advice — confirm against the latest UAE Ministry of Finance / FTA sources. Day-counts are as at the report date above.', colW).forEach((ln) => { ensure(10); doc.text(ln, M, y); y += 10; });
+    doc.splitTextToSize('Legal basis: MD 243 of 2025 (system, as amended by MD 197 of 2026) and MD 244 of 2025 (timeline, as amended by MD 66 of 2026), with MD 168 of 2026 (ASP accreditation), Cabinet Decision 173 of 2026 (penalties) and the UAE Electronic Invoicing Guidelines V2.1. General guidance, not advice — confirm against the latest UAE Ministry of Finance / FTA sources. Day-counts are as at the report date above.', colW).forEach((ln) => { ensure(10); doc.text(ln, M, y); y += 10; });
 
     // ---- page footers (page numbers + firm) ----
     const totalPages = doc.getNumberOfPages();
@@ -445,7 +445,7 @@ function EInvoicingPage({ onNav, formOnly, onClose }) {
                   ['Exchange model', '5-corner'],
                   ['Scope', 'B2B + B2G'],
                   ['Issued via', 'Your appointed ASP'],
-                  ['First ASP deadline', <a href={pathForPage('einv-deadline')} onClick={(e) => { e.preventDefault(); onNav('einv-deadline'); }} style={{ color: 'inherit', textDecorationColor: 'var(--aa-cyan)' }}>{'30 Oct 2026' + (window.__AA_SNAPSHOT ? '' : ' · ' + dlabel('2026-10-30'))}</a>],
+                  ['Phase 1 ASP deadline', <a href={pathForPage('einv-deadline')} onClick={(e) => { e.preventDefault(); onNav('einv-deadline'); }} style={{ color: 'inherit', textDecorationColor: 'var(--aa-cyan)' }}>{'30 Oct 2026 (passed)'}</a>],
                   ['Phase 1 go-live', '1 Jan 2027' + (window.__AA_SNAPSHOT ? '' : ' · ' + dlabel('2027-01-01'))],
                 ].map(([k, v]) => (
                   <div key={k} style={{ display: 'flex', justifyContent: 'space-between', gap: 16, padding: '11px 0', borderBottom: '1px solid var(--aa-rule)' }}>
@@ -563,7 +563,7 @@ function EInvoicingPage({ onNav, formOnly, onClose }) {
                 <div className="eyebrow eyebrow--charcoal" style={{ marginBottom: 6 }}>Official resource · UAE Ministry of Finance</div>
                 <div style={{ fontSize: 19, fontWeight: 600, color: 'var(--aa-charcoal)', lineHeight: 1.3 }}>Accredited E-Invoicing Service Providers</div>
                 <div style={{ fontSize: 13, color: 'var(--aa-steel-700)', marginTop: 4, lineHeight: 1.5, maxWidth: 620 }}>
-                  The Ministry of Finance&rsquo;s register of accredited (Article&nbsp;16) service providers &mdash; 65 at its 12 October 2026 update, each with an accreditation number &mdash; and, below it, the pre-approved providers still under final assessment. Check the date at the top and the provider&rsquo;s row before you appoint.
+                  The Ministry of Finance&rsquo;s register of accredited service providers under Ministerial Decision 168 of 2026 &mdash; 92 at its 21 December 2026 update, each with an accreditation number. There is no longer a separate pre-approved list. Check the date at the top and the provider&rsquo;s row before you appoint.
                 </div>
               </div>
             </div>
@@ -784,7 +784,8 @@ function EInvDeadlinePage({ onNav }) {
     try { const [y, m, d] = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Dubai' }).split('-').map(Number); return new Date(y, m - 1, d); }
     catch (e) { const n = new Date(); return new Date(n.getFullYear(), n.getMonth(), n.getDate()); }
   };
-  const daysLeft = Math.ceil((new Date('2026-10-30T00:00:00') - dubaiToday()) / 86400000);
+  // The appointment date has passed: the countdown now runs to the Phase 1 go-live.
+  const daysLeft = Math.ceil((new Date('2027-01-01T00:00:00') - dubaiToday()) / 86400000);
   const bookReadiness = () => {
     try { window.dispatchEvent(new Event('aa:open-einvoice')); }
     catch (e) { onNav('e-invoicing'); }
@@ -814,16 +815,16 @@ function EInvDeadlinePage({ onNav }) {
           </div>
           <div className="aa-stack-sm" style={{ display: 'grid', gridTemplateColumns: '1.6fr 1fr', gap: 64, alignItems: 'end' }}>
             <div>
-              <div className="eyebrow" style={{ color: 'var(--aa-cyan-text)', marginBottom: 16 }}>E-Invoicing · The first binding deadline</div>
+              <div className="eyebrow" style={{ color: 'var(--aa-cyan-text)', marginBottom: 16 }}>E-Invoicing · The first binding deadline has passed</div>
               <h1 style={{ fontFamily: 'var(--aa-font-display)', fontWeight: 700, fontSize: 'clamp(44px, 6vw, 72px)', textTransform: 'uppercase', letterSpacing: '0.01em', margin: 0, lineHeight: 1.0, color: '#fff' }}>
                 30 October 2026.<br />
-                <span style={{ color: 'var(--aa-cyan-text)' }}>The clock is already running.</span>
+                <span style={{ color: 'var(--aa-cyan-text)' }}>The deadline has passed.</span>
               </h1>
               <p style={{ marginTop: 28, fontSize: 17, color: 'rgba(255,255,255,0.85)', lineHeight: 1.6, maxWidth: 640 }}>
-                By this date, UAE businesses with annual revenue of <strong style={{ color: '#fff' }}>AED 50 million or more</strong> must
-                have appointed an <strong style={{ color: '#fff' }}>Accredited Service Provider</strong> for e-invoicing — under Ministerial
-                Decision 244 of 2025 as amended by MD 66 of 2026. It is the first deadline of the mandate, it lands <strong style={{ color: '#fff' }}>before</strong> the
-                1 January 2027 go-live, and penalties attach to it directly.
+                By this date, UAE businesses with annual revenue of <strong style={{ color: '#fff' }}>AED 50 million or more</strong> had
+                to appoint an <strong style={{ color: '#fff' }}>Accredited Service Provider</strong> for e-invoicing — under Ministerial
+                Decision 244 of 2025 as amended by MD 66 of 2026. It was the first deadline of the mandate. If you are in Phase 1 and have not appointed, the penalty runs for <strong style={{ color: '#fff' }}>each month</strong> until you do, and go-live is still
+                1 January 2027.
               </p>
               <div style={{ display: 'flex', gap: 12, marginTop: 28, flexWrap: 'wrap' }}>
                 <button className="btn btn--primary" onClick={bookReadiness}>
@@ -840,16 +841,16 @@ function EInvDeadlinePage({ onNav }) {
               {/* Live countdown only — the static snapshot keeps the absolute date. */}
               {!window.__AA_SNAPSHOT && (
                 <div style={{ textAlign: 'center', paddingBottom: 18, marginBottom: 6, borderBottom: '1px solid rgba(255,255,255,0.15)' }}>
-                  <div style={{ fontFamily: 'var(--aa-font-mono)', fontSize: 56, fontWeight: 700, lineHeight: 1, color: 'var(--aa-cyan-text)' }}>{daysLeft > 0 ? daysLeft.toLocaleString() : 'Now'}</div>
-                  <div style={{ fontSize: 12, color: 'rgba(255,255,255,0.7)', textTransform: 'uppercase', letterSpacing: '0.08em', marginTop: 6 }}>{daysLeft > 0 ? (daysLeft === 1 ? 'day left' : 'days left') : 'due'}</div>
+                  <div style={{ fontFamily: 'var(--aa-font-mono)', fontSize: 56, fontWeight: 700, lineHeight: 1, color: 'var(--aa-cyan-text)' }}>{daysLeft > 0 ? daysLeft.toLocaleString() : 'Live'}</div>
+                  <div style={{ fontSize: 12, color: 'rgba(255,255,255,0.7)', textTransform: 'uppercase', letterSpacing: '0.08em', marginTop: 6 }}>{daysLeft > 0 ? (daysLeft === 1 ? 'day to Phase 1 go-live' : 'days to Phase 1 go-live') : 'Phase 1 is live'}</div>
                 </div>
               )}
               <dl style={{ margin: 0, fontSize: 13, lineHeight: 1.7 }}>
                 {[
-                  ['Deadline', '30 October 2026'],
+                  ['Deadline', '30 October 2026 (passed)'],
                   ['Who', 'Revenue ≥ AED 50M (Phase 1)'],
                   ['Obligation', 'Appoint an accredited ASP'],
-                  ['Missed-appointment penalty', 'AED 5,000 / month'],
+                  ['Penalty (CD 173/2026)', 'AED 5,000 + 5,000 / month'],
                   ['Phase 1 go-live', '1 January 2027'],
                   ['Legal basis', 'MD 244/2025 · MD 66/2026'],
                 ].map(([k, v]) => (
@@ -869,12 +870,12 @@ function EInvDeadlinePage({ onNav }) {
       {/* What must happen */}
       <section className="section">
         <div className="container">
-          <div className="section-head"><div className="section-head__eyebrow">What the date demands</div><h2>Three things to understand about 30 October.</h2></div>
+          <div className="section-head"><div className="section-head__eyebrow">After the date</div><h2>Three things to understand now 30 October has passed.</h2></div>
           <div className="aa-stack-sm" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 0, border: '1px solid var(--aa-rule)', background: '#fff' }}>
             {[
-              ['user-check', 'Appointing is the obligation', 'Phase 1 businesses must have an Accredited Service Provider appointed by the date — the ASP transmits your e-invoices and receives your suppliers’, so it is the gateway to the whole mandate.'],
-              ['wrench', 'The contract is the start, not the finish', 'Between appointment and the 1 January 2027 go-live sit master-data cleanup, ERP field mapping and end-to-end testing. Appointing late compresses exactly the stages that need the most time.'],
-              ['shield', 'Penalties attach before go-live', 'Cabinet Decision 106 of 2025 sets AED 5,000 per month for failing to appoint in time — the first penalty of the regime, and it bites at the appointment deadline, not at go-live.'],
+              ['user-check', 'Appointing is still the obligation', 'A Phase 1 business without an Accredited Service Provider should appoint one now — the ASP transmits your e-invoices and receives your suppliers’, so it is the gateway to the whole mandate.'],
+              ['wrench', 'The contract is the start, not the finish', 'Between appointment and the 1 January 2027 go-live sit master-data cleanup, ERP field mapping and end-to-end testing. A late appointment compresses exactly the stages that need the most time.'],
+              ['shield', 'The penalty runs monthly', 'Cabinet Decision 173 of 2026, which replaced CD 106 of 2025, sets AED 5,000 for failing to implement the system, including not appointing an ASP, and AED 5,000 for each further month or part of a month, up to AED 50,000 in any 12 consecutive months.'],
             ].map(([ic, t, d], i) => (
               <div key={t} style={{ padding: 28, borderRight: i < 2 ? '1px solid var(--aa-rule)' : 'none', display: 'flex', flexDirection: 'column', gap: 14 }}>
                 <i data-lucide={ic} style={{ width: 24, height: 24, color: 'var(--aa-cyan-text)' }}></i>
@@ -921,11 +922,10 @@ function EInvDeadlinePage({ onNav }) {
         <div className="container" style={{ maxWidth: 860 }}>
           <div className="section-head"><div className="section-head__eyebrow">Selection under time pressure</div><h2>Choosing fast without choosing badly.</h2></div>
           <p style={{ fontSize: 16, lineHeight: 1.7, color: 'var(--aa-charcoal-800)', margin: 0 }}>
-            The Ministry of Finance now publishes a register of <strong>accredited</strong> (Article 16) service providers — 65 names at its
-            12 October 2026 update, each with an accreditation number — with a second list of pre-approved (Article 15) providers still under
-            final assessment (five at that date). Pre-approval is not accreditation: a pre-approved provider may sign and onboard you, but
-            accreditation is granted separately under Article 16 of MD 64 of 2025 (as amended by MD 56 of 2026). Write the accreditation
-            number into the agreement, or, for a pre-approved provider, make accreditation before your go-live a contractual milestone.
+            Since 1 October 2026, Ministerial Decision 168 of 2026 has replaced the two-stage regime of MD 64 of 2025: there is no
+            pre-approval any more, and a provider is either accredited or it cannot act as your ASP. The Ministry of Finance register listed
+            <strong>92 accredited providers</strong> at its 21 December 2026 update, each with an accreditation number. Check the provider&rsquo;s row
+            on the day you sign, and write the accreditation number into the agreement.
           </p>
           <p style={{ fontSize: 16, lineHeight: 1.7, color: 'var(--aa-charcoal-800)', margin: '14px 0 0' }}>
             Fit matters as much as status: transaction volumes, your ERP’s integration options, exception handling and support model differ sharply
@@ -964,7 +964,7 @@ function EInvDeadlinePage({ onNav }) {
               ))}
             </div>
             {RelatedReading && <RelatedReading page="einv-deadline" onNav={onNav} />}
-            <p style={{ marginTop: 16, fontSize: 12.5, color: 'var(--aa-steel)' }}>Rules current as at {(window.AARoutes && window.AARoutes.TAX_RULES_ASOF) || 'August 2026'} — general guidance, not tax advice. Sources: MD 243/2025, MD 244/2025 (as amended by MD 66/2026), MD 64/2025 (as amended by MD 56/2026), CD 106/2025.</p>
+            <p style={{ marginTop: 16, fontSize: 12.5, color: 'var(--aa-steel)' }}>Rules current as at {(window.AARoutes && window.AARoutes.TAX_RULES_ASOF) || 'August 2026'} — general guidance, not tax advice. Sources: MD 243/2025 (as amended by MD 197/2026), MD 244/2025 (as amended by MD 66/2026), MD 168/2026, CD 173/2026.</p>
           </div>
         </section>
       )}
