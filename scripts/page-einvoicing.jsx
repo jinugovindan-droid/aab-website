@@ -246,7 +246,7 @@ function EInvoicingPage({ onNav, formOnly, onClose }) {
         } catch (e) { sent = false; }
       }
       setSentOk(sent);
-      if (window.gtag) window.gtag('event', 'generate_lead', { event_category: 'e-invoicing', event_label: TIER.who });
+      if (window.gtag) window.gtag('event', sent ? 'generate_lead' : 'lead_send_failed', { event_category: 'e-invoicing', event_label: TIER.who });
     } catch (e) {}
     try { await generatePdf(); } catch (e) {
       const reason = (e && e.message) ? String(e.message).slice(0, 120) : 'unknown error';

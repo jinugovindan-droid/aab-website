@@ -568,8 +568,9 @@ function CookieConsent({ onNav }) {
     >
       <div className="eyebrow" style={{ color: 'var(--aa-cyan-text)', marginBottom: 10 }}>Cookies</div>
       <p className="aa-cookie__text" style={{ margin: 0, fontSize: 13.5, lineHeight: 1.6, color: 'rgba(255,255,255,0.82)' }}>
-        We use cookieless analytics to measure traffic. With your consent we also use
-        Google Analytics, which sets analytics cookies. You can change your choice any time.{' '}
+        <span className="aa-cookie__long">We use cookieless analytics to measure traffic. With your consent we also use
+        Google Analytics, which sets analytics cookies. You can change your choice any time.</span>
+        <span className="aa-cookie__short">Analytics cookies, only with your consent.</span>{' '}
         <a
           href={pathForPage('privacy')}
           onClick={(e) => { e.preventDefault(); onNav('privacy'); }}

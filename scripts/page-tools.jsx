@@ -517,7 +517,7 @@ function GratuityToolBody({ onNav, tool, part }) {
       // Best-effort, and never allowed to cost the visitor the statement.
       const sent = await aaSubmitLead({ type: 'Gratuity Calculation', company: f.company, name: f.name, email: f.email, phone: f.phone, basicWage: AA_MONEY(p.basic), serviceFrom: dmy(p.start), serviceTo: dmy(p.end), serviceDays: String(r.days), serviceYears: yrs(r.years), workPattern: pattern, unpaidDays: String(p.unpaid || 0), schemeJoined: p.schemeJoin != null ? dmy(p.schemeJoin) : 'No', gratuity: AA_MONEY(r.total), provisionMonthly: AA_MONEY(r.provisionMonthly), settlementNet: settle.touched ? m2(settle.net) : '', settlementEntered: settle.touched ? 'Yes' : 'No', verdict: v.t, downloadDate, summary, consent: 'Yes', consentAt: new Date().toISOString() });
       setSentOk(sent);
-      if (window.gtag) window.gtag('event', 'generate_lead', { event_category: 'gratuity', event_label: (settle.touched ? 'settlement-' : '') + (r.eligible ? (r.capped ? 'capped' : 'payable') : 'under-one-year') });
+      if (window.gtag) window.gtag('event', sent ? 'generate_lead' : 'lead_send_failed', { event_category: 'gratuity', event_label: (settle.touched ? 'settlement-' : '') + (r.eligible ? (r.capped ? 'capped' : 'payable') : 'under-one-year') });
     } catch (e) {
       const reason = (e && e.message) ? String(e.message).slice(0, 120) : 'unknown error';
       console.error('[AAB] gratuity statement failed', e);

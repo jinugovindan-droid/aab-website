@@ -303,14 +303,22 @@ footer a { padding-top: 4px; padding-bottom: 4px; }
   .aa-emirates__list span { font-size: 14px !important; }
 }
 
-/* Cookie notice on phones: a bar along the bottom, not a card over the hero. */
+/* Cookie notice on phones: one slim line along the bottom (short text with the
+   buttons beside it), so it never covers a page's enquiry buttons. */
+.aa-cookie__short { display: none; }
 @media (max-width: 600px) {
-  .aa-cookie { left: 0 !important; right: 0 !important; bottom: 0 !important; width: 100% !important; max-width: none !important; padding: 14px 16px 16px !important; border-left: 0 !important; border-right: 0 !important; border-bottom: 0 !important; }
+  .aa-cookie { left: 0 !important; right: 0 !important; bottom: 0 !important; width: 100% !important; max-width: none !important; padding: 8px 12px !important; border-left: 0 !important; border-right: 0 !important; border-bottom: 0 !important; display: flex; align-items: center; gap: 10px; }
   .aa-cookie .eyebrow { display: none; }
-  .aa-cookie__text { font-size: 12.5px !important; line-height: 1.5 !important; }
-  .aa-cookie__actions { margin-top: 12px !important; }
-  .aa-cookie__actions .btn { padding: 9px 14px; font-size: 12px; }
+  .aa-cookie__long { display: none; }
+  .aa-cookie__short { display: inline; }
+  .aa-cookie__text { flex: 1 1 auto; min-width: 0; font-size: 12px !important; line-height: 1.35 !important; }
+  .aa-cookie__actions { margin-top: 0 !important; flex: 0 0 auto; gap: 6px !important; }
+  .aa-cookie__actions .btn, .aa-cookie__actions button { padding: 7px 10px !important; font-size: 11px !important; }
 }
+
+/* Contact form: name, phone, email, company two by two; one column on phones. */
+.aa-contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 600px) { .aa-contact-grid { grid-template-columns: 1fr; } }
 
 /* ---------- Misc ---------- */
 .divider-thick { border-top: 2px solid var(--aa-charcoal); padding-top: 20px; }

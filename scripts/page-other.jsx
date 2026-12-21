@@ -3361,7 +3361,7 @@ function CareersPage({ onNav }) {
 
 }
 
-// ---------- Contact (multi-step wizard) ----------
+// ---------- Contact (one-screen enquiry form) ----------
 // Service catalog — one name per service line, in the SAME names and order as
 // the Services page cards (page-services.jsx allServices) and the footer
 // columns (chrome.jsx). The wizard buttons and the card→wizard prefill match
@@ -3391,7 +3391,7 @@ const CONTACT_SERVICES = [
 ];
 
 function ContactPage({ onNav }) {
-  // Pull intent once at component construction so step and form agree.
+  // Pull intent once at component construction so the form starts with it ticked.
   const intent = (() => {
     try {
       const s = sessionStorage.getItem('aa_intent_service') || '';
@@ -3399,14 +3399,14 @@ function ContactPage({ onNav }) {
       return s;
     } catch (err) { return ''; }
   })();
-  // If a Services-page card pre-filled the service, skip step 1 ("which
-  // service?") — the user already answered that. Land them on step 2.
-  const [step, setStep] = useStateP(intent ? 2 : 1);
+  // One screen: name, phone, email and service together (Dec 2026 audit:
+  // the old three-step wizard asked for service, segment and timeline before
+  // any contact details). A Services-page card pre-ticks its service.
   const [submitting, setSubmitting] = useStateP(false);
   const [submitted, setSubmitted] = useStateP(false);
   const [sendError, setSendError] = useStateP('');
   const [form, setForm] = useStateP({
-    services: intent ? [intent] : [], entity: '', email: '', phone: '', context: '', timeline: '6-weeks', segment: 'sme',
+    services: intent ? [intent] : [], name: '', entity: '', email: '', phone: '', context: '', timeline: '', segment: '',
     consent: false, marketing: false
   });
   const update = (k, v) => setForm((f) => ({ ...f, [k]: v }));
@@ -3415,12 +3415,18 @@ function ContactPage({ onNav }) {
     services: f.services.includes(s) ? f.services.filter((x) => x !== s) : [...f.services, s],
   }));
 
+  const ready = !!(form.name.trim() && form.phone.trim() && form.email.trim() && form.consent && form.services.length);
+
   const handleSubmit = async () => {
     setSendError('');
     // The success screen promises a reply to this address — validate it like
     // the lead tools do instead of accepting anything non-empty.
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(form.email.trim())) {
       setSendError('That email address doesn’t look right — please check it so we can reply to you.');
+      return;
+    }
+    if ((form.phone.match(/\d/g) || []).length < 7) {
+      setSendError('That phone number looks too short — please include the country or area code.');
       return;
     }
     setSubmitting(true);
@@ -3462,6 +3468,14 @@ function ContactPage({ onNav }) {
               <div style={{ marginTop: 14, fontSize: 14, color: 'var(--aa-charcoal)', lineHeight: 1.75 }}>
                 <div style={{ fontWeight: 600 }}>Office 406, Mai Tower</div>
                 <div style={{ color: 'var(--aa-steel-700)' }}>Al Nahda 1, Dubai, UAE</div>
+              </div>
+            </div>
+
+            <div className="divider-thick">
+              <div className="eyebrow eyebrow--charcoal">Office hours</div>
+              <div style={{ marginTop: 14, fontSize: 14, color: 'var(--aa-charcoal)', lineHeight: 1.75 }}>
+                <div style={{ fontWeight: 600 }}>Monday to Saturday, 10 AM to 6 PM</div>
+                <div style={{ color: 'var(--aa-steel-700)' }}>UAE time (GST, UTC+4). Closed Sunday.</div>
               </div>
             </div>
 
@@ -3520,188 +3534,91 @@ function ContactPage({ onNav }) {
                 Scoping note within two business days.
               </h2>
               <p style={{ fontSize: 15, color: 'var(--aa-steel-700)', lineHeight: 1.65, maxWidth: 420, margin: '0 auto 28px' }}>
-                We received your request for <strong style={{ color: 'var(--aa-charcoal)' }}>{form.services.join(', ')}</strong>.
+                Thank you{form.name.trim() ? ', ' + form.name.trim().split(/\s+/)[0] : ''}. We received your request for <strong style={{ color: 'var(--aa-charcoal)' }}>{form.services.join(', ')}</strong>.
                 A member of the team will reply to <strong style={{ color: 'var(--aa-charcoal)' }}>{form.email}</strong>.
               </p>
               <button className="btn btn--ghost btn--sm" onClick={() => onNav('home')}>Back to home</button>
             </div> :
 
             <>
-            {/* Stepper */}
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', borderBottom: '2px solid var(--aa-charcoal)' }}>
-              {['Service', 'Context', 'Contact'].map((label, i) => {
-                const idx = i + 1;
-                const active = step === idx;
-                const done = step > idx;
-                return (
-                  <div key={label} style={{
-                    padding: '18px 20px',
-                    borderRight: i < 2 ? '1px solid var(--aa-rule)' : 'none',
-                    background: active ? '#fff' : 'var(--aa-surface-off)',
-                    color: active ? 'var(--aa-charcoal)' : 'var(--aa-steel)',
-                    display: 'flex', flexDirection: 'column', gap: 4
-                  }}>
-                    <div className="mono" style={{ fontSize: 11, color: done ? 'var(--aa-positive)' : active ? 'var(--aa-cyan)' : 'var(--aa-steel)' }}>
-                      {done ? '✓ DONE' : `STEP ${String(idx).padStart(2, '0')}`}
-                    </div>
-                    <div style={{ fontSize: 14, fontWeight: 600 }}>{label}</div>
-                  </div>);
-
-              })}
+            <div style={{ padding: '18px 32px', borderBottom: '2px solid var(--aa-charcoal)', background: 'var(--aa-surface-off)' }}>
+              <div style={{ fontSize: 15, fontWeight: 600, color: 'var(--aa-charcoal)' }}>Tell us how to reach you</div>
+              <div style={{ marginTop: 4, fontSize: 13, color: 'var(--aa-steel)' }}>One short form. Fields marked <span style={{ color: 'var(--aa-negative)' }}>*</span> are required.</div>
             </div>
 
-            <div style={{ padding: 32, minHeight: 380 }}>
-              {step === 1 &&
-              <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
-                  <div>
-                    <div className="eyebrow eyebrow--charcoal">Which service lines?</div>
-                    <div style={{ marginTop: 6, fontSize: 13, color: 'var(--aa-steel)' }}>Select all that apply.</div>
-                  </div>
-                  <div role="group" aria-label="Which service lines? Select all that apply." style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12 }}>
-                    {CONTACT_SERVICES.map((s) => {
-                      const on = form.services.includes(s);
-                      return (
-                  <button key={s} onClick={() => toggleService(s)} aria-pressed={on} style={{
-                    padding: '14px 16px', textAlign: 'left',
-                    background: on ? 'var(--aa-charcoal)' : '#fff',
-                    color: on ? '#fff' : 'var(--aa-charcoal)',
-                    border: '1px solid ' + (on ? 'var(--aa-charcoal)' : 'var(--aa-rule-strong)'),
-                    cursor: 'pointer', fontFamily: 'var(--aa-font-sans)', fontSize: 14, fontWeight: 500,
-                    display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8
-                  }}>
-                    <span>{s}</span>
-                    {on && <span aria-hidden="true" style={{ color: 'var(--aa-cyan-text)', fontWeight: 700 }}>✓</span>}
-                  </button>
-                      );
-                    })}
-                  </div>
+            <div style={{ padding: 32, display: 'flex', flexDirection: 'column', gap: 18 }}>
+              <div className="aa-contact-grid">
+                <label className="field">
+                  <div className="field__label">Your name <span style={{ color: 'var(--aa-negative)' }}>*</span></div>
+                  <input className="field__input" autoComplete="name" value={form.name} onChange={(e) => update('name', e.target.value)} placeholder="Full name" />
+                </label>
+                <label className="field">
+                  <div className="field__label">Phone / WhatsApp <span style={{ color: 'var(--aa-negative)' }}>*</span></div>
+                  <input className="field__input" type="tel" autoComplete="tel" value={form.phone} onChange={(e) => update('phone', e.target.value)} placeholder="+971 …" />
+                </label>
+                <label className="field">
+                  <div className="field__label">Email <span style={{ color: 'var(--aa-negative)' }}>*</span></div>
+                  <input className="field__input" type="email" autoComplete="email" value={form.email} onChange={(e) => update('email', e.target.value)} placeholder="name@company.ae" />
+                </label>
+                <label className="field">
+                  <div className="field__label">Company <span style={{ color: 'var(--aa-steel)', fontWeight: 400 }}>(optional)</span></div>
+                  <input className="field__input" autoComplete="organization" value={form.entity} onChange={(e) => update('entity', e.target.value)} placeholder="Company name" />
+                </label>
+              </div>
 
-                  <div className="eyebrow eyebrow--charcoal" style={{ marginTop: 8 }}>Client segment</div>
-                  <div role="group" aria-label="Client segment" style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
-                    {[['gov', 'Government'], ['ent', 'Enterprise'], ['sme', 'SME / family'], ['fin', 'Financial services']].map(([id, lbl]) =>
-                  <button key={id} onClick={() => update('segment', id)} aria-pressed={form.segment === id} style={{
-                    padding: '10px 16px', fontSize: 13,
-                    background: form.segment === id ? 'var(--aa-cyan)' : '#fff',
-                    color: form.segment === id ? '#fff' : 'var(--aa-charcoal)',
-                    border: '1px solid ' + (form.segment === id ? 'var(--aa-cyan)' : 'var(--aa-rule-strong)'),
-                    cursor: 'pointer', fontFamily: 'var(--aa-font-sans)', fontWeight: 600
-                  }}>{lbl}</button>
-                  )}
-                  </div>
+              <div>
+                <div className="field__label">What do you need help with? <span style={{ color: 'var(--aa-negative)' }}>*</span> <span style={{ color: 'var(--aa-steel)', fontWeight: 400 }}>Select all that apply.</span></div>
+                <div role="group" aria-label="What do you need help with? Select all that apply." style={{ display: 'flex', flexWrap: 'wrap', gap: 8, marginTop: 10 }}>
+                  {CONTACT_SERVICES.map((s) => {
+                    const on = form.services.includes(s);
+                    return (
+                      <button key={s} type="button" onClick={() => toggleService(s)} aria-pressed={on} style={{
+                        padding: '8px 12px',
+                        background: on ? 'var(--aa-charcoal)' : '#fff',
+                        color: on ? '#fff' : 'var(--aa-charcoal)',
+                        border: '1px solid ' + (on ? 'var(--aa-charcoal)' : 'var(--aa-rule-strong)'),
+                        cursor: 'pointer', fontFamily: 'var(--aa-font-sans)', fontSize: 13, fontWeight: 500,
+                        display: 'inline-flex', alignItems: 'center', gap: 6
+                      }}>
+                        {on && <span aria-hidden="true" style={{ color: 'var(--aa-cyan)', fontWeight: 700 }}>✓</span>}
+                        <span>{s}</span>
+                      </button>
+                    );
+                  })}
                 </div>
-              }
-              {step === 2 &&
-              <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
-                  {form.services.length > 0 &&
-                  <div style={{
-                    display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 16,
-                    padding: '10px 14px',
-                    background: 'var(--aa-cyan-050)', border: '1px solid var(--aa-cyan-100)',
-                    fontSize: 13, color: 'var(--aa-charcoal)',
-                  }}>
-                    <span>
-                      <span style={{ color: 'var(--aa-steel)', fontWeight: 600, letterSpacing: '0.06em', textTransform: 'uppercase', fontSize: 11, marginRight: 8 }}>{form.services.length > 1 ? 'Services' : 'Service'}</span>
-                      <strong>{form.services.join(', ')}</strong>
-                    </span>
-                    <button onClick={() => setStep(1)} style={{
-                      background: 'transparent', border: 0, padding: 0,
-                      color: 'var(--aa-cyan-text)', fontSize: 12, fontWeight: 600,
-                      letterSpacing: '0.04em', textTransform: 'uppercase',
-                      cursor: 'pointer', fontFamily: 'var(--aa-font-sans)',
-                    }}>Change</button>
-                  </div>
-                  }
-                  <label className="field">
-                    <div className="field__label">Engagement context</div>
-                    <textarea className="field__textarea" rows={5} value={form.context} onChange={(e) => update('context', e.target.value)} placeholder="Describe the engagement, deliverable, jurisdiction and any specific concerns. The more specific, the faster our scoping note." />
-                  </label>
-                  <div className="eyebrow eyebrow--charcoal">Target timeline</div>
-                  <div role="group" aria-label="Target timeline" style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
-                    {[['urgent', 'Within 2 weeks'], ['6-weeks', '6 weeks'], ['quarter', 'This quarter'], ['flex', 'Flexible']].map(([id, lbl]) =>
-                  <button key={id} onClick={() => update('timeline', id)} aria-pressed={form.timeline === id} style={{
-                    padding: '10px 16px', fontSize: 13,
-                    background: form.timeline === id ? 'var(--aa-charcoal)' : '#fff',
-                    color: form.timeline === id ? '#fff' : 'var(--aa-charcoal)',
-                    border: '1px solid ' + (form.timeline === id ? 'var(--aa-charcoal)' : 'var(--aa-rule-strong)'),
-                    cursor: 'pointer', fontFamily: 'var(--aa-font-sans)', fontWeight: 600
-                  }}>{lbl}</button>
-                  )}
-                  </div>
-                </div>
-              }
-              {step === 3 &&
-              <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
-                  <label className="field">
-                    <div className="field__label">Legal entity name <span style={{ color: 'var(--aa-negative)' }}>*</span></div>
-                    <input className="field__input" value={form.entity} onChange={(e) => update('entity', e.target.value)} placeholder="e.g. Authentic Holdings FZ-LLC" />
-                  </label>
-                  <label className="field">
-                    <div className="field__label">Email <span style={{ color: 'var(--aa-negative)' }}>*</span></div>
-                    <input className="field__input" type="email" autoComplete="email" value={form.email} onChange={(e) => update('email', e.target.value)} placeholder="name@entity.ae" />
-                  </label>
-                  <label className="field">
-                    <div className="field__label">Phone / WhatsApp <span style={{ color: 'var(--aa-steel)', fontWeight: 400 }}>(optional)</span></div>
-                    <input className="field__input" type="tel" value={form.phone} onChange={(e) => update('phone', e.target.value)} placeholder="+971 …" />
-                  </label>
-                  <label style={{ display: 'flex', gap: 10, alignItems: 'flex-start', fontSize: 13, color: 'var(--aa-steel-700)', lineHeight: 1.55, cursor: 'pointer' }}>
-                    <input type="checkbox" checked={form.consent} onChange={(e) => update('consent', e.target.checked)} style={{ marginTop: 3, width: 16, height: 16, flexShrink: 0 }} />
-                    <span>I agree to Authentic Accounting processing my details to respond to my enquiry, as described in the <a href={pathForPage('privacy')} onClick={(e) => { e.preventDefault(); onNav('privacy'); }} style={{ color: 'var(--aa-cyan-text)', fontWeight: 600 }}>Privacy Policy</a>. <span style={{ color: 'var(--aa-negative)' }}>*</span></span>
-                  </label>
-                  <label style={{ display: 'flex', gap: 10, alignItems: 'flex-start', fontSize: 13, color: 'var(--aa-steel-700)', lineHeight: 1.55, cursor: 'pointer' }}>
-                    <input type="checkbox" checked={form.marketing} onChange={(e) => update('marketing', e.target.checked)} style={{ marginTop: 3, width: 16, height: 16, flexShrink: 0 }} />
-                    <span>Optional: send me occasional UAE tax &amp; compliance updates. Unsubscribe any time.</span>
-                  </label>
-                  <div style={{ background: 'var(--aa-surface-off)', border: '1px solid var(--aa-rule)', padding: 16, fontSize: 13, color: 'var(--aa-steel-700)', lineHeight: 1.6 }}>
-                    We will respond within two business days.
-                  </div>
-                  {sendError ? <p role="alert" style={{ margin: 0, fontSize: 13, color: 'var(--aa-negative)', lineHeight: 1.5 }}>{sendError}</p> : null}
-                  {(!form.entity.trim() || !form.email.trim() || !form.consent) ?
-                    <p style={{ margin: 0, fontSize: 12, color: 'var(--aa-steel)', lineHeight: 1.5 }}>To send: fill the fields marked <span style={{ color: 'var(--aa-negative)' }}>*</span> and tick the consent box.</p> : null}
-                </div>
-              }
+              </div>
+
+              <label className="field">
+                <div className="field__label">Anything we should know? <span style={{ color: 'var(--aa-steel)', fontWeight: 400 }}>(optional)</span></div>
+                <textarea className="field__textarea" rows={3} value={form.context} onChange={(e) => update('context', e.target.value)} placeholder="Your deadline, the period, the system you use, or the question you have." />
+              </label>
+
+              <label style={{ display: 'flex', gap: 10, alignItems: 'flex-start', fontSize: 13, color: 'var(--aa-steel-700)', lineHeight: 1.55, cursor: 'pointer' }}>
+                <input type="checkbox" checked={form.consent} onChange={(e) => update('consent', e.target.checked)} style={{ marginTop: 3, width: 16, height: 16, flexShrink: 0 }} />
+                <span>I agree to Authentic Accounting processing my details to respond to my enquiry, as described in the <a href={pathForPage('privacy')} onClick={(e) => { e.preventDefault(); onNav('privacy'); }} style={{ color: 'var(--aa-cyan-text)', fontWeight: 600 }}>Privacy Policy</a>. <span style={{ color: 'var(--aa-negative)' }}>*</span></span>
+              </label>
+              <label style={{ display: 'flex', gap: 10, alignItems: 'flex-start', fontSize: 13, color: 'var(--aa-steel-700)', lineHeight: 1.55, cursor: 'pointer' }}>
+                <input type="checkbox" checked={form.marketing} onChange={(e) => update('marketing', e.target.checked)} style={{ marginTop: 3, width: 16, height: 16, flexShrink: 0 }} />
+                <span>Optional: send me occasional UAE tax &amp; compliance updates. Unsubscribe any time.</span>
+              </label>
+              {sendError ? <p role="alert" style={{ margin: 0, fontSize: 13, color: 'var(--aa-negative)', lineHeight: 1.5 }}>{sendError}</p> : null}
+              {!ready ?
+                <p style={{ margin: 0, fontSize: 12, color: 'var(--aa-steel)', lineHeight: 1.5 }}>To send: fill the fields marked <span style={{ color: 'var(--aa-negative)' }}>*</span>, pick at least one service and tick the consent box.</p> : null}
             </div>
 
-            {/* Footer */}
             <div style={{
               padding: '20px 32px', borderTop: '1px solid var(--aa-rule)',
-              display: 'flex', justifyContent: 'space-between', alignItems: 'center',
+              display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 16, flexWrap: 'wrap',
               background: 'var(--aa-surface-off)'
             }}>
-              <button onClick={() => setStep(Math.max(1, step - 1))} disabled={step === 1} style={{
-                background: 'transparent', border: 0, color: step === 1 ? 'var(--aa-steel-300)' : 'var(--aa-charcoal)',
-                fontWeight: 600, fontSize: 13, cursor: step === 1 ? 'default' : 'pointer',
-                fontFamily: 'var(--aa-font-sans)', display: 'flex', alignItems: 'center', gap: 8
-              }}>
-                <LucideHost name="arrow-left" style={{ width: 14, height: 14 }} />
-                Back
-              </button>
-              <div className="mono" style={{ fontSize: 11, color: 'var(--aa-steel)' }}>STEP {step} / 3</div>
-              {step < 3 ?
-              <button
-                className="btn btn--primary btn--sm"
-                onClick={() => setStep(step + 1)}
-                disabled={step === 1 && !form.services.length || step === 2 && !form.context.trim()}
-                style={{
-                  opacity: step === 1 && !form.services.length || step === 2 && !form.context.trim() ? 0.45 : 1,
-                  cursor: step === 1 && !form.services.length || step === 2 && !form.context.trim() ? 'not-allowed' : 'pointer'
-                }}>
-                
-                  Continue
-                  <LucideHost name="arrow-right" style={{ width: 14, height: 14 }} />
-                </button> :
-
+              <div style={{ fontSize: 13, color: 'var(--aa-steel-700)' }}>We will respond within two business days.</div>
               <button
                 className="btn btn--primary btn--sm"
                 onClick={handleSubmit}
-                disabled={submitting || !form.entity.trim() || !form.email.trim() || !form.consent}
-                style={{
-                  opacity: submitting || !form.entity.trim() || !form.email.trim() || !form.consent ? 0.45 : 1,
-                  cursor: submitting || !form.entity.trim() || !form.email.trim() || !form.consent ? 'not-allowed' : 'pointer'
-                }}>
-                
-                  {submitting ? 'Sending…' : 'Send scoping request'}
-                </button>
-              }
+                disabled={submitting || !ready}
+                style={{ opacity: submitting || !ready ? 0.45 : 1, cursor: submitting || !ready ? 'not-allowed' : 'pointer' }}>
+                {submitting ? 'Sending…' : 'Send enquiry'}
+              </button>
             </div>
             </>
             }

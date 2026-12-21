@@ -115,6 +115,30 @@ function AppRoot() {
     }
   }, [page, insightSlug]);
 
+  // Contact clicks: one delegated listener for every WhatsApp, phone and email
+  // link on the site (header, footer, floating button, articles, tools), so
+  // GA4 and Google Ads can count them as enquiries. Capture phase, so it runs
+  // even where a link's own handler stops propagation.
+  useEffect(() => {
+    const onClick = (e) => {
+      const a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a || !window.gtag) return;
+      const href = a.getAttribute('href') || '';
+      let ev = '';
+      if (/^tel:/i.test(href)) ev = 'phone_click';
+      else if (/^https?:\/\/(wa\.me|api\.whatsapp\.com|web\.whatsapp\.com)\//i.test(href)) ev = 'whatsapp_click';
+      else if (/^mailto:/i.test(href)) ev = 'email_click';
+      if (!ev) return;
+      window.gtag('event', ev, {
+        link_url: href.replace(/[?#].*$/, ''),
+        page_path: window.location.pathname,
+        link_text: (a.textContent || a.getAttribute('aria-label') || '').trim().slice(0, 60),
+      });
+    };
+    document.addEventListener('click', onClick, true);
+    return () => document.removeEventListener('click', onClick, true);
+  }, []);
+
   useEffect(() => {
     document.documentElement.style.setProperty('--aa-font-display',
       tweaks.displayFont === 'Archivo Black'

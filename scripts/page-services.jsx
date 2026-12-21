@@ -2,8 +2,8 @@
 const { useState: useStateSvc } = React;
 const { pathForPage, pathForInsight } = window.AARoutes;
 
-// Navigate to the contact wizard with a service pre-selected. The wizard reads
-// `aa_intent_service`, skips step 1 and lands on step 2 with the service chosen.
+// Navigate to the contact form with a service pre-selected. The form reads
+// `aa_intent_service` and starts with that service ticked.
 function goContact(service, onNav) {
   try {
     if (service) sessionStorage.setItem('aa_intent_service', service);
@@ -577,7 +577,7 @@ function VatChecker({ onNav }) {
       const summary = ['Company: ' + f.company, 'Name: ' + f.name, 'Email: ' + f.email, 'Phone: ' + f.phone, 'Turnover 12m: ' + (t12 ? AA_MONEY(t12) : '—'), 'Forward 30d: ' + (fwd ? AA_MONEY(fwd) : '—'), 'Status: ' + status, 'Verdict: ' + v.t, 'Downloaded: ' + downloadDate].join('\n');
       const sent = await aaSubmitLead({ type: 'VAT Registration Check', company: f.company, name: f.name, email: f.email, phone: f.phone, turnover12m: t12 ? AA_MONEY(t12) : '', forward30d: fwd ? AA_MONEY(fwd) : '', status, verdict: v.t, downloadDate, summary, consent: 'Yes', consentAt: new Date().toISOString() });
       setSentOk(sent);
-      if (window.gtag) window.gtag('event', 'generate_lead', { event_category: 'vat', event_label: status });
+      if (window.gtag) window.gtag('event', sent ? 'generate_lead' : 'lead_send_failed', { event_category: 'vat', event_label: status });
       await aaBuildBrandedPdf({
         title: 'Your UAE VAT Registration Check',
         subtitle: '5% VAT · registration thresholds',
@@ -920,7 +920,7 @@ function CorpTaxEstimator({ onNav }) {
       const summary = ['Company: ' + f.company, 'Name: ' + f.name, 'Email: ' + f.email, 'Phone: ' + f.phone, 'Profit: ' + AA_MONEY(profit), 'Revenue: ' + (revenue ? AA_MONEY(revenue) : '—'), 'Free zone: ' + (f.freezone ? 'Yes' : 'No'), 'Year-end: ' + MONTHS[yeIdx], 'Estimated CT: ' + AA_MONEY(ct), 'Effective rate: ' + effRate.toFixed(1) + '%', 'Verdict: ' + v.t, 'Downloaded: ' + downloadDate].join('\n');
       const sent = await aaSubmitLead({ type: 'Corporate Tax Estimate', company: f.company, name: f.name, email: f.email, phone: f.phone, profit: AA_MONEY(profit), revenue: revenue ? AA_MONEY(revenue) : '', freezone: f.freezone ? 'Yes' : 'No', yearEnd: MONTHS[yeIdx], estimatedCT: AA_MONEY(ct), effectiveRate: effRate.toFixed(1) + '%', verdict: v.t, downloadDate, summary, consent: 'Yes', consentAt: new Date().toISOString() });
       setSentOk(sent);
-      if (window.gtag) window.gtag('event', 'generate_lead', { event_category: 'corporate-tax', event_label: v.t });
+      if (window.gtag) window.gtag('event', sent ? 'generate_lead' : 'lead_send_failed', { event_category: 'corporate-tax', event_label: v.t });
       await aaBuildBrandedPdf({
         title: 'Your UAE Corporate Tax Estimate',
         subtitle: '9% Federal Corporate Tax · indicative figures',

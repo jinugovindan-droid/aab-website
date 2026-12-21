@@ -1193,6 +1193,7 @@ RELATED_READING = {
         ("insight", "ifrs-financial-statements-uae", "IFRS financial statements in the UAE"),
         ("insight", "reconciliation-resolve-to-zero", "Reconciliation: resolve to zero"),
         ("insight", "control-framework-erp-migrations", "Controls through ERP migrations"),
+        ("page", "tool-gratuity", "UAE gratuity calculator"),
     ],
     "service-valuations": [
         ("insight", "cost-of-equity-gcc-buildup", "Cost of equity in the GCC"),
@@ -1212,6 +1213,7 @@ RELATED_READING = {
         ("insight", "ifrs-financial-statements-uae", "IFRS financial statements in the UAE"),
         ("insight", "bookkeeping-foundation", "Bookkeeping as the foundation"),
         ("insight", "management-accounts-that-drive-decisions", "Management accounts that drive decisions"),
+        ("page", "tool-gratuity", "UAE gratuity calculator"),
     ],
     "service-tax-planning": [
         ("insight", "economic-substance-regulations-uae", "ESR cancelled: what replaced it"),
@@ -1264,6 +1266,7 @@ RELATED_READING = {
         ("insight", "uae-vat-guide-dubai", "UAE VAT guide"),
         ("insight", "designated-zone-reclassification", "Designated zones & VAT"),
         ("page", "service-vat", "VAT compliance service"),
+        ("page", "tool-vat", "UAE VAT calculator"),
     ],
     "service-tax-advisory": [
         ("insight", "free-zone-qualifying-income", "Free-zone qualifying income"),
@@ -1274,16 +1277,20 @@ RELATED_READING = {
         ("insight", "free-zone-qualifying-income", "Free-zone qualifying income"),
         ("insight", "ifrs-financial-statements-uae", "IFRS financial statements in the UAE"),
         ("page", "e-invoicing", "E-invoicing readiness check"),
+        ("page", "tool-gratuity", "UAE gratuity calculator"),
     ],
     "location-sharjah": [
         ("insight", "designated-zone-reclassification", "Designated zones & VAT"),
         ("insight", "uae-vat-guide-dubai", "UAE VAT guide"),
         ("page", "service-vat", "VAT registration checker"),
+        ("page", "tool-gratuity", "UAE gratuity calculator"),
+        ("page", "tool-vat", "UAE VAT calculator"),
     ],
     "location-ajman": [
         ("insight", "bookkeeping-foundation", "Bookkeeping as the foundation"),
         ("insight", "uae-vat-5-percent-primer", "The 5% VAT primer"),
         ("page", "service-corporate-tax", "Corporate Tax estimator"),
+        ("page", "tool-gratuity", "UAE gratuity calculator"),
     ],
     "location-ras-al-khaimah": [
         ("insight", "designated-zone-reclassification", "Designated zones & VAT"),
@@ -1325,26 +1332,31 @@ RELATED_READING = {
         ("insight", "protecting-cash-flow-downturn", "Protecting cash flow in a downturn"),
         ("insight", "ifrs-financial-statements-uae", "IFRS financial statements in the UAE"),
         ("insight", "uae-vat-guide-dubai", "UAE VAT guide"),
+        ("page", "tool-gratuity", "UAE gratuity calculator"),
     ],
     "industry-trading": [
         ("insight", "designated-zone-reclassification", "Designated zones & VAT"),
         ("insight", "uae-vat-guide-dubai", "UAE VAT guide"),
         ("insight", "reconciliation-resolve-to-zero", "Reconciliation: resolve to zero"),
+        ("page", "tool-vat", "UAE VAT calculator"),
     ],
     "industry-hospitality": [
         ("insight", "management-accounts-that-drive-decisions", "Management accounts that drive decisions"),
         ("insight", "uae-vat-5-percent-primer", "The 5% VAT primer"),
         ("insight", "protecting-cash-flow-downturn", "Protecting cash flow in a downturn"),
+        ("page", "tool-gratuity", "UAE gratuity calculator"),
     ],
     "industry-ecommerce": [
         ("insight", "uae-vat-guide-dubai", "UAE VAT guide"),
         ("insight", "prepare-erp-for-uae-e-invoicing", "Getting your ERP e-invoicing ready"),
         ("insight", "reconciliation-resolve-to-zero", "Reconciliation: resolve to zero"),
+        ("page", "tool-vat", "UAE VAT calculator"),
     ],
     "industry-manufacturing": [
         ("insight", "control-framework-erp-migrations", "Controls through ERP migrations"),
         ("insight", "ifrs-financial-statements-uae", "IFRS financial statements in the UAE"),
         ("insight", "prepare-erp-for-uae-e-invoicing", "Getting your ERP e-invoicing ready"),
+        ("page", "tool-gratuity", "UAE gratuity calculator"),
     ],
 }
 
