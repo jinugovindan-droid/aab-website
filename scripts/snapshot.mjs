@@ -244,6 +244,20 @@ const norm = (s) => s
   // Shared tool libraries are plumbing, not page content.
   .replace(/<script defer src="dist\/lib\/[^"]+"><\/script>\s*/g, '')
   .replace(/<section data-aa-volatile[\s\S]*?<\/section>/, '');
+// What counts as a change for the sitemap lastmod: the page's own title,
+// meta description and <main> content. Site-wide chrome (header, footer, the
+// organisation JSON-LD in <head>) changes every page at once and is not a
+// change to any page's content; Google asks for lastmod to move only on
+// significant changes to the main content. Pages without a <main> fall back
+// to the whole document.
+const significant = (s) => {
+  const n = norm(s);
+  const main = n.match(/<main\b[\s\S]*<\/main>/);
+  if (!main) return n;
+  const title = (n.match(/<title>[\s\S]*?<\/title>/) || [''])[0];
+  const desc = (n.match(/<meta name="description"[^>]*>/) || [''])[0];
+  return title + '\n' + desc + '\n' + main[0];
+};
 const gitShow = (relPath) => {
   try { return execFileSync('git', ['show', 'HEAD:' + relPath.replace(/\\/g, '/')], { cwd: ROOT, maxBuffer: 16 * 1024 * 1024 }).toString('utf8'); }
   catch { return null; } // new file — counts as changed
@@ -255,7 +269,7 @@ for (const c of captures) {
   const finalHtml = injectRootSafe(pageHtml, c.body);
   await writeFile(c.file, finalHtml, 'utf8');
   const prev = gitShow(relative(ROOT, c.file));
-  if (prev === null || norm(prev.replace(/\r\n/g, '\n')) !== norm(finalHtml.replace(/\r\n/g, '\n'))) changedUrls.add(c.url);
+  if (prev === null || significant(prev.replace(/\r\n/g, '\n')) !== significant(finalHtml.replace(/\r\n/g, '\n'))) changedUrls.add(c.url);
 }
 
 // Honest sitemap lastmod: prerender stamps every static page "today"; restore
