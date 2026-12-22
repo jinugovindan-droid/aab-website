@@ -271,6 +271,30 @@ INSIGHTS = [
      "excerpt": "Ministerial Decision 256 of 2026 puts a figure on the cash rule in Article 54(3) of the VAT Executive Regulation: no input VAT on a supply paid, or intended to be paid, in cash above AED 100,000, with a second threshold of AED 1,000,000 for all such supplies in 12 consecutive months. It applies to supplies dated on or after 1 January 2027. What counts as cash, the rule against splitting, and what to do before January.",
      "chips": ["AED 100,000", "AED 1m in 12 months", "From 1 Jan 2027"],
      "published": True},
+    {"slug": "md-269-e-invoicing-exclusions",
+     "seoTitle": "Ministerial Decision 269 of 2026: New E-Invoicing Exclusions", "seoDesc": "MD 269 of 2026 rewrites the e-invoicing exclusions: board member duties, individuals who are not Taxable Persons, and imports under AED 1,000 to 30 June 2027.",
+     "tag": "E-Invoicing", "date": "21 Dec 2026", "added": "22 Dec 2026", "read": "5 min",
+     "title": "Three new e-invoicing exclusions: Ministerial Decision 269 of 2026 rewrites the list.",
+     "author": "CA Kiran Prasad S", "reviewer": "Jinu Govindan", "reference": "Ministerial Decision No. 269 of 2026 amending Ministerial Decision No. 243 of 2025 on the Electronic Invoicing System; Ministry of Finance announcement of 21 December 2026",
+     "excerpt": "Ministerial Decision 269 of 2026 replaces the list of transactions excluded from UAE e-invoicing. Three cases are new: duties a board member performs for the board or its sub-committees, business transactions of an individual who is not a Taxable Person, and imports with a customs value of AED 1,000 or less cleared through a VAT-registered import agent by 30 June 2027. The full list as it now reads, and what to set up before go-live.",
+     "chips": ["Board members", "Imports ≤ AED 1,000", "To 30 Jun 2027"],
+     "published": True},
+    {"slug": "tax-procedures-law-amendments-2026",
+     "seoTitle": "UAE Tax Procedures Law Amendments 2026: Decree-Law 15 of 2026", "seoDesc": "Federal Decree-Law 15 of 2026: substance over form in FTA audits, voluntary disclosure limits, six months to correct estimated assessments, refunds held.",
+     "tag": "Compliance", "date": "11 Dec 2026", "added": "22 Dec 2026", "read": "7 min",
+     "title": "The Tax Procedures Law changes: substance over form, voluntary disclosures and refunds under Decree-Law 15 of 2026.",
+     "author": "Jinu Kurikesu", "reviewer": "Jinu Govindan", "reference": "Federal Decree-Law No. 15 of 2026 amending Federal Decree-Law No. 28 of 2022 on Tax Procedures (FTA consolidated text published 11 December 2026), Arts 10(3), 16(5), 17, 18, 23(2)(a), 26(1), 29(5), 39, 40, 46, 50(3), 52 and 55 bis; Ministry of Finance announcement of 11 December 2026",
+     "excerpt": "Federal Decree-Law No. 15 of 2026, issued on 2 October and announced on 11 December, amends the Tax Procedures Law behind every VAT and Corporate Tax return. An auditor may now accept a tax treatment on other evidence when documents are missing; a voluntary disclosure can no longer reduce tax the FTA has assessed; an estimated assessment must be amended for new documents within six months; reconsideration can take late evidence for a reason; and refunds may be held while transactions are verified.",
+     "chips": ["Substance over form", "Six-month window", "Refunds held"],
+     "published": True},
+    {"slug": "ctp013-ctp014-tax-loss-transfer",
+     "seoTitle": "FTA CTP013 and CTP014: Transferring Corporate Tax Losses", "seoDesc": "FTA CTP013 and CTP014: one owner must hold 75% of both companies, unbroken from the start of the loss period to the end of the period the loss is used.",
+     "tag": "Corporate Tax", "date": "27 Nov 2026", "added": "22 Dec 2026", "read": "5 min",
+     "title": "Moving a tax loss between companies: one 75% owner, without a break, under FTA clarifications CTP013 and CTP014.",
+     "author": "CA Kiran Prasad S", "reviewer": "Jinu Govindan", "reference": "FTA Public Clarifications CTP013 and CTP014 (27 November 2026); Article 38(1) of Federal Decree-Law No. 47 of 2022 on the Taxation of Corporations and Businesses",
+     "excerpt": "Two FTA Public Clarifications of 27 November settle how the 75% ownership test works when a Corporate Tax loss moves between companies under Article 38. CTP013: the 75% must be held by one owner, so two 50% shareholders do not qualify. CTP014: the ownership must run from the start of the period in which the loss arose to the end of the period in which it is used, with the FTA’s examples for a new subsidiary and a mid-year acquisition.",
+     "chips": ["One 75% owner", "No aggregation", "Continuous ownership"],
+     "published": True},
     {"slug": "taxp010-free-zone-designated-zone",
      "seoTitle": "FTA TAXP010: Free Zone vs Designated Zone (CT, VAT, Excise)", "seoDesc": "FTA TAXP010: a VAT designated zone is not automatically a Corporate Tax designated zone. The four zone tests, and what free-zone distributors must check.",
      "tag": "Corporate Tax", "date": "12 Oct 2026", "read": "6 min",
@@ -317,10 +341,10 @@ INSIGHTS = [
      "published": True},
     {"slug": "fta-decision-13-supplier-verification",
      "seoTitle": "FTA Decision No. 13 of 2026: Supplier Checks for Input VAT", "seoDesc": "FTA Decision No. 13 of 2026, in force since 1 October: which supplier checks apply before you claim input VAT, the three thresholds, and a free checker.",
-     "tag": "VAT", "date": "20 Aug 2026", "updated": "21 Dec 2026", "read": "10 min",
+     "tag": "VAT", "date": "20 Aug 2026", "updated": "22 Dec 2026", "read": "11 min",
      "title": "Supplier checks before you claim input VAT: what changes on 1 October 2026.",
-     "author": "Jinu Kurikesu", "reviewer": "Jinu Govindan", "reference": "FTA Decision No. 13 of 2026; Article 54 bis of Federal Decree-Law No. 8 of 2017 on VAT, as inserted by Federal Decree-Law No. 16 of 2025; Federal Decree-Law No. 28 of 2022 on Tax Procedures",
-     "excerpt": "FTA Decision No. 13 of 2026 takes effect on 1 October and reached the FTA website on 20 August. It does not make input VAT conditional on supplier checks; both limbs of Article 54 bis require tax evasion in the chain. What it removes is the defence that you could not have known. The three thresholds, the AED 10,000 let-off that switches itself off, and the two points the Decision leaves open.",
+     "author": "Jinu Kurikesu", "reviewer": "Jinu Govindan", "reference": "FTA Decision No. 13 of 2026; Article 54 bis of Federal Decree-Law No. 8 of 2017 on VAT, as inserted by Federal Decree-Law No. 16 of 2025; Federal Decree-Law No. 28 of 2022 on Tax Procedures; FTA Public Clarification VATP048 (11 November 2026)",
+     "excerpt": "FTA Decision No. 13 of 2026 takes effect on 1 October and reached the FTA website on 20 August. It does not make input VAT conditional on supplier checks; both limbs of Article 54 bis require tax evasion in the chain. What it removes is the defence that you could not have known. The three thresholds, the AED 10,000 let-off that switches itself off, the two points the Decision leaves open, and what the FTA’s clarification VATP048 of 11 November adds.",
      "published": True},
     {"slug": "small-business-relief-evidence-test",
      "seoTitle": "Small Business Relief UAE: How to Prove You Qualify", "seoDesc": "The AED 3m test looks at every tax period since June 2023. Which revenue counts, what records the law actually requires, and how long to keep them.",
@@ -1388,7 +1412,7 @@ def build_jsonld(page, slug):
         if iso:
             block["datePublished"] = iso
             # Honest freshness: revised articles carry their real revision date.
-            block["dateModified"] = iso_date(a.get("updated", "")) or iso
+            block["dateModified"] = iso_date(a.get("updated", "")) or iso_date(a.get("added", "")) or iso
         # Article rich results want a large image: the article's own share card
         # (1200x630, scripts/make-article-og.mjs) when one exists, the site card otherwise.
         card = os.path.join(ROOT, "assets", "og", "article-%s.jpg" % a["slug"])
@@ -1627,7 +1651,7 @@ def write_sitemap():
             # Articles carry their real publish (or revision) date, not the
             # prerender date — a uniform, ever-changing lastmod teaches
             # crawlers to distrust it.
-            rows.append((SITE_ORIGIN + "/insights/" + a["slug"], "0.6", "monthly", iso_date(a.get("updated", "")) or iso_date(a["date"]) or today))
+            rows.append((SITE_ORIGIN + "/insights/" + a["slug"], "0.6", "monthly", iso_date(a.get("updated", "")) or iso_date(a.get("added", "")) or iso_date(a["date"]) or today))
 
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
@@ -1753,7 +1777,7 @@ def main():
             html = re.sub(r'(<meta property="og:image:alt" content=")[^"]*("/>)', lambda m: m.group(1) + esc(strip_period(a["title"]), attr=True) + m.group(2), html, count=1)
         iso = iso_date(a["date"])
         if iso:
-            mod = iso_date(a.get("updated", "")) or ""
+            mod = iso_date(a.get("updated", "")) or iso_date(a.get("added", "")) or ""
             extra = '\n  <meta property="article:published_time" content="%s"/>' % iso
             if mod and mod != iso:
                 extra += '\n  <meta property="article:modified_time" content="%s"/>' % mod

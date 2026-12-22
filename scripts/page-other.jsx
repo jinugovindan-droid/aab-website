@@ -528,6 +528,7 @@ function EInvoiceGuideLinks({ onNav, current }) {
     ['uae-e-invoicing-deadlines-phases', 'UAE e-invoicing deadlines and phases'],
     ['choosing-accredited-service-provider-asp', 'Choosing an Accredited Service Provider (ASP)'],
     ['prepare-erp-for-uae-e-invoicing', 'Getting your ERP ready for e-invoicing'],
+    ['md-269-e-invoicing-exclusions', 'The new exclusions in Ministerial Decision 269 of 2026'],
   ].filter(([s]) => s !== current);
   return (
     <div style={{ marginTop: 36, borderTop: '1px solid var(--aa-rule)', paddingTop: 20 }}>
@@ -681,6 +682,7 @@ function EInvoiceExplainedBody({ onNav }) {
         <li><strong>new:</strong> imports through a VAT-registered import agent (Article&nbsp;50 of the VAT Executive Regulation), with the agent’s related fees, where the customs value is AED&nbsp;1,000 or less and the goods clear customs by 30&nbsp;June&nbsp;2027;</li>
         <li>any other transaction the Minister determines.</li>
       </ul>
+      <p><a href={pathForInsight('md-269-e-invoicing-exclusions')} onClick={(e) => { e.preventDefault(); onNav('insight', 'md-269-e-invoicing-exclusions'); }} style={{ color: 'var(--aa-cyan-text)', fontWeight: 600, textDecoration: 'none' }}>The three new exclusions in Ministerial Decision 269, in detail →</a></p>
       <p>Businesses in those sectors should take specific advice. The rules apply across the UAE — including free zone companies — based on annual revenue thresholds, under Ministerial Decisions 243 and 244 of 2025 (as amended in 2026) issued by the Ministry of Finance.</p>
 
       <h2 style={H3}>4. Why the UAE is doing this</h2>
@@ -2085,6 +2087,18 @@ function SupplierVerificationBody({ onNav }) {
 
       <Article54Tree />
 
+      <h2 style={H3}>What the FTA said on 11 November: VATP048</h2>
+      <p style={{ fontSize: 13, color: 'var(--aa-steel)', marginTop: -8 }}>This section was added to the page on 22 December 2026.</p>
+      <p>The Federal Tax Authority published its guidance on this Decision on 11&nbsp;November&nbsp;2026: <strong>VAT Public Clarification VATP048</strong>, <em>Verification of the Validity and Integrity of the Supplies before Deduction of Input Tax</em>. It confirms the reading above, and adds four practical points.</p>
+      <ul>
+        <li><strong>It only bites where evasion is established.</strong> The Decision &ldquo;is only applicable in the cases where the FTA established that Tax Evasion occurred&rdquo;, and the clarification recalls that under Article&nbsp;51 of the Tax Procedures Law the burden of proving evasion lies with the Authority.</li>
+        <li><strong>Compliance is a safe harbour.</strong> Where evasion occurred and you were not actually aware of it, you &ldquo;will not be considered&rdquo; to have been someone who should have been aware &ldquo;if the Taxable Person proves that it complied&rdquo; with the Decision. The FTA also says taxpayers are not required to apply the measures to every supply received, but that building them into normal processes gives the documentary evidence to rely on.</li>
+        <li><strong>How the checks can be done.</strong> Meeting an individual supplier can be in person or by phone or video call. A company&rsquo;s incorporation can be checked in official databases, such as the ADGM or DIFC registers, or from its certificate of incorporation or UAE trade licence. The place of business can be checked on web mapping and navigation platforms, or by a visit. For the bank confirmation above AED&nbsp;375,000, an IBAN letter issued by a UAE bank to the supplier is given as an example.</li>
+        <li><strong>Payment red flags.</strong> A third party in the payment chain, or payment to an account outside the supplier&rsquo;s country of incorporation, needs a reasonable commercial explanation that is kept on file.</li>
+      </ul>
+      <p>Its eight examples show where the FTA draws the line. A buyer who dealt with a curtain supplier only on WhatsApp and never checked his identity, on an AED&nbsp;10,000 job (not below the exception, which needs <em>less than</em> AED&nbsp;10,000), would be regarded as having &ldquo;should have been aware&rdquo;. So would a hotel that accepted bed sheets at AED&nbsp;200 a set against a market price of AED&nbsp;400 to AED&nbsp;800 without asking why, and a bakery that accepted three invoices from different companies for one furniture order &ldquo;for convenience&rdquo;. A buyer who visited the supplier&rsquo;s warehouse, and a clinic that collects serial numbers and customs papers and re-checks its usual wholesaler every year, meet the requirements.</p>
+      <p>VATP048 was issued before Ministerial Decision No.&nbsp;256 of 2026 and still says the cash thresholds &ldquo;will be specified&rdquo; by a decision of the Minister; that figure is now AED&nbsp;100,000 a supply (see below). It does not answer the open questions further down this page.</p>
+
       <h2 style={H3}>Does this apply to you?</h2>
       <p>Every VAT-registered business that deducts input tax. There is no sectoral carve-out, no government or regulated-entity exception, and nothing in the six pages excludes free zone or designated zone companies &mdash; designated zone status affects where a supply of goods takes place, not a taxable person&rsquo;s deduction. Imports and reverse-charge supplies are caught as well: the Decision&rsquo;s own definition of input tax expressly covers tax due &ldquo;when conducting an Import&rdquo;.</p>
       <p>The only exception is monetary, and it is narrower than it looks.</p>
@@ -2137,11 +2151,11 @@ function SupplierVerificationBody({ onNav }) {
       </div>
 
       <h2 style={H3}>Once per supplier</h2>
-      <p><strong>Identity.</strong> Where the supplier is a natural person: a copy of the Emirates ID or passport, and &mdash; the part that will surprise people &mdash; you must meet them, in person or virtually, before the supply. Where the supplier is a company: verify incorporation through official records and obtain identification for the authorised representative. <strong>The meeting requirement does not apply to companies.</strong></p>
+      <p><strong>Identity.</strong> Where the supplier is a natural person: a copy of the Emirates ID or passport, and &mdash; the part that will surprise people &mdash; you must meet them, in person or virtually, before the supply (VATP048 accepts a phone or video call). Where the supplier is a company: verify incorporation through official records and obtain identification for the authorised representative. <strong>The meeting requirement does not apply to companies.</strong></p>
       <p><strong>Place of business.</strong> Verify that the supplier has a real place of business, electronically or by visiting, and that it is consistent with what they actually do.</p>
       <p><strong>Risk indicators.</strong> Three of them: an address changed more than twice in the previous 12&nbsp;months; key employees &mdash; managers, or the people you deal with &mdash; changed more than twice in the previous 12&nbsp;months; and commercial transactions disproportionate or unexpected in volume, value or nature against the size and history of that supplier&rsquo;s business. Where an indicator is present, the Decision requires you to obtain and document a reasonable explanation. <strong>It does not tell you to stop dealing with the supplier.</strong> It tells you to write the file note.</p>
       <p><strong>Above AED&nbsp;375,000 with one supplier</strong>, two more: a written confirmation from an authorised bank in the State that the supplier holds a bank account, carrying no relevant reservations or conditions &mdash; usefully, it need not be issued to you &mdash; and a documented review of publicly available reviews and media coverage from reliable sources.</p>
-      <p>That bank letter is the hardest operational ask in the instrument, and it has an obvious gap. &ldquo;An authorised bank in the State&rdquo; means a UAE bank; a non-resident supplier will not hold one; and the Decision offers no alternative test while plainly bringing imports into scope. That is a question for the FTA, not one we can answer for you.</p>
+      <p>That bank letter is the hardest operational ask in the instrument, and it has an obvious gap. &ldquo;An authorised bank in the State&rdquo; means a UAE bank; a non-resident supplier will not hold one; and the Decision offers no alternative test while plainly bringing imports into scope. That is a question for the FTA, not one we can answer for you. VATP048 gives an IBAN letter from a UAE bank as an example and does not deal with non-resident suppliers.</p>
 
       <h2 style={H3}>Every invoice</h2>
       <p>The workload is asymmetric, and this is the part most easily overlooked. The <strong>supplier</strong> file is annual &mdash; Article&nbsp;5 requires verification when you deal with a supplier for the first time, or on recurrent dealings where they have not been verified in the previous 12&nbsp;months. The <strong>supply</strong> check under Article&nbsp;4 runs on every taxable supply you receive that is not inside the AED&nbsp;10,000 exception.</p>
@@ -2165,7 +2179,7 @@ function SupplierVerificationBody({ onNav }) {
       <h2 style={H3}>Two things the Decision leaves open</h2>
       <p><strong>Does this catch supplies received before 1&nbsp;October but deducted on or after it?</strong> The Decision is silent &mdash; no transitional provision and no grandfathering, in either language version. There are textual pulls both ways. Article&nbsp;2 scopes the Decision to verification &ldquo;before deduction of Input Tax&rdquo;, which points at the deduction date; but the duty to meet a natural-person supplier arises before the supply, which cannot be complied with retrospectively at all. We will not resolve that for you. The practical answer is the one that is right under either reading: start applying this to new suppliers and new purchases now.</p>
       <p><strong>From what point is the AED&nbsp;10,000 exception lost once you cross AED&nbsp;100,000 with a supplier?</strong> Article&nbsp;6(2) says only that the exception &ldquo;shall not apply&rdquo;. No commencement point, no retrospective-adjustment mechanism, nothing on curing supplies already deducted. The prudent operating position &mdash; verify the supplier as soon as the forward-looking limb makes AED&nbsp;100,000 foreseeable, on signing the framework contract rather than on crossing the line mid-year &mdash; is defensible under either answer.</p>
-      <p>There is a third gap worth naming. Article&nbsp;54&nbsp;bis has referred to &ldquo;the measures, procedures and conditions determined by the Authority&rdquo; since 1&nbsp;January&nbsp;2026, but the Decision determining them took effect on 1&nbsp;October&nbsp;2026. We found no earlier instrument specifying them for that nine-month window, and we cannot confirm that none exists. The position for that period is unclear.</p>
+      <p>There is a third gap worth naming. Article&nbsp;54&nbsp;bis has referred to &ldquo;the measures, procedures and conditions determined by the Authority&rdquo; since 1&nbsp;January&nbsp;2026, but the Decision determining them took effect on 1&nbsp;October&nbsp;2026. We found no earlier instrument specifying them for that nine-month window, and we cannot confirm that none exists. The position for that period is unclear. The FTA&rsquo;s clarification VATP048 of 11&nbsp;November does not address any of the three.</p>
 
       <Decision13Timeline />
 
@@ -2182,7 +2196,7 @@ function SupplierVerificationBody({ onNav }) {
         <li><strong>Decide your position on cash payments</strong> now, in writing, while it is a policy choice rather than an audit answer &mdash; and tag cash-settled purchase invoices in the ledger, because the Executive Regulation bars input tax on cash purchases above the Minister&rsquo;s threshold (Article&nbsp;54(3), added by Cabinet Decision No.&nbsp;149 of 2026) &mdash; AED&nbsp;100,000 a supply from 1&nbsp;January&nbsp;2027 under Ministerial Decision No.&nbsp;256 of 2026.</li>
       </ul>
 
-      {artNote('Written on 20 August 2026 from the FTA’s published text of Decision No. 13 of 2026 and the consolidated VAT Law published by the Ministry of Finance (the consolidation of 28 November 2025, which carries Article 54 bis as inserted by Federal Decree-Law No. 16 of 2025). Article 54 bis is quoted from the UAE legislation portal, uaelegislation.gov.ae. Tax Evasion is defined at Article 1 of Federal Decree-Law No. 28 of 2022 on Tax Procedures. The FTA had issued no guidance on this Decision at that date, and we found no published commentary on it. Updated 11 September 2026 for Cabinet Decision No. 149 of 2026, which adds Article 54(3) to the Executive Regulation from 1 October 2026; the Minister’s decision setting the cash threshold had not been published at that date. Checked again on 22 September 2026: the FTA’s page for the Decision still carries the text alone, with no guide or clarification, and the cash threshold is still to be set. The English texts are unofficial translations; the Arabic governs. Updated 21 December 2026 for Ministerial Decision No. 256 of 2026 (issued 25 November 2026), which sets the cash threshold for supplies dated on or after 1 January 2027. We will update this page again when FTA guidance is published. General information on published law, not advice on your own position.')}
+      {artNote('Written on 20 August 2026 from the FTA’s published text of Decision No. 13 of 2026 and the consolidated VAT Law published by the Ministry of Finance (the consolidation of 28 November 2025, which carries Article 54 bis as inserted by Federal Decree-Law No. 16 of 2025). Article 54 bis is quoted from the UAE legislation portal, uaelegislation.gov.ae. Tax Evasion is defined at Article 1 of Federal Decree-Law No. 28 of 2022 on Tax Procedures. The FTA had issued no guidance on this Decision at that date, and we found no published commentary on it. Updated 11 September 2026 for Cabinet Decision No. 149 of 2026, which adds Article 54(3) to the Executive Regulation from 1 October 2026; the Minister’s decision setting the cash threshold had not been published at that date. Checked again on 22 September 2026: the FTA’s page for the Decision still carries the text alone, with no guide or clarification, and the cash threshold is still to be set. The English texts are unofficial translations; the Arabic governs. Updated 21 December 2026 for Ministerial Decision No. 256 of 2026 (issued 25 November 2026), which sets the cash threshold for supplies dated on or after 1 January 2027. Updated 22 December 2026 for FTA Public Clarification VATP048 (issued 11 November 2026), which also notes that a Public Clarification does not amend the law. General information on published law, not advice on your own position.')}
 
       <div style={{ marginTop: 28, borderTop: '1px solid var(--aa-rule)', paddingTop: 20 }}>
         <div className="eyebrow eyebrow--charcoal" style={{ marginBottom: 12 }}>Related</div>
@@ -3074,8 +3088,222 @@ function CashThresholdInputVat2027Body({ onNav }) {
   );
 }
 
+function EInvoiceExclusionsMD269Body({ onNav }) {
+  const link = (page, label) => (
+    <a href={pathForPage(page)} onClick={(e) => { e.preventDefault(); onNav(page); }}
+      style={{ color: 'var(--aa-cyan-text)', fontWeight: 600, textDecoration: 'none' }}>{label}</a>
+  );
+  const ilink = (slug, label) => (
+    <a href={pathForInsight(slug)} onClick={(e) => { e.preventDefault(); onNav('insight', slug); }}
+      style={{ color: 'var(--aa-cyan-text)', fontWeight: 600, textDecoration: 'none' }}>{label}</a>
+  );
+  return (
+    <div className="container" style={ART}>
+      <p style={LEAD}>Ministerial Decision No.&nbsp;269 of 2026, announced by the Ministry of Finance on 21&nbsp;December, replaces the list of transactions excluded from the e-invoicing system in Article&nbsp;4(1) of Ministerial Decision No.&nbsp;243 of 2025. Three cases are named for the first time: <strong>a board member&rsquo;s duties</strong>, <strong>business transactions of an individual who is not a Taxable Person</strong>, and <strong>low-value imports cleared through a VAT-registered import agent</strong> until 30&nbsp;June&nbsp;2027. The Decision takes effect on the date it is published in the Official Gazette.</p>
+
+      <div style={{ borderLeft: '3px solid var(--aa-cyan)', background: 'var(--aa-surface-off)', padding: '16px 20px', margin: '0 0 28px' }}>
+        <div className="eyebrow eyebrow--charcoal" style={{ marginBottom: 8 }}>In short &middot; in force on publication in the Official Gazette</div>
+        <ul style={{ margin: 0, paddingLeft: 20, display: 'grid', gap: 6, fontSize: 15.5, lineHeight: 1.6 }}>
+          <li><strong>Board members:</strong> duties a board member performs for that board or any of its sub-committees are excluded (Art.&nbsp;4(1)(g)).</li>
+          <li><strong>Individuals:</strong> business transactions carried out by a natural person who is not a Taxable Person are excluded (Art.&nbsp;4(1)(h)).</li>
+          <li><strong>Low-value imports:</strong> imports through an import agent are excluded, with the agent&rsquo;s own charges to the importer, where the customs value is AED&nbsp;1,000 or less, the agent is VAT-registered, and the goods clear customs by 30&nbsp;June&nbsp;2027 (Art.&nbsp;4(1)(i)).</li>
+          <li><strong>Two time limits</strong> stay in the list: air cargo for 24 months from the system&rsquo;s start, and transactions between members of one tax group for 24 months from 1&nbsp;January&nbsp;2027.</li>
+        </ul>
+      </div>
+
+      <h2 style={H3}>The list as it now reads</h2>
+      <p>Article&nbsp;2 of the Decision replaces Clause&nbsp;1 of Article&nbsp;4 in full. Excluded transactions are now:</p>
+      <ul>
+        <li>(a) transactions by government entities in a sovereign capacity that are not in competition with the private sector, as the VAT Law defines them;</li>
+        <li>(b) international passenger transport by an airline where an electronic ticket is issued, and (c) services provided directly to those passengers that are ancillary to it, where an Electronic Miscellaneous Document is issued;</li>
+        <li>(d) international transport of goods by an airline where an airway bill is issued, for 24 months from the date the e-invoicing system becomes effective;</li>
+        <li>(e) financial services that are exempt from VAT, including those zero-rated under Article&nbsp;42 of the VAT Executive Regulation;</li>
+        <li>(f) transactions between members of the same tax group, for 24 months from 1&nbsp;January&nbsp;2027;</li>
+        <li>(g) duties performed by a board member for that board or any of its sub-committees;</li>
+        <li>(h) business transactions carried out by a natural person who is not a Taxable Person;</li>
+        <li>(i) imports through an import agent under Article&nbsp;50 of the VAT Executive Regulation, on the conditions below;</li>
+        <li>(j) any other business transaction the Minister determines.</li>
+      </ul>
+
+      <h2 style={H3}>Board members</h2>
+      <p>Article&nbsp;1 adds a definition: a Board Member is &ldquo;a natural person who is a member of the board of directors of any Government Entity or private sector establishment&rdquo;. The exclusion covers the duties that person performs for that board or a sub-committee of it. It does not reach a corporate director, and it does not reach other work the same person does for the company, such as consulting, which falls to be judged on its own facts.</p>
+
+      <h2 style={H3}>Individuals who are not Taxable Persons</h2>
+      <p>A Taxable Person, in VAT terms, is a person registered or required to register. Business transactions carried out by an individual who is neither are now excluded in terms. The Ministry describes this as addressing the case explicitly. An individual who is registered for VAT, or should be, is not covered.</p>
+
+      <h2 style={H3}>Imports through an import agent</h2>
+      <p>Article&nbsp;50 of the VAT Executive Regulation deals with goods imported through an agent. The new exclusion covers those imports, and the amounts and fees the agent charges the importer for related services, only where all three conditions are met:</p>
+      <ul>
+        <li>the customs value of the imported goods does not exceed <strong>AED&nbsp;1,000</strong>;</li>
+        <li>customs clearance is carried out by an agent <strong>registered for VAT</strong>;</li>
+        <li>the goods are customs-cleared <strong>no later than 30&nbsp;June&nbsp;2027</strong>.</li>
+      </ul>
+      <p>It is a transitional measure for low-value shipments. Shipments cleared after 30&nbsp;June&nbsp;2027 fall back into the system unless the Ministry extends the date.</p>
+
+      <h2 style={H3}>What to do now</h2>
+      <ul>
+        <li><strong>Set the exclusion codes in your ERP or with your ASP</strong> for board fees, purchases from unregistered individuals and qualifying import-agent charges, so they are not sent as e-invoices by mistake.</li>
+        <li><strong>Keep the evidence</strong> behind each excluded transaction: the board resolution or appointment, the individual&rsquo;s confirmation that they are not registered, the customs declaration value.</li>
+        <li><strong>Diary the end dates:</strong> 30&nbsp;June&nbsp;2027 for the import-agent exclusion, and 24 months from 1&nbsp;January&nbsp;2027 for tax-group transactions.</li>
+        <li><strong>Check the Official Gazette date</strong> before relying on the new cases: the Decision applies from publication.</li>
+      </ul>
+      <p>Our {link('e-invoicing', 'e-invoicing readiness')} work maps each of your transaction types to the right treatment before go-live. {ilink('uae-e-invoicing-explained', 'The full e-invoicing guide →')}</p>
+
+      {artNote('Written from the Ministry of Finance’s published English text of Ministerial Decision No. 269 of 2026 amending Ministerial Decision No. 243 of 2025 on the Electronic Invoicing System, and the Ministry’s announcement of 21 December 2026. The Decision comes into effect on the date of its publication in the Official Gazette; that date had not been published when this note was written. The English text is an unofficial translation; the Arabic governs. General information on published law, not advice on your own position.')}
+
+      <EInvoiceCTA onNav={onNav} />
+      <EInvoiceGuideLinks onNav={onNav} current="md-269-e-invoicing-exclusions" />
+    </div>
+  );
+}
+
+function TaxProceduresAmendments2026Body({ onNav }) {
+  const link = (page, label) => (
+    <a href={pathForPage(page)} onClick={(e) => { e.preventDefault(); onNav(page); }}
+      style={{ color: 'var(--aa-cyan-text)', fontWeight: 600, textDecoration: 'none' }}>{label}</a>
+  );
+  const ilink = (slug, label) => (
+    <a href={pathForInsight(slug)} onClick={(e) => { e.preventDefault(); onNav('insight', slug); }}
+      style={{ color: 'var(--aa-cyan-text)', fontWeight: 600, textDecoration: 'none' }}>{label}</a>
+  );
+  return (
+    <div className="container" style={ART}>
+      <p style={LEAD}>Federal Decree-Law No.&nbsp;15 of 2026, issued on 2&nbsp;October, amends the Tax Procedures Law that governs every VAT, Excise and Corporate Tax return. The Ministry of Finance announced it on 11&nbsp;December, the same day the Federal Tax Authority published the consolidated text. For businesses five changes matter most: <strong>substance over form in audits</strong>, a <strong>limit on voluntary disclosures</strong> after an assessment, a <strong>six-month window</strong> to correct an estimated assessment, <strong>late evidence</strong> at reconsideration, and the power to <strong>hold back a refund</strong> while transactions are verified.</p>
+
+      <div style={{ borderLeft: '3px solid var(--aa-cyan)', background: 'var(--aa-surface-off)', padding: '16px 20px', margin: '0 0 28px' }}>
+        <div className="eyebrow eyebrow--charcoal" style={{ marginBottom: 8 }}>In short &middot; Federal Decree-Law No. 15 of 2026</div>
+        <ul style={{ margin: 0, paddingLeft: 20, display: 'grid', gap: 6, fontSize: 15.5, lineHeight: 1.6 }}>
+          <li><strong>Substance over form:</strong> an auditor may apply a tax treatment despite missing or defective documents, if other evidence shows its conditions are met (Art.&nbsp;17(2)).</li>
+          <li><strong>Voluntary disclosures</strong> can no longer reduce tax fixed by an FTA assessment on the same return (Art.&nbsp;10(3)).</li>
+          <li><strong>Estimated assessments</strong> must be amended for new information or documents that surface within six months of issue (Art.&nbsp;23(2)(a)).</li>
+          <li><strong>Reconsideration</strong> can take documents not produced at audit, where reasonable grounds prevented it (Art.&nbsp;29(5)).</li>
+          <li><strong>Refunds</strong> may be held until verification is complete where there are serious grounds (Art.&nbsp;39(2)(d)).</li>
+          <li><strong>Penalties under appeal</strong> before the court can be settled: instalments, waiver or refund (Art.&nbsp;50(3)).</li>
+        </ul>
+      </div>
+
+      <h2 style={H3}>When it applies</h2>
+      <p>The FTA&rsquo;s consolidated text lists the Decree-Law as issued on 2&nbsp;October&nbsp;2026 and effective on 10&nbsp;November&nbsp;2026. The Ministry&rsquo;s announcement of 11&nbsp;December gave 15&nbsp;November. Either way the changes were in force before they were announced, so they already apply to audits, assessments and refund claims in progress.</p>
+
+      <h2 style={H3}>Substance over form in audits</h2>
+      <p>Article&nbsp;17 has a new title and a new clause: if the auditor finds that &ldquo;the substantive conditions required for applying a specific tax treatment have been met&rdquo;, the auditor &ldquo;may apply such treatment despite a defect in or an absence of the relevant documents or supporting evidences&rdquo;, provided the auditor is satisfied on other evidence, under the FTA&rsquo;s internal procedures. A missing certificate or a defective invoice need no longer decide a zero-rating or an input-tax claim on its own. The word is &ldquo;may&rdquo;: it is the auditor&rsquo;s judgement, not a right, and the other evidence still has to exist.</p>
+
+      <h2 style={H3}>Voluntary disclosures after an assessment</h2>
+      <p>Article&nbsp;10(3) still lets a Taxable Person disclose an error that made the tax too high, but now only where the disclosure &ldquo;does not result in a reduction of the Payable Tax determined under any Tax Assessment issued by the Authority in respect of the same Tax Return&rdquo;. Once the FTA has assessed a return, a later voluntary disclosure cannot be used to bring that figure down. The Ministry points to the route that remains: a request for reconsideration of the assessment, within its time limit.</p>
+
+      <h2 style={H3}>Estimated assessments: six months</h2>
+      <p>Where the FTA cannot establish the actual tax, it can issue an estimated assessment. Article&nbsp;23(2)(a) now says the Authority shall amend it where new information or documents that would affect it surface within <strong>six months</strong> of its issue, whether the Taxable Person provides them or the Authority obtains them from another source. If you receive an estimated assessment, that is the period in which to produce what was missing.</p>
+
+      <h2 style={H3}>Late evidence at reconsideration</h2>
+      <p>A new Article&nbsp;29(5) lets the FTA, when reviewing a reconsideration request, accept documents and evidence the taxpayer did not submit during the audit, &ldquo;if it is established that there were reasonable grounds that prevented their submission&rdquo;. It is not an open door: the reason for the delay has to be shown.</p>
+
+      <h2 style={H3}>Refunds held for verification</h2>
+      <p>Article&nbsp;39(2)(d) allows the Authority to decline to refund a residual amount where it finds &ldquo;serious grounds of suspected Tax Evasion, or serious grounds requiring the verification of the validity of the transactions or facts relating to such refund request&rdquo;, until the verification procedures are complete. The Ministry describes this as a temporary suspension. In practice, a refund claim moves faster when the evidence for the transactions behind it is ready before it is asked for. This sits alongside {ilink('fta-decision-13-supplier-verification', 'the supplier checks in FTA Decision 13')}.</p>
+
+      <h2 style={H3}>Settling penalties under appeal</h2>
+      <p>A new Article&nbsp;50(3) lets the FTA, with the approval of the committee formed under Article&nbsp;50, settle administrative penalties that are under appeal before the competent court, before a final judgment. The settlement may provide for instalments, waiver, or refund in whole or in part, in the cases and on the conditions a Cabinet decision sets. The agreement goes to the court for ratification and ends the case to the extent it covers.</p>
+
+      <h2 style={H3}>The procedural changes</h2>
+      <ul>
+        <li>Unannounced entry to premises needs the prior written consent of the Director General or a delegate, and a Public Prosecution permit for a residence (Art.&nbsp;16(5)).</li>
+        <li>Audits run in the Authority&rsquo;s official working hours, or outside them by decision of the Director General or a delegate (Art.&nbsp;18).</li>
+        <li>The powers to start a criminal case and to ask for precautionary measures are restated (Art.&nbsp;26(1)), as are the rules on collecting unpaid tax through the execution judge (Art.&nbsp;40).</li>
+        <li>Judicial officers may make visual recordings of business premises and storage places, and the recordings are evidence (Art.&nbsp;52).</li>
+        <li>Clauses of Article&nbsp;46, on limitation periods, are also marked as amended.</li>
+        <li>A new Article&nbsp;55&nbsp;bis shares e-invoicing revenues and penalties between the Federal Government and the emirates.</li>
+      </ul>
+
+      <h2 style={H3}>What to do now</h2>
+      <ul>
+        <li><strong>If the FTA has assessed a return, do not plan a voluntary disclosure to reduce it.</strong> Diary the reconsideration deadline instead.</li>
+        <li><strong>Answer an estimated assessment inside six months</strong> with the documents that change it.</li>
+        <li><strong>Produce everything at audit.</strong> Late evidence is accepted only with a reason, and substance over form is discretionary: neither replaces a complete file.</li>
+        <li><strong>Before a refund claim</strong>, assemble the invoices, contracts and payment proof for the larger transactions behind it.</li>
+      </ul>
+      <p>We handle {link('service-tax-advisory', 'FTA audits, reconsiderations and disclosures')} alongside the regular {link('service-vat', 'VAT')} and {link('service-corporate-tax', 'Corporate Tax')} filings.</p>
+
+      {artNote('Written from the Federal Tax Authority’s consolidated text of Federal Decree-Law No. 28 of 2022 on Tax Procedures and its amendments, published on 11 December 2026, which marks each provision changed by Federal Decree-Law No. 15 of 2026 (issued 2 October 2026, listed as effective 10 November 2026), and the Ministry of Finance’s announcement of 11 December 2026, which gives 15 November 2026. We had not seen the amending Decree-Law itself. The consolidated text is not an official translation; the Arabic governs. General information on published law, not advice on your own position.')}
+
+      <div style={{ marginTop: 28, borderTop: '1px solid var(--aa-rule)', paddingTop: 20 }}>
+        <div className="eyebrow eyebrow--charcoal" style={{ marginBottom: 12 }}>Related</div>
+        <ul style={{ margin: 0, paddingLeft: 0, listStyle: 'none', display: 'grid', gap: 8, fontSize: 15 }}>
+          <li>{ilink('fta-decision-4-accounting-records', 'The standard for scanned and electronic records →')}</li>
+          <li>{ilink('fta-decision-13-supplier-verification', 'Supplier checks before you claim input VAT →')}</li>
+          <li>{link('service-tax-advisory', 'Tax advisory and FTA matters →')}</li>
+        </ul>
+      </div>
+    </div>
+  );
+}
+
+function CTLossTransfer2026Body({ onNav }) {
+  const link = (page, label) => (
+    <a href={pathForPage(page)} onClick={(e) => { e.preventDefault(); onNav(page); }}
+      style={{ color: 'var(--aa-cyan-text)', fontWeight: 600, textDecoration: 'none' }}>{label}</a>
+  );
+  const ilink = (slug, label) => (
+    <a href={pathForInsight(slug)} onClick={(e) => { e.preventDefault(); onNav('insight', slug); }}
+      style={{ color: 'var(--aa-cyan-text)', fontWeight: 600, textDecoration: 'none' }}>{label}</a>
+  );
+  return (
+    <div className="container" style={ART}>
+      <p style={LEAD}>On 27&nbsp;November the Federal Tax Authority published two short Public Clarifications on moving a Corporate Tax loss from one company to another under Article&nbsp;38 of the Corporate Tax Law. <strong>CTP013</strong> says the 75% common ownership must sit with <strong>one</strong> owner: two shareholders cannot add their stakes together. <strong>CTP014</strong> says that ownership must run <strong>from the start of the period in which the loss arose to the end of the period in which it is used</strong>, which limits what can move in the year a company is set up or bought.</p>
+
+      <div style={{ borderLeft: '3px solid var(--aa-cyan)', background: 'var(--aa-surface-off)', padding: '16px 20px', margin: '0 0 28px' }}>
+        <div className="eyebrow eyebrow--charcoal" style={{ marginBottom: 8 }}>In short &middot; CTP013 and CTP014</div>
+        <ul style={{ margin: 0, paddingLeft: 20, display: 'grid', gap: 6, fontSize: 15.5, lineHeight: 1.6 }}>
+          <li><strong>One owner, at least 75%</strong> of both companies, directly or indirectly. Stakes of different owners are not added together (CTP013).</li>
+          <li><strong>That owner can be anyone:</strong> a company or an individual, resident or not, exempt or outside Corporate Tax (CTP013).</li>
+          <li><strong>Continuous ownership</strong> from the start of the loss period to the end of the period of use (CTP014).</li>
+          <li><strong>A new subsidiary&rsquo;s first-year loss</strong> can go up to its parent; the parent&rsquo;s loss of that year cannot go down to it (CTP014).</li>
+          <li><strong>Bought mid-year:</strong> neither company&rsquo;s loss for that year can move between them (CTP014).</li>
+        </ul>
+      </div>
+
+      <h2 style={H3}>The rule being clarified</h2>
+      <p>Article&nbsp;38(1) lets a Tax Loss, or part of it, be set against another Taxable Person&rsquo;s Taxable Income where all eight conditions are met: both are juridical persons; both are Resident Persons; one holds at least 75% of the other, directly or indirectly, or a third person holds at least 75% of each; that common ownership exists from the start of the tax period in which the loss is incurred to the end of the tax period in which it is offset; neither is an Exempt Person; neither is a Qualifying Free Zone Person; their financial years end on the same date; and they use the same accounting standards.</p>
+
+      <h2 style={H3}>CTP013: one owner, not a total</h2>
+      <p>&ldquo;It is not possible to aggregate the ownership interest of several third Persons in determining if the 75% ownership condition is met. The condition is met only if there is a single third Person that has an ownership interest in both Taxable Persons, either directly or indirectly.&rdquo; The FTA&rsquo;s example: Mr&nbsp;C and Mr&nbsp;D each own 50% of Company&nbsp;A and 50% of Company&nbsp;B. Between them they own everything, but neither reaches 75%, so a loss of A cannot be set against B&rsquo;s income, or the other way round.</p>
+      <p>The common owner itself need not be a Taxable Person. It may be a juridical or a natural person, and a Resident Person, a Non-Resident Person, an Exempt Person, or a person not subject to Corporate Tax. A family business owned by one individual through two sister companies can qualify. The same business owned equally by two siblings cannot.</p>
+
+      <h2 style={H3}>CTP014: unbroken from start to finish</h2>
+      <p>The 75% condition &ldquo;must be met from the start of the Tax Period in which the Tax Loss is incurred to the end of the Tax Period in which the Tax Loss is offset against Taxable Income of another Taxable Person&rdquo;. For a loss carried forward, the test runs from the start of the transferor&rsquo;s loss period to the end of the transferee&rsquo;s period of use. Only the ownership condition has to run continuously; the other Article&nbsp;38(1) conditions are tested in the period in which the loss is used.</p>
+      <p>The two FTA examples, both on calendar-year tax periods:</p>
+      <ul>
+        <li><strong>New subsidiary.</strong> Company&nbsp;A, incorporated before 2024, has owned 100% of Company&nbsp;B since B was incorporated on 1&nbsp;March&nbsp;2024. B&rsquo;s 2024 loss can go to A: ownership runs from B&rsquo;s incorporation. A&rsquo;s 2024 loss cannot go to B: the test for A&rsquo;s loss starts on 1&nbsp;January&nbsp;2024, when B did not yet exist.</li>
+        <li><strong>Acquisition.</strong> Company&nbsp;C bought 100% of Company&nbsp;D on 1&nbsp;July&nbsp;2024. Neither D&rsquo;s 2024 loss nor C&rsquo;s 2024 loss can move between them, because the ownership did not exist from 1&nbsp;January&nbsp;2024.</li>
+      </ul>
+      <p>The clarification adds that in later tax periods a loss may be transferred under the normal Article&nbsp;38(1) conditions. In the FTA&rsquo;s words, the restriction &ldquo;effectively limits the transfer of Tax Losses to the Tax Period in which the transferee Taxable Person is incorporated&rdquo;.</p>
+
+      <h2 style={H3}>What to check</h2>
+      <ul>
+        <li><strong>Draw the shareholding chart</strong> for each pair of companies and find one owner with 75% of both, counting indirect holdings.</li>
+        <li><strong>Check the dates</strong>: when each company was incorporated or acquired, against the first day of the loss period.</li>
+        <li><strong>Confirm the other conditions in the year of use</strong>: same year-end, same accounting standards, no Qualifying Free Zone Person, no Exempt Person.</li>
+        <li><strong>Before restructuring or bringing in a shareholder</strong>, test whether the change breaks the 75% chain for losses not yet used.</li>
+      </ul>
+      <p>Our {link('service-corporate-tax', 'Corporate Tax')} work reviews group loss positions before each return. {ilink('uae-corporate-tax-guide-sme', 'The UAE Corporate Tax guide →')}</p>
+
+      {artNote('Written from the Federal Tax Authority’s Public Clarifications CTP013 (Ownership interest requirement for the transfer of Tax Losses under Article 38(1)(c) of the Corporate Tax Law) and CTP014 (Continuity of ownership interest requirement for the transfer of Tax Losses under Article 38(1)(d)), both listed by the FTA with an issue date of 27 November 2026, and Article 38(1) of Federal Decree-Law No. 47 of 2022 as quoted in them. The FTA states that a Public Clarification does not amend the law and is effective from the date the legislation took effect. The English texts are unofficial translations; the Arabic governs. General information on published law, not advice on your own position.')}
+
+      <div style={{ marginTop: 28, borderTop: '1px solid var(--aa-rule)', paddingTop: 20 }}>
+        <div className="eyebrow eyebrow--charcoal" style={{ marginBottom: 12 }}>Related</div>
+        <ul style={{ margin: 0, paddingLeft: 0, listStyle: 'none', display: 'grid', gap: 8, fontSize: 15 }}>
+          <li>{ilink('uae-corporate-tax-guide-sme', 'UAE Corporate Tax for SMEs →')}</li>
+          <li>{ilink('taxp010-free-zone-designated-zone', 'Free zone or designated zone: TAXP010 →')}</li>
+          <li>{link('service-corporate-tax', 'Corporate Tax compliance and filing →')}</li>
+        </ul>
+      </div>
+    </div>
+  );
+}
+
 const INSIGHT_BODIES = {
   'cash-payments-input-vat-2027': CashThresholdInputVat2027Body,
+  'md-269-e-invoicing-exclusions': EInvoiceExclusionsMD269Body,
+  'tax-procedures-law-amendments-2026': TaxProceduresAmendments2026Body,
+  'ctp013-ctp014-tax-loss-transfer': CTLossTransfer2026Body,
   'taxp010-free-zone-designated-zone': FreeZoneDesignatedZone2026Body,
   'fta-decision-17-employee-benefits-input-vat': EmployeeBenefitsInputTax2026Body,
   'fta-decision-15-corporate-tax-exemption': CTExemptionApplications2026Body,
@@ -3168,6 +3396,7 @@ function InsightArticlePage({ onNav, slug }) {
               {article.reviewer && <div><span style={{ color: 'rgba(255,255,255,0.55)' }}>Reviewed</span> · {article.reviewer}</div>}
               {article.reference && <div><span style={{ color: 'rgba(255,255,255,0.55)' }}>Sources</span> · {article.reference}</div>}
               {article.updated && <div><span style={{ color: 'rgba(255,255,255,0.55)' }}>Updated</span> · {article.updated}</div>}
+              {article.added && <div><span style={{ color: 'rgba(255,255,255,0.55)' }}>Added to the site</span> · {article.added}</div>}
             </div>
           </div>
         </section>
