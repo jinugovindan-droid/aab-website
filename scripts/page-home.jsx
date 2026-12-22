@@ -63,6 +63,15 @@ function RightNowPanel({ onNav }) {
   const latest = (R.INSIGHTS || []).filter((a) => a.published).slice()
     .sort((x, y) => heroLatestTime(y.date) - heroLatestTime(x.date))[0];
   const latestDay = latest ? String(latest.date).split(' ').slice(0, 2).join(' ') : '';
+  // The header's "updated" is the last time any note changed on the site: its
+  // date, its "added to the site" date or its "updated" date, whichever is
+  // newest. A note dated by the rule it covers can be added days later, and
+  // corrections move an older note's "updated"; the row below keeps the note's
+  // own date.
+  const siteUpdated = (R.INSIGHTS || []).filter((a) => a.published)
+    .reduce((best, a) => [a.date, a.added, a.updated].filter(Boolean)
+      .reduce((b, d) => (heroLatestTime(d) > heroLatestTime(b) ? d : b), best), latest ? latest.date : '');
+  const updatedDay = siteUpdated ? String(siteUpdated).split(' ').slice(0, 2).join(' ') : '';
 
   const Row = ({ num, small, title, sub, page, slug, label }) => (
     <div className="aa-rightnow__row">
@@ -82,7 +91,7 @@ function RightNowPanel({ onNav }) {
     <aside className="aa-rightnow aa-on-dark" aria-label="Right now">
       <div className="aa-rightnow__head">
         <span>Right now</span>
-        {latest && <span className="mono">updated {latestDay}</span>}
+        {latest && <span className="mono">updated {updatedDay}</span>}
       </div>
       <Row
         num={n != null ? n.toLocaleString('en-US') : tier.liveLabel.split(' ')[0]}
