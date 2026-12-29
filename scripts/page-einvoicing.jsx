@@ -39,7 +39,7 @@ function EInvoicingPage({ onNav, formOnly, onClose }) {
   const laS = { display: 'block', fontSize: 12, fontWeight: 600, color: 'var(--aa-charcoal)', marginBottom: 6 };
   const lbl = { yes: 'Yes', no: 'No', unsure: 'Not sure', appointed: 'Appointed', evaluating: 'Evaluating' };
   const b2bLbl = { b2bg: 'B2B and/or B2G', mix: 'Business & consumers', b2c: 'Only B2C (consumers)' };
-  // B2B/B2G transactions are in scope of the mandate; B2C-only is currently optional.
+  // B2B/B2G transactions are in scope of the mandate; B2C-only is outside the system for now.
   const inScope = f.b2b !== 'b2c';
 
   // Revenue is captured as a BAND, not an exact figure: the mandate only cares
@@ -55,8 +55,8 @@ function EInvoicingPage({ onNav, formOnly, onClose }) {
     if (revenue === 'lt50') return SMALL;
     // Legacy/typed numeric values still resolve, so nothing breaks if an older
     // saved value or a pasted figure reaches this function.
-    const n = parseFloat(String(revenue).replace(/[^0-9.]/g, ''));
-    if (!isNaN(n) && n > 0) return window.AARules.test('einv.phase1_revenue', n) ? BIG : SMALL;
+    const n = window.AAMoney.aaParseNumStrict(revenue);
+    if (n > 0) return window.AARules.test('einv.phase1_revenue', n) ? BIG : SMALL;
     return null;
   };
 
@@ -85,7 +85,7 @@ function EInvoicingPage({ onNav, formOnly, onClose }) {
     img.onerror = () => res(null); img.src = src;
   });
   const verdict = () => {
-    if (!inScope) return { title: 'B2C issuing is optional — but receiving still applies', body: 'Based on your answer, you issue only business-to-consumer (B2C) invoices, which are currently outside the mandatory issuing obligation. This does not take you out of the system: if you buy from UAE businesses, those purchases are B2B transactions, so ahead of your phase go-live you must have appointed an Accredited Service Provider and be able to receive and process the e-invoices your suppliers send you. A single B2B or B2G sales invoice would also bring your own issuing into scope. Plan to be ready on your phase timeline below.' };
+    if (!inScope) return { title: 'Sales to consumers are left out for now, but plan to receive', body: 'Based on your answer, you issue only business-to-consumer (B2C) invoices, which are currently outside the mandatory issuing obligation. The rules don’t put a duty on you for those sales. But your own suppliers will start sending e-invoices, and you need them for your VAT, so the careful plan is to be connected to a provider and able to receive before your phase starts. A single B2B or B2G sales invoice would also bring your own issuing into scope. Use the phase dates here as a planning guide.' };
     const noAsp = f.asp !== 'appointed';
     const needHelp = f.impl === 'no' || f.impl === 'unsure' || f.team === 'no';
     if (noAsp && needHelp) return { title: 'Action needed — start now', body: 'You issue B2B/B2G invoices and are in scope, you have not yet appointed an Accredited Service Provider, and you indicated you may need support to implement. With your go-live approaching, we recommend a guided readiness engagement: scope assessment, ASP selection, ERP field-mapping and end-to-end testing before go-live.' };
@@ -127,7 +127,7 @@ function EInvoicingPage({ onNav, formOnly, onClose }) {
     doc.setTextColor.apply(doc, cyan); doc.setFont('helvetica', 'bold'); doc.setFontSize(10);
     doc.text(TIER.who.toUpperCase(), M + 16, y + 22);
     doc.setTextColor(255, 255, 255); doc.setFont('helvetica', 'normal'); doc.setFontSize(9);
-    doc.text('APPOINT YOUR ASP BY', M + 16, y + 46); doc.text('GO LIVE BY', M + colW / 2 + 16, y + 46);
+    doc.text(inScope ? 'APPOINT YOUR ASP BY' : 'PLANNING DATE FOR A PROVIDER', M + 16, y + 46); doc.text(inScope ? 'GO LIVE BY' : 'PLANNING DATE TO BE READY', M + colW / 2 + 16, y + 46);
     doc.setFont('helvetica', 'bold'); doc.setFontSize(15);
     doc.text(TIER.asp, M + 16, y + 68); doc.text(TIER.live, M + colW / 2 + 16, y + 68);
     doc.setTextColor.apply(doc, cyan); doc.setFont('helvetica', 'normal'); doc.setFontSize(10);
@@ -178,9 +178,10 @@ function EInvoicingPage({ onNav, formOnly, onClose }) {
       y += rh;
     });
     y += 12;
-    para('Your row is highlighted. You are in ' + TIER.who + ' — appoint your ASP by ' + TIER.asp + ' (' + dlabel(TIER.aspISO) + ') and go live by ' + TIER.live + ' (' + dlabel(TIER.liveISO) + '). The appointment date is the one that bites: selecting, integrating and testing an ASP takes time.', { gap: 12 });
+    para(!inScope ? 'Your row is highlighted as a planning guide. If you sell only to consumers, Article 5(2) of Ministerial Decision 244 of 2025 leaves you out for now. These dates apply to you if you make even one sale to a business or a government body.' : 'Your row is highlighted. You are in ' + TIER.who + ' — appoint your ASP by ' + TIER.asp + ' (' + dlabel(TIER.aspISO) + ') and go live by ' + TIER.live + ' (' + dlabel(TIER.liveISO) + '). The appointment date is the one that bites: selecting, integrating and testing an ASP takes time.', { gap: 12 });
 
-    // The cost of waiting — penalties callout
+    // The cost of waiting — penalties callout (not for a consumer-only seller)
+    if (inScope) {
     ensure(82);
     doc.setFillColor(charcoal[0], charcoal[1], charcoal[2]); doc.rect(M, y, colW, 60, 'F');
     setC(cyan); doc.setFont('helvetica', 'bold'); doc.setFontSize(9);
@@ -191,9 +192,10 @@ function EInvoicingPage({ onNav, formOnly, onClose }) {
     y += 68;
     setC(steel); doc.setFont('helvetica', 'normal'); doc.setFontSize(7.5);
     doc.text('Penalties (Cabinet Decision 173 of 2026, replacing CD 106 of 2025) — the system / ASP penalty runs monthly until you comply.', M, y); y += 16;
+    }
 
     heading('Your next moves');
-    bullet(f.asp === 'appointed' ? 'Validate your appointed ASP — set-up, connectivity and accreditation.' : 'Appoint an Accredited Service Provider from the MoF register (see mof.gov.ae for the latest list).');
+    bullet(!inScope ? 'Plan to receive e-invoices from your suppliers, and shortlist an Accredited Service Provider from the MoF register (see mof.gov.ae for the latest list).' : f.asp === 'appointed' ? 'Validate your appointed ASP — set-up, connectivity and accreditation.' : 'Appoint an Accredited Service Provider from the MoF register (see mof.gov.ae for the latest list).');
     bullet('Clean your master data — TRNs, legal names and addresses vs FTA records — and map your ' + (f.erp ? f.erp : 'ERP / accounting') + ' fields to the e-invoice format.');
     bullet('Run a pilot 60–90 days before your go-live date — and let us take you from scope assessment to go-live.');
 
@@ -206,7 +208,7 @@ function EInvoicingPage({ onNav, formOnly, onClose }) {
     doc.text('Phone / WhatsApp: +971 4 396 0399  ·  +971 56 548 4635', M + 16, y + 40);
     doc.text('info@aaccounting.me   ·   www.aaccounting.me/e-invoicing', M + 16, y + 56); y += 84;
     ensure(34); setC(steel); doc.setFont('helvetica', 'normal'); doc.setFontSize(7.5);
-    doc.splitTextToSize('Legal basis: MD 243 of 2025 (system, as amended by MD 197 of 2026) and MD 244 of 2025 (timeline, as amended by MD 66 of 2026), with MD 168 of 2026 (ASP accreditation), Cabinet Decision 173 of 2026 (penalties) and the UAE Electronic Invoicing Guidelines V2.1. General guidance, not advice — confirm against the latest UAE Ministry of Finance / FTA sources. Day-counts are as at the report date above.', colW).forEach((ln) => { ensure(10); doc.text(ln, M, y); y += 10; });
+    doc.splitTextToSize('Legal basis: MD 243 of 2025 (system, as amended by MD 197 and MD 269 of 2026) and MD 244 of 2025 (timeline, as amended by MD 66 of 2026), with MD 168 of 2026 (ASP accreditation), Cabinet Decision 173 of 2026 (penalties) and the UAE Electronic Invoicing Guidelines V2.1. General guidance, not advice — confirm against the latest UAE Ministry of Finance / FTA sources. Day-counts are as at the report date above.', colW).forEach((ln) => { ensure(10); doc.text(ln, M, y); y += 10; });
 
     // ---- page footers (page numbers + firm) ----
     const totalPages = doc.getNumberOfPages();
@@ -284,7 +286,7 @@ function EInvoicingPage({ onNav, formOnly, onClose }) {
   const concepts = [
     ['OpenPeppol standard', 'Invoices are exchanged as structured data on the international OpenPeppol framework — not as PDFs or scans.', 'network'],
     ['5-corner model', 'Invoices are exchanged between the two parties’ accredited service providers over Peppol, with tax data reported to the FTA in near-real time.', 'route'],
-    ['B2B and B2G scope', 'Mandatory for business-to-business and business-to-government transactions. Business-to-consumer (B2C) is currently optional / out of scope.', 'building-2'],
+    ['B2B and B2G scope', 'Mandatory for business-to-business and business-to-government transactions. Business-to-consumer (B2C) is outside the system for now.', 'building-2'],
     ['Accredited Service Provider', 'Each entity must appoint an ASP — to transmit its own e-invoices and to receive and process its suppliers’. From go-live, PDF and paper are no longer valid for in-scope transactions.', 'badge-check'],
   ];
 
@@ -360,8 +362,8 @@ function EInvoicingPage({ onNav, formOnly, onClose }) {
             {TIER ? (
               <div style={{ marginBottom: 20 }}>
                 <div className="eyebrow" style={{ color: 'var(--aa-cyan-text)', marginBottom: 10 }}>{TIER.who}</div>
-                <div style={{ fontSize: 13, color: 'rgba(255,255,255,0.7)' }}>Appoint ASP by <strong style={{ color: '#fff' }}>{TIER.asp}</strong>{!window.__AA_SNAPSHOT && <span style={{ color: 'var(--aa-cyan-text)' }}> ({dlabel(TIER.aspISO)})</span>}</div>
-                <div style={{ fontSize: 13, color: 'rgba(255,255,255,0.7)', marginTop: 4 }}>Go live by <strong style={{ color: '#fff' }}>{TIER.live}</strong>{!window.__AA_SNAPSHOT && <span style={{ color: 'var(--aa-cyan-text)' }}> ({dlabel(TIER.liveISO)})</span>}</div>
+                <div style={{ fontSize: 13, color: 'rgba(255,255,255,0.7)' }}>{f.b2b && !inScope ? 'Planning date for a provider: ' : 'Appoint ASP by '}<strong style={{ color: '#fff' }}>{TIER.asp}</strong>{!window.__AA_SNAPSHOT && <span style={{ color: 'var(--aa-cyan-text)' }}> ({dlabel(TIER.aspISO)})</span>}</div>
+                <div style={{ fontSize: 13, color: 'rgba(255,255,255,0.7)', marginTop: 4 }}>{f.b2b && !inScope ? 'Planning date to be ready: ' : 'Go live by '}<strong style={{ color: '#fff' }}>{TIER.live}</strong>{!window.__AA_SNAPSHOT && <span style={{ color: 'var(--aa-cyan-text)' }}> ({dlabel(TIER.liveISO)})</span>}</div>
               </div>
             ) : (
               <p style={{ color: 'rgba(255,255,255,0.75)', fontSize: 14, lineHeight: 1.6, marginBottom: 20 }}>Choose your revenue band (or tick government entity) to see your phase and deadlines here, free. The branded PDF is optional.</p>
@@ -539,7 +541,7 @@ function EInvoicingPage({ onNav, formOnly, onClose }) {
             mandatory go-live; from this date, only structured invoices transmitted through an accredited ASP will be
             valid for in-scope transactions. PDF and paper invoices will not.
             <br /><br />
-            <span style={{ color: 'var(--aa-steel-700)' }}>Legal basis: MD 243 of 2025 (system) and MD 244 of 2025 (timeline, as amended by MD 66 of 2026). This briefing is general guidance, not advice — confirm dates and scope against the latest UAE Ministry of Finance / FTA sources.</span>
+            <span style={{ color: 'var(--aa-steel-700)' }}>Legal basis: MD 243 of 2025 (system, as amended by MD 197 and MD 269 of 2026) and MD 244 of 2025 (timeline, as amended by MD 66 of 2026). This briefing is general guidance, not advice — confirm dates and scope against the latest UAE Ministry of Finance / FTA sources.</span>
           </p>
         </div>
       </section>

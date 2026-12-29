@@ -311,7 +311,7 @@ function AboutPage({ onNav }) {
             {[
             ['Engagement Standards Manual', 'v3.4 · 2026'],
             ['Independence policy', 'Reviewed quarterly'],
-            ['File retention', '5 years (statutory)'],
+            ['File retention', '5 to 15 years, as each tax law requires'],
             ['Quality monitoring', 'Annual cold-file review'],
             ['Whistleblower channel', 'Independent third party']].
             map(([k, v]) =>
@@ -468,7 +468,7 @@ function FreeZoneArticleBody() {
         The UAE free-zone tax rules — Cabinet Decision 100 of 2023 and Ministerial Decision 229 of 2025 (which replaced MD 265 of 2023) — are being read three different ways by tax teams in the UAE. We unpack the three traps we keep seeing in client positions — and what the consequence is at filing.
       </p>
       <h2 style={{ fontFamily: 'var(--aa-font-display)', fontSize: 28, marginTop: 40, marginBottom: 16, textTransform: 'uppercase', letterSpacing: '0.01em' }}>1. Substance is tested per activity; income is classified per transaction.</h2>
-      <p>Two different tests are routinely collapsed into one. Adequate substance is assessed at the level of the free-zone person for each qualifying activity: the core income-generating activities must actually be carried out in the zone, with adequate qualified staff, assets and operating expenditure — or outsourced to a related party in the zone under your supervision. Separately, each stream of income is classified as qualifying or non-qualifying, and that classification is effectively a per-transaction question.</p>
+      <p>Two different tests are routinely collapsed into one. Adequate substance is assessed at the level of the free-zone person for each qualifying activity: the core income-generating activities must actually be carried out in the zone, with adequate qualified staff, assets and operating expenditure — or outsourced to another person in a free zone or designated zone, whether or not it is related to you, with adequate supervision on your side. Separately, each stream of income is classified as qualifying or non-qualifying, and that classification is effectively a per-transaction question.</p>
       <p>This is the most common position error we have re-papered: clients treat both as a once-a-year statement. The substance file has to evidence real activity in the zone, and the income trail has to be tagged at source so qualifying and non-qualifying revenue can be told apart at filing.</p>
 
       {/* Pull quote */}
@@ -485,7 +485,7 @@ function FreeZoneArticleBody() {
       <p>A free-zone person is automatically a Qualifying Free Zone Person for a tax period whenever it meets the conditions — there is no yearly election to claim the 0% rate. The only election available is the option to opt out and be taxed under the standard 9% regime. What is sticky is failure: breach the conditions in a period and the person loses QFZP status from the start of that tax period and for the four subsequent tax periods. Boards should treat the conditions as binding for the life of the current commercial structure, not something re-chosen each return.</p>
 
       <h2 style={{ fontFamily: 'var(--aa-font-display)', fontSize: 28, marginTop: 40, marginBottom: 16, textTransform: 'uppercase', letterSpacing: '0.01em' }}>3. Non-qualifying revenue is capped — watch the de minimis.</h2>
-      <p>Qualifying status is not lost the moment a sliver of non-qualifying revenue appears: the de minimis rule allows non-qualifying revenue up to the lower of 5% of total revenue or AED 5 million. Above that ceiling, QFZP status falls away for the period. The excluded activities are now enumerated in Ministerial Decision 229 of 2025, which replaced Ministerial Decision 265 of 2023. In our experience, activities that share a contract, a counterparty or an underlying asset with an excluded activity invite scrutiny — so map them against both the list and your de minimis headroom before signing.</p>
+      <p>Qualifying status is not lost the moment a sliver of non-qualifying revenue appears: the de minimis rule allows non-qualifying revenue up to the lower of 5% of total revenue or AED 5 million. Above that ceiling, QFZP status falls away from the start of that tax period and for the four tax periods after it. The excluded activities are now enumerated in Ministerial Decision 229 of 2025, which replaced Ministerial Decision 265 of 2023. In our experience, activities that share a contract, a counterparty or an underlying asset with an excluded activity invite scrutiny — so map them against both the list and your de minimis headroom before signing.</p>
 
       <div style={{ background: 'var(--aa-surface-off)', border: '1px solid var(--aa-rule)', padding: 24, marginTop: 40 }}>
         <div className="eyebrow eyebrow--charcoal" style={{ marginBottom: 8 }}>What we recommend</div>
@@ -566,7 +566,7 @@ function FiveCornerDiagram() {
         <svg
           viewBox="0 0 720 408"
           role="img"
-          aria-label="Diagram of the OpenPeppol 5-corner model. Corner 1, the supplier, sends the invoice to corner 2, its Accredited Service Provider, which validates it and transmits it across the Peppol network to corner 3, the buyer's Accredited Service Provider, which delivers it to corner 4, the buyer. The buyer's acceptance or rejection travels back to the supplier along the same path as an invoice response. Both providers report tax data to corner 5, the Federal Tax Authority."
+          aria-label="Diagram of the OpenPeppol 5-corner model. Corner 1, the supplier, sends the invoice to corner 2, its Accredited Service Provider, which validates it and transmits it across the Peppol network to corner 3, the buyer's Accredited Service Provider, which delivers it to corner 4, the buyer. The buyer's provider sends an electronic confirmation back to the supplier through the supplier's provider. Both providers report tax data to corner 5, the Federal Tax Authority."
           style={{ display: 'block', width: '100%', minWidth: 560, height: 'auto' }}
         >
           <defs>
@@ -591,7 +591,7 @@ function FiveCornerDiagram() {
           <rect x="500" y="24" width="160" height="76" {...box} />
           <Badge x={500} y={24} n="4" />
           <text x="524" y="52" style={title}>Buyer</text>
-          <text x="524" y="72" style={cap}><tspan x="524">Receives the invoice —</tspan><tspan x="524" dy="14">accepts, confirms &amp; posts</tspan></text>
+          <text x="524" y="72" style={cap}><tspan x="524">Receives the invoice —</tspan><tspan x="524" dy="14">checks &amp; posts it</tspan></text>
 
           {/* Corner 2 — Sender ASP */}
           <rect x="60" y="158" width="160" height="84" {...box} />
@@ -622,10 +622,9 @@ function FiveCornerDiagram() {
           <line x1="424" y1="200" x2="494" y2="200" stroke="#1A1A2E" strokeWidth="1.6" markerEnd="url(#aa5c-arrow)" />
           <line x1="580" y1="158" x2="580" y2="106" stroke="#1A1A2E" strokeWidth="1.6" markerEnd="url(#aa5c-arrow)" />
 
-          {/* Buyer response (dotted) — acceptance / rejection returns to the
-              supplier along the same corners: 4 down to 3, across under the
-              network, then up from 2 to 1. */}
-          <line x1="616" y1="100" x2="616" y2="152" stroke="#00B0F0" strokeWidth="1.4" strokeDasharray="2 4" markerEnd="url(#aa5c-arrow-resp)" />
+          {/* Confirmation (dotted), as in the Ministry's Electronic Invoicing
+              Guidelines, 5.1: corner 3 validates and confirms to corner 2, across
+              under the network, and corner 2 forwards it up to corner 1. */}
           <line x1="500" y1="228" x2="226" y2="228" stroke="#00B0F0" strokeWidth="1.4" strokeDasharray="2 4" markerEnd="url(#aa5c-arrow-resp)" />
           <line x1="104" y1="158" x2="104" y2="106" stroke="#00B0F0" strokeWidth="1.4" strokeDasharray="2 4" markerEnd="url(#aa5c-arrow-resp)" />
 
@@ -640,7 +639,7 @@ function FiveCornerDiagram() {
           <line x1="192" y1="398" x2="220" y2="398" stroke="#176E93" strokeWidth="1.4" strokeDasharray="5 4" />
           <text x="228" y="402" style={cap}>Tax-data reporting</text>
           <line x1="352" y1="398" x2="380" y2="398" stroke="#00B0F0" strokeWidth="1.4" strokeDasharray="2 4" />
-          <text x="388" y="402" style={cap}>Buyer response — accepts / rejects</text>
+          <text x="388" y="402" style={cap}>Confirmation back to the supplier</text>
         </svg>
       </div>
       <figcaption className="mono" style={{ fontSize: 11, color: 'var(--aa-steel)', marginTop: 10, letterSpacing: '0.06em' }}>
@@ -661,7 +660,7 @@ function EInvoiceExplainedBody({ onNav }) {
       <p>Today most businesses issue an invoice as a PDF, a printout or a Word file — a document a human reads. A UAE e-invoice is instead a structured electronic file built to a defined data standard, so that software on both sides can validate, post and report it automatically. PDFs and paper will no longer be valid for in-scope transactions once your phase goes live.</p>
 
       <h2 style={H3}>2. The OpenPeppol 5-corner model</h2>
-      <p>The UAE has adopted the international <strong>OpenPeppol</strong> framework in a “5-corner” configuration. In plain terms: you (corner 1) send the invoice to your Accredited Service Provider (corner 2); your provider transmits it over the Peppol network to your customer’s provider (corner 3), who delivers it to your customer (corner 4); and the Federal Tax Authority (corner 5) receives the reporting data. The path is two-way: the buyer’s acceptance — or rejection — travels back to you through the same providers as an <strong>invoice response</strong>, so you know your invoice was received and accepted, not just sent. The invoice never travels as an email attachment — it moves as validated data between accredited providers.</p>
+      <p>The UAE has adopted the international <strong>OpenPeppol</strong> framework in a “5-corner” configuration. In plain terms: you (corner 1) send the invoice to your Accredited Service Provider (corner 2); your provider transmits it over the Peppol network to your customer’s provider (corner 3), who delivers it to your customer (corner 4); and the Federal Tax Authority (corner 5) receives the reporting data. The path is two-way: the buyer’s provider checks the invoice and sends back an <strong>electronic confirmation</strong>, and the FTA confirms that it has the data. Both reach you through your own provider, so you know the invoice passed the checks and was reported, not just sent. It does not mean the buyer has agreed the amount. The invoice never travels as an email attachment — it moves as validated data between accredited providers.</p>
 
       <FiveCornerDiagram />
 
@@ -670,7 +669,7 @@ function EInvoiceExplainedBody({ onNav }) {
       </blockquote>
 
       <h2 style={H3}>3. What is in scope</h2>
-      <p>The mandate covers <strong>business-to-business (B2B)</strong> and <strong>business-to-government (B2G)</strong> transactions — and it applies to both sides of each transaction: the supplier that issues, and the customer that receives (so a business that only sells to consumers is still in scope for the B2B invoices it receives from suppliers). Business-to-consumer (B2C) invoicing is currently optional. A short list of transactions is excluded. Ministerial Decision No.&nbsp;269 of 2026 (issued 10&nbsp;December, announced 21&nbsp;December&nbsp;2026, in force on publication in the Official Gazette) rewrote the list in Article&nbsp;4(1) of Ministerial Decision 243 of 2025. It now covers:</p>
+      <p>The mandate covers <strong>business-to-business (B2B)</strong> and <strong>business-to-government (B2G)</strong> transactions — and it applies to both sides of each transaction: the supplier that issues, and the customer that receives. Sales to consumers (B2C) are outside the system for now. A business engaged only in such sales is also left out until the Minister decides otherwise (Article&nbsp;5(2) of Ministerial Decision 244 of 2025). The Decision doesn&rsquo;t say clearly what happens when that business buys from suppliers who must send e-invoices, so it should plan to receive them. A short list of transactions is excluded. Ministerial Decision No.&nbsp;269 of 2026 (issued 10&nbsp;December, announced 21&nbsp;December&nbsp;2026, in force on publication in the Official Gazette) rewrote the list in Article&nbsp;4(1) of Ministerial Decision 243 of 2025. It now covers:</p>
       <ul>
         <li>government transactions in a sovereign capacity that are not in competition with the private sector;</li>
         <li>international airline passenger transport where an electronic ticket is issued, and the airline’s ancillary passenger services where an Electronic Miscellaneous Document is issued;</li>
@@ -693,7 +692,7 @@ function EInvoiceExplainedBody({ onNav }) {
         <ul style={{ margin: 0, paddingLeft: 20, fontSize: 15, color: 'var(--aa-charcoal)', lineHeight: 1.6 }}>
           <li>An e-invoice is structured data, not a PDF.</li>
           <li>It is exchanged through Accredited Service Providers on the Peppol network, with the FTA as a reporting corner.</li>
-          <li>B2B and B2G are mandatory; B2C is currently optional; free zones are included.</li>
+          <li>B2B and B2G are mandatory; B2C is outside for now; free zones are included.</li>
         </ul>
       </div>
 
@@ -1178,13 +1177,13 @@ function CorporateTaxGuideBody({ onNav }) {
       </blockquote>
 
       <h2 style={H3}>Filing and payment — the nine-month rule</h2>
-      <p>Corporate Tax is self-assessed and filed once per tax period. The return must be filed, and any tax paid, <strong>within nine months of the end of the tax period</strong>. For a business whose tax period is the 2024 calendar year, that means a deadline of 30&nbsp;September&nbsp;2025. There are no provisional or advance payments — one return, one payment, nine months after year-end. See our {link('service-corporate-tax', 'Corporate Tax compliance')} service for how we scope and file it.</p>
+      <p>Corporate Tax is self-assessed and filed once per tax period. The return must be filed, and any tax paid, <strong>within nine months of the end of the tax period</strong>. For a business whose tax period is the 2026 calendar year, that means a deadline of 30&nbsp;September&nbsp;2027. There are no provisional or advance payments — one return, one payment, nine months after year-end. See our {link('service-corporate-tax', 'Corporate Tax compliance')} service for how we scope and file it.</p>
 
       <h2 style={H3}>Small Business Relief — now extended to 31 December 2029</h2>
-      <p>If your revenue is <strong>AED&nbsp;3&nbsp;million or less</strong>, you can elect for <strong>Small Business Relief</strong>: you are treated as having no taxable income for the period (you still register and file, but you do not compute or pay Corporate Tax). Two things to watch. First, it is an <em>election</em> — you have to claim it on the return. Second, it is still <strong>transitional</strong> — but the window just got three years longer: <strong>Ministerial Decision 131 of 2026</strong> (issued 29&nbsp;July&nbsp;2026) replaced the sunset with tax periods ending on or before <strong>31&nbsp;December&nbsp;2029</strong>. The AED&nbsp;3&nbsp;million threshold and the exclusions are unchanged. Plan for the first post-relief period anyway, because the step-up to normal computation is not automatic.</p>
+      <p>If your revenue is <strong>AED&nbsp;3&nbsp;million or less</strong>, in this tax period and in every earlier one, you can elect for <strong>Small Business Relief</strong>: you are treated as having no taxable income for the period (you still register and file, but you do not compute or pay Corporate Tax). Two things to watch. First, it is an <em>election</em> — you have to claim it on the return. Second, it is still <strong>transitional</strong> — but the window just got three years longer: <strong>Ministerial Decision 131 of 2026</strong> (issued 29&nbsp;July&nbsp;2026) replaced the sunset with tax periods ending on or before <strong>31&nbsp;December&nbsp;2029</strong>. The AED&nbsp;3&nbsp;million threshold and the exclusions are unchanged. Plan for the first post-relief period anyway, because the step-up to normal computation is not automatic.</p>
 
       <h2 style={H3}>Free-zone businesses — the QFZP 0%</h2>
-      <p>A Qualifying Free Zone Person can access a 0% rate on its <em>qualifying</em> income, while non-qualifying income is taxed at 9%. The conditions — adequate substance in the zone, qualifying activities, the de&nbsp;minimis limit on non-qualifying revenue, and audited financials — are strict, and breaching them costs you the status for that period plus four more. We unpack the three traps we see most often in {link('service-tax-planning', 'tax planning')} engagements and in our companion guide on free-zone qualifying income.</p>
+      <p>A Qualifying Free Zone Person can access a 0% rate on its <em>qualifying</em> income, while its other taxable income is taxed at 9% from the first dirham. The conditions — adequate substance in the zone, qualifying activities, the de&nbsp;minimis limit on non-qualifying revenue, and audited financials — are strict, and breaching them costs you the status for that period plus four more. We unpack the three traps we see most often in {link('service-tax-planning', 'tax planning')} engagements and in our companion guide on free-zone qualifying income.</p>
 
       <h2 style={H3}>Large multinationals — the 15% top-up tax</h2>
       <p>Separately, multinational groups with consolidated revenue of <strong>EUR&nbsp;750&nbsp;million or more in at least two of the four preceding financial years</strong> fall within the UAE&rsquo;s <strong>Domestic Minimum Top-up Tax (DMTT)</strong> — a 15% effective-rate floor aligned with the OECD&rsquo;s Pillar Two rules — for financial years starting on or after 1&nbsp;January&nbsp;2025 (Cabinet Decision No.&nbsp;142 of 2024). This does not affect SMEs, but groups near the threshold should model it early.</p>
@@ -1200,7 +1199,7 @@ function CorporateTaxGuideBody({ onNav }) {
       </div>
 
       <p style={{ fontSize: 13, color: 'var(--aa-steel)', marginTop: 32, fontStyle: 'italic' }}>
-        Tax rules current as at February 2025. This is general guidance, not a substitute for a formal engagement — confirm your position against the latest UAE Ministry of Finance / Federal Tax Authority sources, or talk to us.
+        Tax rules current as at February 2025; the filing date example, the Small Business Relief test and the free zone rate were corrected on 29 December 2026. This is general guidance, not a substitute for a formal engagement — confirm your position against the latest UAE Ministry of Finance / Federal Tax Authority sources, or talk to us.
       </p>
 
       <div style={{ marginTop: 28, borderTop: '1px solid var(--aa-rule)', paddingTop: 20 }}>
@@ -1227,7 +1226,7 @@ function VATGuideBody({ onNav }) {
       </p>
 
       <h2 style={H3}>When you must register — AED 375,000 and AED 187,500</h2>
-      <p>Registration is <strong>mandatory</strong> once your taxable supplies and imports exceed <strong>AED&nbsp;375,000</strong> over the previous 12 months, or you expect to cross it in the next 30 days. You may register <strong>voluntarily</strong> from <strong>AED&nbsp;187,500</strong> of supplies or taxable expenses — often worth it for start-ups that want to recover input VAT on set-up costs. Missing the mandatory deadline carries an <strong>AED&nbsp;10,000 late-registration penalty</strong>.</p>
+      <p>Registration is <strong>mandatory</strong> once your taxable supplies and imports exceed <strong>AED&nbsp;375,000</strong> over the previous 12 months, or you expect to cross it in the next 30 days. You may register <strong>voluntarily</strong> once your supplies or taxable expenses pass <strong>AED&nbsp;187,500</strong> — often worth it for start-ups that want to recover input VAT on set-up costs. Missing the mandatory deadline carries an <strong>AED&nbsp;10,000 late-registration penalty</strong>.</p>
 
       <h2 style={H3}>Filing — EmaraTax and the 28-day rule</h2>
       <p>VAT returns are filed online through the FTA&rsquo;s <strong>EmaraTax</strong> portal. Most businesses file quarterly; larger ones are assigned monthly periods. Whatever your cycle, the return must be filed and the net VAT paid <strong>by the 28th day of the month following the end of the tax period</strong>. You charge output VAT on your sales, recover input VAT on valid business expenses, and pay (or reclaim) the difference.</p>
@@ -1240,7 +1239,7 @@ function VATGuideBody({ onNav }) {
       <p>This is where we re-paper the most positions. <strong>Zero-rated</strong> supplies are taxable at 0% — and crucially you can still <em>recover the input VAT</em> attributable to them. Examples include exports outside the GCC, international transport, and certain healthcare and education. <strong>Exempt</strong> supplies carry no VAT but <em>block input-VAT recovery</em> — examples include certain financial services, bare land, local passenger transport and residential leases. Misclassifying one as the other either overstates your reclaim or silently loses recoverable VAT.</p>
 
       <h2 style={H3}>Imports, designated zones and corrections</h2>
-      <p>VAT on imported goods and services is generally accounted for under the <strong>reverse-charge mechanism</strong> — you self-account for it on your return rather than paying it at the border. Designated zones have their own treatment for goods. And if you find an error in a filed return, you correct it through a <strong>voluntary disclosure</strong> rather than quietly adjusting the next return. See our {link('service-vat', 'VAT compliance')} service for how we register, prepare, review and file.</p>
+      <p>VAT on imported goods and services is generally accounted for under the <strong>reverse-charge mechanism</strong> — you self-account for it on your return rather than paying it at the border. Designated zones have their own treatment for goods. And if you find an error in a filed return, the amount decides how you correct it. If you underpaid by more than AED 10,000, you send a <strong>voluntary disclosure</strong> within 20 business days of finding out. If it is AED 10,000 or less, you correct it in your next VAT return, or by a voluntary disclosure within the same 20 business days if you have no return left to correct it in. See our {link('service-vat', 'VAT compliance')} service for how we register, prepare, review and file.</p>
 
       <div style={{ background: 'var(--aa-surface-off)', border: '1px solid var(--aa-rule)', padding: 24, marginTop: 40 }}>
         <div className="eyebrow eyebrow--charcoal" style={{ marginBottom: 8 }}>Get VAT right</div>
@@ -1253,7 +1252,7 @@ function VATGuideBody({ onNav }) {
       </div>
 
       <p style={{ fontSize: 13, color: 'var(--aa-steel)', marginTop: 32, fontStyle: 'italic' }}>
-        Tax rules current as at March 2023. This is general guidance, not a substitute for a formal engagement — confirm your position against the latest UAE Federal Tax Authority sources, or talk to us.
+        Tax rules current as at March 2023; the voluntary threshold and how to correct an error in a return were corrected on 29 December 2026. This is general guidance, not a substitute for a formal engagement — confirm your position against the latest UAE Federal Tax Authority sources, or talk to us.
       </p>
 
       <div style={{ marginTop: 28, borderTop: '1px solid var(--aa-rule)', paddingTop: 20 }}>
@@ -1280,7 +1279,7 @@ function BookkeepingGuideBody({ onNav }) {
       </p>
 
       <h2 style={H3}>It is no longer optional — and the records must last</h2>
-      <p>Both regimes require you to keep proper books and supporting documents. VAT records must generally be retained for <strong>five years</strong> (longer for real estate), and Corporate Tax records for <strong>seven years</strong> after the end of the tax period. Reconstructing a year of transactions the week before a deadline is how penalties and overpaid tax happen.</p>
+      <p>Both regimes require you to keep proper books and supporting documents. VAT records must generally be retained for <strong>five years</strong> (15 for real estate), and Corporate Tax records for <strong>seven years</strong> after the end of the tax period. Reconstructing a year of transactions the week before a deadline is how penalties and overpaid tax happen.</p>
 
       <h2 style={H3}>What proper bookkeeping covers</h2>
       <p>Day-to-day recording of every transaction; <strong>bank and ledger reconciliations</strong> so the books tie to reality; a disciplined <strong>monthly close</strong> rather than a year-end scramble; management accounts you can actually run the business on; and records structured to be <strong>VAT- and Corporate-Tax-ready</strong> from the start. We deliver all of this against a documented controls framework — see {link('service-bookkeeping', 'outsourced accounting')}.</p>
@@ -1299,14 +1298,14 @@ function BookkeepingGuideBody({ onNav }) {
         <div className="eyebrow eyebrow--charcoal" style={{ marginBottom: 8 }}>What to insist on</div>
         <ul style={{ margin: 0, paddingLeft: 20, fontSize: 15, color: 'var(--aa-charcoal)', lineHeight: 1.6 }}>
           <li>A monthly close with bank reconciliations, not a year-end catch-up.</li>
-          <li>Records kept VAT- and Corporate-Tax-ready, retained 5–7 years.</li>
+          <li>Records kept VAT- and Corporate-Tax-ready, retained 5–7 years, or 15 for real estate.</li>
           <li>A second-person review on the numbers before they leave the building.</li>
           <li>Management accounts you can actually make decisions from.</li>
         </ul>
       </div>
 
       <p style={{ fontSize: 13, color: 'var(--aa-steel)', marginTop: 32, fontStyle: 'italic' }}>
-        General guidance, current as at September 2023 — confirm any tax record-keeping specifics against the latest UAE FTA / Ministry of Finance sources, or talk to us.
+        General guidance, current as at September 2023; the 15 years for real estate records were added on 29 December 2026 — confirm any tax record-keeping specifics against the latest UAE FTA / Ministry of Finance sources, or talk to us.
       </p>
 
       <div style={{ marginTop: 28, borderTop: '1px solid var(--aa-rule)', paddingTop: 20 }}>
@@ -1427,7 +1426,7 @@ function VATPrimerBody({ onNav }) {
     <div className="container" style={ART}>
       <p style={LEAD}>From 1&nbsp;January&nbsp;2018 the UAE introduced Value Added Tax at a standard rate of <strong>5%</strong>. For most businesses it is the first time tax has touched day-to-day operations — here is the first-principles version.</p>
       <h2 style={H3}>Who registers</h2>
-      <p>Registration is mandatory once your taxable supplies cross <strong>AED&nbsp;375,000</strong> over twelve months, and voluntary from <strong>AED&nbsp;187,500</strong>. Once registered you charge 5% VAT on your taxable sales (output VAT) and can recover the VAT you pay on business costs (input VAT), paying the FTA the difference.</p>
+      <p>Registration is mandatory once your taxable supplies cross <strong>AED&nbsp;375,000</strong> over twelve months, and voluntary above <strong>AED&nbsp;187,500</strong>. Once registered you charge 5% VAT on your taxable sales (output VAT) and can recover the VAT you pay on business costs (input VAT), paying the FTA the difference.</p>
       <ToolEmbed slug="vat-calculator" onNav={onNav} />
       <h2 style={H3}>Get the records right from day one</h2>
       <p>VAT lives or dies on documentation: issue compliant tax invoices, keep them, and record every transaction so your periodic return is a report, not a reconstruction. Businesses that set up clean books now will find every future return — and every future tax — far easier.</p>
@@ -1530,8 +1529,8 @@ function TransferPricingBody({ onNav }) {
       <h2 style={H3}>The arm&rsquo;s-length principle, applied</h2>
       <p>Related-party transactions — management fees, intra-group loans, shared services, IP charges — must be priced as they would be between independent parties, supported by a recognised transfer-pricing method. Mispricing is not just an adjustment risk; it can shift taxable income between entities and draw FTA scrutiny.</p>
       <h2 style={H3}>What documentation is expected</h2>
-      <p>Depending on group size and revenue, obligations escalate from a transfer-pricing <strong>disclosure form</strong> filed with the return, up to a full <strong>master file and local file</strong> for larger groups, with thresholds set by the FTA. A Board should expect, at minimum: a related-party transaction register, a documented pricing policy, and benchmarking support proportionate to the group&rsquo;s size — confirm the exact thresholds that apply to you.</p>
-      {artNote('General guidance on UAE Corporate Tax transfer pricing; confirm current thresholds and filing requirements against the latest FTA guidance.')}
+      <p>Depending on group size and revenue, obligations escalate from a transfer-pricing <strong>disclosure form</strong> filed with the return, up to a full <strong>master file and local file</strong> for larger groups, where the company&rsquo;s own revenue is AED&nbsp;200&nbsp;million or more, or it belongs to a multinational group with AED&nbsp;3.15&nbsp;billion or more, under Ministerial Decision No.&nbsp;97 of 2023. A Board should expect, at minimum: a related-party transaction register, a documented pricing policy, and benchmarking support proportionate to the group&rsquo;s size — confirm the exact thresholds that apply to you.</p>
+      {artNote('Corrected on 29 December 2026: the master file and local file thresholds are set by Ministerial Decision No. 97 of 2023. General guidance on UAE Corporate Tax transfer pricing; confirm current thresholds and filing requirements against the latest FTA guidance.')}
       <div style={{ marginTop: 24, borderTop: '1px solid var(--aa-rule)', paddingTop: 18 }}>
         <div className="eyebrow eyebrow--charcoal" style={{ marginBottom: 10 }}>Related</div>
         <ul style={{ margin: 0, paddingLeft: 0, listStyle: 'none', display: 'grid', gap: 8, fontSize: 15 }}>
@@ -1939,7 +1938,9 @@ function SupplierVerificationBody({ onNav }) {
   const SupplierCheckTool = () => {
     const [spend, setSpend] = React.useState('');
     const [invoice, setInvoice] = React.useState('');
-    const num = (s) => { const n = Number(String(s).replace(/[^0-9.]/g, '')); return isFinite(n) ? n : 0; };
+    const read = window.AAMoney.aaParseNumStrict;
+    const num = (s) => { const n = read(s); return n == null || isNaN(n) || n < 0 ? 0 : n; };
+    const bad = [spend, invoice].some((s) => { const n = read(s); return n != null && (isNaN(n) || n < 0); });
     const money = (n) => 'AED ' + Math.round(n).toLocaleString('en-AE');
     const sp = num(spend), inv = num(invoice);
     const touched = spend.trim() !== '' || invoice.trim() !== '';
@@ -1993,7 +1994,7 @@ function SupplierVerificationBody({ onNav }) {
             <p style={{ fontSize: 11.5, color: 'var(--aa-steel)', margin: '6px 0 0' }}>The consideration, not the invoice total.</p>
           </div>
         </div>
-        {touched ? (
+        {bad ? <p role="alert" style={{ margin: '0 22px 22px', fontSize: 14, fontWeight: 600, color: '#B42318' }}>Please type a number like 120,000.</p> : touched ? (
           <div style={{ margin: '0 22px 22px', padding: '18px 20px', background: t.bg, borderLeft: '3px solid ' + t.br, borderRadius: 4 }}>
             <div style={{ fontFamily: 'var(--aa-font-display)', fontSize: 21, color: t.fg, textTransform: 'uppercase', letterSpacing: '0.01em' }}>{verdict.head}</div>
             <p style={{ margin: '9px 0 0', fontSize: 15, lineHeight: 1.6, color: 'var(--aa-charcoal-800)' }}>{verdict.body}</p>
@@ -2304,7 +2305,7 @@ function RecordCopyStandardBody({ onNav }) {
         <div className="eyebrow eyebrow--charcoal" style={{ marginBottom: 8 }}>In short</div>
         <ul style={{ margin: 0, paddingLeft: 20, display: 'grid', gap: 6, fontSize: 15.5, lineHeight: 1.6 }}>
           <li>Since <strong>30&nbsp;July&nbsp;2026</strong>, scanned and electronic copies of accounting records must meet FTA Decision No.&nbsp;4 of 2026: complete and identical to the original, clearly legible, and open to the FTA on request.</li>
-          <li><strong>Partial scans are not accepted</strong>, and paper copies must not fade while you keep them: five years under the Tax Procedures rules, seven for Corporate Tax, longer in an audit or dispute.</li>
+          <li><strong>Partial scans are not accepted</strong>, and paper copies must not fade while you keep them: five years under the Tax Procedures rules, seven for Corporate Tax, 15 for VAT records about real estate, longer in an audit or dispute.</li>
           <li>If records sit behind <strong>passwords or encryption</strong>, you must give the FTA the keys, and access runs to the system that holds them.</li>
         </ul>
       </div>
@@ -2326,7 +2327,7 @@ function RecordCopyStandardBody({ onNav }) {
 
       <h2 style={H3}>Legible &mdash; and still legible in seven years</h2>
       <p>Article&nbsp;3(2) asks for sufficient quality and resolution that the detail is <strong>clear and easily legible when displayed on a computer screen</strong>. It also requires that the <em>&ldquo;ink and paper used must be of a quality that ensures that the Photocopy does not fade during the record-keeping period&rdquo;</em>.</p>
-      <p>Read that against how long you have to keep things. Under the Tax Procedures rules the general period is <strong>five years</strong>; for Corporate Tax the Corporate Tax Law overrides it at <strong>seven</strong>, and either can extend by four more years if you are in dispute or under audit. Cabinet Decision No.&nbsp;17 of 2026, in force since 1&nbsp;April&nbsp;2026, adds a further two years where a refund application made within the time limits is still undecided.</p>
+      <p>Read that against how long you have to keep things. Under the Tax Procedures rules the general period is <strong>five years</strong>; for Corporate Tax the Corporate Tax Law overrides it at <strong>seven</strong>. VAT records about real estate must be kept for <strong>15 years</strong> (VAT Executive Regulation, Article&nbsp;71(2)). A dispute or an audit adds four years to the five, and in a dispute you keep them until it is finally settled if that is later. The law doesn&rsquo;t say clearly that the four are also added to the seven, so if you are in a dispute or an audit, keep Corporate Tax records for eleven years to be safe. Cabinet Decision No.&nbsp;17 of 2026, in force since 1&nbsp;April&nbsp;2026, adds a further two years where a refund application made within the time limits is still undecided.</p>
       <p>Now consider a thermal till roll, which fades to blank in months, or a cheap inkjet copy of a delivery note. Neither survives five years, let alone eleven. If a document is going to be retained as paper, the fade requirement effectively forces you to scan it &mdash; and once scanned, gates one and three apply to it. One helpful concession: a <strong>black and white copy of a colour original is acceptable</strong>, provided the data stays clearly legible.</p>
 
       <h2 style={H3}>The part nobody expects: your passwords</h2>
@@ -2350,7 +2351,7 @@ function RecordCopyStandardBody({ onNav }) {
         <li><strong>Check your outsourcing terms.</strong> Article&nbsp;4 leaves the responsibility with you; your contract should at least give you a retrieval right and a turnaround.</li>
       </ul>
 
-      {artNote('Written on 23 August 2026 from the FTA’s published text of Decision No. 4 of 2026, read in full. Dates verified against the FTA legislation index (issue 2 June 2026, publish 20 August 2026), the PDF’s own creation timestamp and the web server’s upload timestamp; the 30 July 2026 effective date is as stated on the Authority’s cover page, and we have not been able to inspect the Official Gazette entry itself. Retention periods are from Federal Decree-Law No. 28 of 2022 and its Executive Regulation and, for Corporate Tax, Federal Decree-Law No. 47 of 2022; the additional two years where a refund is pending is Article 3(2)(e) of Cabinet Decision No. 74 of 2023, added by Cabinet Decision No. 17 of 2026 (in force 1 April 2026) and read on 28 September 2026 in the Ministry of Finance’s consolidated text as published on the Authority’s website. The English is an unofficial translation; the Arabic governs. General information on published law, not advice on your own position.')}
+      {artNote('Written on 23 August 2026 from the FTA’s published text of Decision No. 4 of 2026, read in full. Dates verified against the FTA legislation index (issue 2 June 2026, publish 20 August 2026), the PDF’s own creation timestamp and the web server’s upload timestamp; the 30 July 2026 effective date is as stated on the Authority’s cover page, and we have not been able to inspect the Official Gazette entry itself. Retention periods are from Federal Decree-Law No. 28 of 2022 and its Executive Regulation and, for Corporate Tax, Federal Decree-Law No. 47 of 2022; the additional two years where a refund is pending is Article 3(2)(e) of Cabinet Decision No. 74 of 2023, added by Cabinet Decision No. 17 of 2026 (in force 1 April 2026) and read on 28 September 2026 in the Ministry of Finance’s consolidated text as published on the Authority’s website. Updated on 29 December 2026 to add the 15 years for real estate records (VAT Executive Regulation, Article 71(2)) and to correct how the four extra years apply. The English is an unofficial translation; the Arabic governs. General information on published law, not advice on your own position.')}
 
       <div style={{ marginTop: 28, borderTop: '1px solid var(--aa-rule)', paddingTop: 20 }}>
         <div className="eyebrow eyebrow--charcoal" style={{ marginBottom: 12 }}>Related</div>
@@ -2996,7 +2997,7 @@ function OctoberChangesBody({ onNav }) {
       <ul>
         <li><strong>Corporate Tax: nine months after year-end.</strong> A 31&nbsp;December&nbsp;2025 year-end files and pays by 30&nbsp;September&nbsp;2026 &mdash; the day before Decision&nbsp;13 started. Small Business Relief, where it applies, is still elected on that return, and it now runs to periods ending 31&nbsp;December&nbsp;2029. {ilink('small-business-relief-evidence-test', 'What you have to be able to prove →')}</li>
         <li><strong>VAT: 28 days after the period ends.</strong> A quarter ending 30&nbsp;September is due on 28&nbsp;October. Monthly filers have the same 28-day rule each month.</li>
-        <li><strong>Retention.</strong> Five years under the Tax Procedures rules and seven for Corporate Tax, either extended by four years in dispute or under audit &mdash; and, since Cabinet Decision No.&nbsp;17 of 2026, by a further two years where a refund application made in time is still undecided. Decision&nbsp;4 governs the form those records take for all of it.</li>
+        <li><strong>Retention.</strong> Five years under the Tax Procedures rules, plus four in a dispute or audit. For Corporate Tax it is seven; the law doesn&rsquo;t say clearly that the four are added to the seven, so keep eleven in that case to be safe. VAT records about real estate need 15. The five are also extended, since Cabinet Decision No.&nbsp;17 of 2026, by a further two years where a refund application made in time is still undecided. Decision&nbsp;4 governs the form those records take for all of it.</li>
       </ul>
 
       <h2 style={H3}>What to do now</h2>
@@ -3011,7 +3012,7 @@ function OctoberChangesBody({ onNav }) {
         <li><strong>Confirm your CT filing date</strong> from your own year-end rather than the calendar, and your VAT period from your registration.</li>
       </ul>
 
-      {artNote('Written on 6 September 2026 from the FTA’s published texts of Decision No. 13 of 2026 and Decision No. 4 of 2026, the consolidated VAT Law published by the Ministry of Finance, Federal Decree-Law No. 47 of 2022 on Corporate Tax, Federal Decree-Law No. 28 of 2022 on Tax Procedures and its Executive Regulation, and the Ministry of Finance e-invoicing timeline. Updated 11 September 2026 to add Cabinet Decision No. 149 of 2026, read in the Ministry of Finance’s consolidated text of the VAT Executive Regulation, and on 24 September 2026 to add FTA Decision No. 15 of 2026, read in the Authority’s published text. Updated on 28 September 2026 to add FTA Decision No. 17 of 2026, read in the Authority’s published text, and to confirm the two-year retention period for undecided refund applications against Article 3(2)(e) of Cabinet Decision No. 74 of 2023 as amended by Cabinet Decision No. 17 of 2026, in the Ministry of Finance’s consolidated text as published on the Authority’s website. Dates will be kept current on this page as guidance is published. The English texts are unofficial translations; the Arabic governs. General information on published law, not advice on your own position.')}
+      {artNote('Written on 6 September 2026 from the FTA’s published texts of Decision No. 13 of 2026 and Decision No. 4 of 2026, the consolidated VAT Law published by the Ministry of Finance, Federal Decree-Law No. 47 of 2022 on Corporate Tax, Federal Decree-Law No. 28 of 2022 on Tax Procedures and its Executive Regulation, and the Ministry of Finance e-invoicing timeline. Updated 11 September 2026 to add Cabinet Decision No. 149 of 2026, read in the Ministry of Finance’s consolidated text of the VAT Executive Regulation, and on 24 September 2026 to add FTA Decision No. 15 of 2026, read in the Authority’s published text. Updated on 28 September 2026 to add FTA Decision No. 17 of 2026, read in the Authority’s published text, and to confirm the two-year retention period for undecided refund applications against Article 3(2)(e) of Cabinet Decision No. 74 of 2023 as amended by Cabinet Decision No. 17 of 2026, in the Ministry of Finance’s consolidated text as published on the Authority’s website. Updated on 29 December 2026 to add the 15 years for real estate records (VAT Executive Regulation, Article 71(2)) and to correct how the four extra years apply. Dates will be kept current on this page as guidance is published. The English texts are unofficial translations; the Arabic governs. General information on published law, not advice on your own position.')}
 
       <div style={{ marginTop: 28, borderTop: '1px solid var(--aa-rule)', paddingTop: 20 }}>
         <div className="eyebrow eyebrow--charcoal" style={{ marginBottom: 12 }}>Related</div>
@@ -4097,7 +4098,7 @@ const LOCATIONS = {
     intro: 'Fixed asset tagging, VAT and Corporate Tax for Ras Al Khaimah businesses — from RAKEZ manufacturers to quarrying and ceramics operations. We serve RAK from our Dubai office: books, returns and reviews run remotely, and we travel to your facility for the work that belongs on the floor — asset counts, tagging and stocktakes.',
     glance: [['Lead service', 'Fixed asset tagging'], ['Base', 'Dubai office · on-site visits'], ['Serving', 'All seven emirates since 2017'], ['Zones', 'RAKEZ & designated zones'], ['Tax regime', 'Federal — one FTA, one EmaraTax'], ['On the floor', 'Counts · tagging · stocktakes'], ['Pricing', 'Customised to your scope']],
     how: [['scan-line', 'On site when it matters', 'Asset counts, tagging and stocktakes happen at your RAK facility — we schedule visits and come to the floor.'], ['refresh-cw', 'Remote-first cadence', 'Books, VAT201s and CT returns run on a monthly and quarterly rhythm — shared ledgers, no site dependency.'], ['shield', 'Federal tax, one standard', 'VAT and Corporate Tax are federal — the FTA, EmaraTax and every deadline are identical in RAK and Dubai.'], ['badge-check', 'Partner-reviewed output', 'Every return, register and financial statement carries manager review and partner sign-off before release.']],
-    zones: ['Most RAK free-zone businesses sit under RAKEZ, and the emirate’s zones include RAK Free Trade Zone, RAK Maritime City and RAK Airport Free Zone. A free-zone licence does not settle Corporate Tax: the 0% rate belongs only to Qualifying Free Zone Persons, and QFZP status rests on audited IFRS financial statements, adequate substance and qualifying income — tested activity by activity. For RAKEZ manufacturers, that discipline starts in the ledger.', 'RAK Free Trade Zone, RAK Maritime City and RAK Airport Free Zone are also designated zones under Cabinet Decision 59/2017 as amended — treated as outside the UAE for certain movements of goods. Goods entering, leaving or consumed inside those zones can change VAT treatment; services follow the normal rules. For a manufacturer moving stock between zone, mainland and export, each flow needs its own classification — we map the routes and evidence each treatment.'],
+    zones: ['Most RAK free-zone businesses sit under RAKEZ, and the emirate’s zones include RAK Free Trade Zone, RAK Maritime City and the Al Hamra and Al Ghail industrial zones. A free-zone licence does not settle Corporate Tax: the 0% rate belongs only to Qualifying Free Zone Persons, and QFZP status rests on audited IFRS financial statements, adequate substance and qualifying income — tested activity by activity. For RAKEZ manufacturers, that discipline starts in the ledger.', 'RAK Port Free Zone, RAK Maritime City and the Al Hamra, Al Ghail and Al Hulaila industrial zones are also designated zones under Cabinet Decision 59/2017 as amended — treated as outside the UAE for certain movements of goods. Goods entering, leaving or consumed inside those zones can change VAT treatment; services follow the normal rules. For a manufacturer moving stock between zone, mainland and export, each flow needs its own classification — we map the routes and evidence each treatment.'],
     demand: [['service-fixed-asset-tagging', 'Fixed asset tagging', 'On-site verification and durable tags at your RAK facility — a register tied to the ledger, ready for audit.'], ['service-vat', 'VAT compliance', 'Registration, quarterly VAT201s and designated-zone treatments — classified line by line and filed inside 28 days.'], ['service-corporate-tax', 'Corporate Tax', '9% above AED 375,000, 0% below — computation, QFZP assessment for RAKEZ entities, and filing within nine months.'], ['service-audit-support', 'Audit support', 'Year-end audit preparation for RAK entities — schedules, reconciliations and the FA register your auditor will test.']],
     related: [['location-umm-al-quwain', 'Umm Al Quwain'], ['location-fujairah', 'Fujairah'], ['location-sharjah', 'Sharjah']],
   },

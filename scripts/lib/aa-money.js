@@ -56,19 +56,28 @@
   //   ''/'   '/null      -> null  (not entered)
   //   '-1000', '(1,000)'  -> -1000
   //   'AED 1,234.50'      -> 1234.5
+  //   '400k', '1.5m', '1.5 million', '2bn' -> 400000, 1500000, 1500000, 2000000000
   //   anything else       -> NaN  (the caller shows an error)
+  var UNITS = { k: 1e3, thousand: 1e3, m: 1e6, mn: 1e6, mln: 1e6, million: 1e6, bn: 1e9, billion: 1e9 };
   function aaParseNumStrict(s) {
     if (s == null) return null;
     if (typeof s === 'number') return isFinite(s) ? s : NaN;
     var t = String(s).trim();
     if (!t) return null;
-    t = t.replace(/^AED\s*/i, '').replace(/\s*AED$/i, '').replace(/[−‒–]/g, '-').replace(/\s+/g, '');
+    t = t.replace(/^(AED|Dhs?)\.?\s*/i, '').replace(/\s*(AED|Dhs?)\.?$/i, '').replace(/[−‒–]/g, '-').replace(/\s+/g, '');
     var neg = false;
     if (/^\(.*\)$/.test(t)) { neg = true; t = t.slice(1, -1); }
     if (t.charAt(0) === '-') { neg = !neg; t = t.slice(1); }
     else if (t.charAt(0) === '+') { t = t.slice(1); }
+    // A minus or brackets may stand outside the currency: '-AED 500'.
+    t = t.replace(/^(AED|Dhs?)\.?/i, '');
+    var unit = 1;
+    var u = /^([\d.,]+)(k|thousand|m|mn|mln|million|bn|billion)$/i.exec(t);
+    if (u) { unit = UNITS[u[2].toLowerCase()]; t = u[1]; }
     if (!/^(\d{1,3}(,\d{2,3})*|\d+)(\.\d+)?$/.test(t) && !/^\.\d+$/.test(t)) return NaN;
+    // Cleaned to 15 digits, so 1.1m is 1100000 and not 1100000.0000000002.
     var n = Number(t.replace(/,/g, ''));
+    if (unit > 1) n = Number((n * unit).toPrecision(15));
     if (!isFinite(n)) return NaN;
     return neg ? -n : n;
   }

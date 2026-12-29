@@ -2,7 +2,7 @@
 // Last-updated date is rendered at the top of each page.
 const { pathForPage: pathForPolicyPage } = window.AARoutes;
 
-const POLICY_LAST_UPDATED = '27 June 2026';
+const POLICY_LAST_UPDATED = '29 December 2026';
 
 // Shared chrome — hero + container — keeps both pages visually consistent.
 function PolicyHero({ eyebrow, title, intro }) {
@@ -155,7 +155,7 @@ function PrivacyPolicyPage({ onNav }) {
           <PolicyList items={[
             'Enquiry form submissions that do not become engagements: up to 24 months, then deleted',
             'CVs sent to our talent network: 18 months, with a re-confirmation request before any client introduction',
-            'Engagement records: retained for the statutory period applicable to UAE accounting and tax engagements (currently a minimum of 5 years)',
+            'Engagement records: retained for the statutory period applicable to UAE accounting and tax engagements (currently between 5 and 15 years, depending on the tax and the type of business)',
             'Web access logs: retained on a short rolling window for security purposes',
           ]}/>
         </PolicySection>

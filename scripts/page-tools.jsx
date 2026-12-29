@@ -437,7 +437,9 @@ function GratuityToolBody({ onNav, tool, part }) {
   // end >= start: under the both-ends convention a single day IS a day of
   // service, so a same-day engagement is a valid entry, not an error.
   const valid = !national && p.start != null && p.end != null && p.basic > 0 && p.end >= p.start;
-  const r = valid ? eosb(p) : null;
+  // A figure that can't be read gives no answer, not a guess.
+  const badCalc = [f.basic, f.unpaid].concat(f.type === 'part' ? [f.hours, f.fullWeek] : [], f.join ? [f.joinBasic] : []).some((x) => aaNumNote(x));
+  const r = valid && !badCalc ? eosb(p) : null;
 
   const verdict = () => {
     if (!r) return { t: '—', b: '' };
@@ -530,15 +532,15 @@ function GratuityToolBody({ onNav, tool, part }) {
   // Addition and deduction lines, in the order they are shown. The gratuity is
   // carried across from the other tab rather than re-entered.
   const sLines = [
-    { k: 'Unpaid salary', v: aaParseNum(f.sSalary), sign: 1 },
-    { k: 'Unused annual leave', v: aaParseNum(f.sLeave), sign: 1 },
-    { k: 'Notice period allowance', v: aaParseNum(f.sNotice), sign: 1 },
-    { k: (f.addLbl1.trim() || 'Other addition'), v: aaParseNum(f.addAmt1), sign: 1 },
-    { k: (f.addLbl2.trim() || 'Other addition'), v: aaParseNum(f.addAmt2), sign: 1 },
-    { k: 'Loan or advance recovered', v: aaParseNum(f.sLoan), sign: -1 },
-    { k: 'Penalties or fines', v: aaParseNum(f.sPenalty), sign: -1 },
-    { k: (f.dedLbl1.trim() || 'Other deduction'), v: aaParseNum(f.dedAmt1), sign: -1 },
-    { k: (f.dedLbl2.trim() || 'Other deduction'), v: aaParseNum(f.dedAmt2), sign: -1 },
+    { k: 'Unpaid salary', v: Math.max(0, aaParseNum(f.sSalary)), sign: 1 },
+    { k: 'Unused annual leave', v: Math.max(0, aaParseNum(f.sLeave)), sign: 1 },
+    { k: 'Notice period allowance', v: Math.max(0, aaParseNum(f.sNotice)), sign: 1 },
+    { k: (f.addLbl1.trim() || 'Other addition'), v: Math.max(0, aaParseNum(f.addAmt1)), sign: 1 },
+    { k: (f.addLbl2.trim() || 'Other addition'), v: Math.max(0, aaParseNum(f.addAmt2)), sign: 1 },
+    { k: 'Loan or advance recovered', v: Math.abs(aaParseNum(f.sLoan)), sign: -1 },
+    { k: 'Penalties or fines', v: Math.abs(aaParseNum(f.sPenalty)), sign: -1 },
+    { k: (f.dedLbl1.trim() || 'Other deduction'), v: Math.abs(aaParseNum(f.dedAmt1)), sign: -1 },
+    { k: (f.dedLbl2.trim() || 'Other deduction'), v: Math.abs(aaParseNum(f.dedAmt2)), sign: -1 },
   ];
   // Two decimals here, unlike the gratuity headline: nine rows each rounded to
   // the dirham under a net rounded once from the unrounded sum need not add up,
@@ -569,6 +571,7 @@ function GratuityToolBody({ onNav, tool, part }) {
     <div style={{ marginTop: 14 }}>
       <label htmlFor={uid + '-' + key} style={AA_TOOL_LABEL}>{label}</label>
       <input id={uid + '-' + key} style={numStyle} inputMode="decimal" value={f[key]} onChange={upd(key)} placeholder={placeholder || '0'} />
+      <BadNumber text={aaNumNote(f[key], { negative: /^(sLoan|sPenalty)$/.test(key), eg: '1,500' })} />
       {hintText ? hint(hintText) : null}
     </div>
   );
@@ -581,6 +584,7 @@ function GratuityToolBody({ onNav, tool, part }) {
       <div>
         <label htmlFor={uid + '-' + amtKey} style={AA_TOOL_LABEL}>Amount (AED)</label>
         <input id={uid + '-' + amtKey} style={numStyle} inputMode="decimal" value={f[amtKey]} onChange={upd(amtKey)} placeholder="0" />
+        <BadNumber text={aaNumNote(f[amtKey], { negative: /^ded/.test(amtKey), eg: '1,500' })} />
       </div>
     </div>
   );
@@ -602,7 +606,7 @@ function GratuityToolBody({ onNav, tool, part }) {
         <div style={{ padding: 32, borderRight: '1px solid var(--aa-rule)' }}>
           <div className="eyebrow" style={{ marginBottom: 18 }}>Work it out</div>
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 16 }}>
-            <div><label htmlFor={uid + '-basic'} style={AA_TOOL_LABEL}>Last monthly basic wage (AED)</label><input id={uid + '-basic'} style={numStyle} inputMode="numeric" value={f.basic} onChange={upd('basic')} placeholder="e.g. 8,000" />{hint('Basic only — allowances are excluded (Articles 1 and 51(5)).')}</div>
+            <div><label htmlFor={uid + '-basic'} style={AA_TOOL_LABEL}>Last monthly basic wage (AED)</label><input id={uid + '-basic'} style={numStyle} inputMode="numeric" value={f.basic} onChange={upd('basic')} placeholder="e.g. 8,000" /><BadNumber text={aaNumNote(f.basic, { eg: '8,000' })} />{hint('Basic only — allowances are excluded (Articles 1 and 51(5)).')}</div>
             <div><label htmlFor={uid + '-type'} style={AA_TOOL_LABEL}>Employee</label>
               <select id={uid + '-type'} style={AA_TOOL_INPUT} value={f.type} onChange={upd('type')}>
                 <option value="foreign">Foreign worker, full-time</option>
@@ -622,19 +626,19 @@ function GratuityToolBody({ onNav, tool, part }) {
             </div>
           </div>
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 16, marginTop: 14 }}>
-            <div><label htmlFor={uid + '-unpaid'} style={AA_TOOL_LABEL}>Unpaid absence (days)</label><input id={uid + '-unpaid'} style={numStyle} inputMode="numeric" value={f.unpaid} onChange={upd('unpaid')} placeholder="0" />{hint('Not counted as service (Article 51(4)).')}</div>
+            <div><label htmlFor={uid + '-unpaid'} style={AA_TOOL_LABEL}>Unpaid absence (days)</label><input id={uid + '-unpaid'} style={numStyle} inputMode="numeric" value={f.unpaid} onChange={upd('unpaid')} placeholder="0" /><BadNumber text={aaNumNote(f.unpaid, { eg: '10' })} />{hint('Not counted as service (Article 51(4)).')}</div>
             {f.type === 'part' ? (
               <React.Fragment>
-              <div><label htmlFor={uid + '-hours'} style={AA_TOOL_LABEL}>Contracted hours per week</label><input id={uid + '-hours'} style={numStyle} inputMode="numeric" value={f.hours} onChange={upd('hours')} placeholder="e.g. 24" />{hint('Article 30 of Cabinet Resolution 1 of 2022 divides these by the hours of an equivalent full-time contract at the same employer.')}</div>
-              <div><label htmlFor={uid + '-fullweek'} style={AA_TOOL_LABEL}>Full-time hours per week here</label><input id={uid + '-fullweek'} style={numStyle} inputMode="numeric" value={f.fullWeek} onChange={upd('fullWeek')} placeholder="48" />{hint('The equivalent full-time contract at this employer. 48 is the statutory maximum, not necessarily your figure.')}</div>
+              <div><label htmlFor={uid + '-hours'} style={AA_TOOL_LABEL}>Contracted hours per week</label><input id={uid + '-hours'} style={numStyle} inputMode="numeric" value={f.hours} onChange={upd('hours')} placeholder="e.g. 24" /><BadNumber text={aaNumNote(f.hours, { eg: '24' })} />{hint('Article 30 of Cabinet Resolution 1 of 2022 divides these by the hours of an equivalent full-time contract at the same employer.')}</div>
+              <div><label htmlFor={uid + '-fullweek'} style={AA_TOOL_LABEL}>Full-time hours per week here</label><input id={uid + '-fullweek'} style={numStyle} inputMode="numeric" value={f.fullWeek} onChange={upd('fullWeek')} placeholder="48" /><BadNumber text={aaNumNote(f.fullWeek, { eg: '48' })} />{hint('The equivalent full-time contract at this employer. 48 is the statutory maximum, not necessarily your figure.')}</div>
               </React.Fragment>
             ) : (
-              <div><label htmlFor={uid + '-join'} style={AA_TOOL_LABEL}>Joined the savings scheme on</label><DateField id={uid + '-join'} label="Joined the savings scheme on" style={dateStyle} value={f.join} onIso={setIso('join')} />{hint('Optional. Freezes Decree-Law accrual at this date (Cabinet Resolution 96 of 2023).')}{f.join ? <div style={{ marginTop: 10 }}><label htmlFor={uid + '-joinbasic'} style={AA_TOOL_LABEL}>Basic wage at that date (AED)</label><input id={uid + '-joinbasic'} style={numStyle} inputMode="numeric" value={f.joinBasic} onChange={upd('joinBasic')} placeholder={f.basic || 'e.g. 8,000'} />{hint('Cabinet Resolution 96 of 2023 fixes the preserved entitlement on the basic wage as at the joining date. Left blank, the last basic wage above is used.')}</div> : null}</div>
+              <div><label htmlFor={uid + '-join'} style={AA_TOOL_LABEL}>Joined the savings scheme on</label><DateField id={uid + '-join'} label="Joined the savings scheme on" style={dateStyle} value={f.join} onIso={setIso('join')} />{hint('Optional. Freezes Decree-Law accrual at this date (Cabinet Resolution 96 of 2023).')}{f.join ? <div style={{ marginTop: 10 }}><label htmlFor={uid + '-joinbasic'} style={AA_TOOL_LABEL}>Basic wage at that date (AED)</label><input id={uid + '-joinbasic'} style={numStyle} inputMode="numeric" value={f.joinBasic} onChange={upd('joinBasic')} placeholder={f.basic || 'e.g. 8,000'} /><BadNumber text={aaNumNote(f.joinBasic, { eg: '8,000' })} />{hint('Cabinet Resolution 96 of 2023 fixes the preserved entitlement on the basic wage as at the joining date. Left blank, the last basic wage above is used.')}</div> : null}</div>
             )}
           </div>
           {f.type === 'part' ? (
             <div style={{ marginTop: 14, maxWidth: '50%' }}>
-              <div><label htmlFor={uid + '-join2'} style={AA_TOOL_LABEL}>Joined the savings scheme on</label><DateField id={uid + '-join2'} label="Joined the savings scheme on" style={dateStyle} value={f.join} onIso={setIso('join')} />{hint('Optional (Cabinet Resolution 96 of 2023).')}{f.join ? <div style={{ marginTop: 10 }}><label htmlFor={uid + '-joinbasic2'} style={AA_TOOL_LABEL}>Basic wage at that date (AED)</label><input id={uid + '-joinbasic2'} style={numStyle} inputMode="numeric" value={f.joinBasic} onChange={upd('joinBasic')} placeholder={f.basic || 'e.g. 8,000'} />{hint('Cabinet Resolution 96 of 2023 fixes the preserved entitlement on the basic wage as at the joining date. Left blank, the last basic wage above is used.')}</div> : null}</div>
+              <div><label htmlFor={uid + '-join2'} style={AA_TOOL_LABEL}>Joined the savings scheme on</label><DateField id={uid + '-join2'} label="Joined the savings scheme on" style={dateStyle} value={f.join} onIso={setIso('join')} />{hint('Optional (Cabinet Resolution 96 of 2023).')}{f.join ? <div style={{ marginTop: 10 }}><label htmlFor={uid + '-joinbasic2'} style={AA_TOOL_LABEL}>Basic wage at that date (AED)</label><input id={uid + '-joinbasic2'} style={numStyle} inputMode="numeric" value={f.joinBasic} onChange={upd('joinBasic')} placeholder={f.basic || 'e.g. 8,000'} /><BadNumber text={aaNumNote(f.joinBasic, { eg: '8,000' })} />{hint('Cabinet Resolution 96 of 2023 fixes the preserved entitlement on the basic wage as at the joining date. Left blank, the last basic wage above is used.')}</div> : null}</div>
             </div>
           ) : null}
           <p style={{ margin: '18px 0 0', fontSize: 13, color: 'var(--aa-steel)', lineHeight: 1.5 }}>
@@ -852,7 +856,7 @@ function VatToolBody({ onNav, tool, part, embed }) {
   // Integer fils throughout — no floating-point rounding surprises — with the
   // FTA's half-up tie-break. Helpers come from the chunk prelude: AA_TOOL_INPUT,
   // AA_TOOL_LABEL, goContact, pathForPage.
-  const toFils = (s) => { const n = parseFloat(String(s).replace(/[^0-9.]/g, '')); return isFinite(n) ? Math.round(n * 100) : NaN; };
+  const toFils = (s) => { const n = window.AAMoney.aaParseNumStrict(s); return n == null || isNaN(n) ? NaN : window.AAMoney.aaFils(n); };
   const addVat = (net) => { const vat = Math.floor((net * 5 + 50) / 100); return { net, vat, gross: net + vat, tie: (net * 5) % 100 === 50 }; };       // Art. 3: 5% of the value; half up (VATG001 §12.3.4)
   const extractVat = (gross) => { const vat = Math.floor((gross * 10 + 105) / 210); return { gross, vat, net: gross - vat, tie: false }; };            // Art. 34(1): value = consideration less tax → VAT = gross × 5/105 = gross ÷ 21
   const aed = (f) => 'AED ' + Math.floor(f / 100).toLocaleString('en-US') + '.' + String(f % 100).padStart(2, '0');
@@ -908,6 +912,7 @@ function VatToolBody({ onNav, tool, part, embed }) {
           <div style={{ marginTop: 16 }}>
             <label htmlFor={uid + '-amt'} style={AA_TOOL_LABEL}>Amount (AED)</label>
             <input id={uid + '-amt'} style={{ ...AA_TOOL_INPUT, fontFamily: 'var(--aa-font-mono)', fontSize: 18 }} inputMode="decimal" value={amt} onChange={(e) => { setAmt(e.target.value); touch(); }} placeholder="e.g. 1,050.00" />
+            <BadNumber text={aaNumNote(amt, { eg: '1,050.00' })} />
             {hint('Dirhams, to two decimals. Another currency converts at the Central Bank rate on the date of supply first (Article 69).')}
           </div>
           {r ? (

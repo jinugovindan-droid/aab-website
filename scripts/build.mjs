@@ -69,7 +69,7 @@ const SPLITS = [
     file: 'scripts/page-tools.jsx', registry: 'TOOL_BODIES', bodies: 'AAToolBodies',
     chunks: 'AAToolChunks', dir: 'dist/tools', label: 'tool body', out: [],
     prelude: 'var T=window.AATools||{},R=window.AARoutes||{};\n' +
-      'var aaSubmitLead=T.aaSubmitLead,aaBuildBrandedPdf=T.aaBuildBrandedPdf,AA_MONEY=T.AA_MONEY,aaParseNum=T.aaParseNum,' +
+      'var aaSubmitLead=T.aaSubmitLead,aaBuildBrandedPdf=T.aaBuildBrandedPdf,AA_MONEY=T.AA_MONEY,aaParseNum=T.aaParseNum,aaNumNote=T.aaNumNote,BadNumber=T.BadNumber,' +
       'AA_TOOL_INPUT=T.AA_TOOL_INPUT,AA_TOOL_LABEL=T.AA_TOOL_LABEL,goContact=T.goContact,aaDubaiToday=T.aaDubaiToday,AAPanelMark=T.AAPanelMark,' +
       'FAQList=window.FAQList,AAMoney=window.AAMoney,AARules=window.AARules;\n' +
       'var TK=window.AAToolkit||{},DateField=TK.DateField,Tablist=TK.Tablist;\n' +

@@ -21,7 +21,17 @@ const AA_MONEY = (n) => {
   const v = Math.round(Number(n) || 0);
   return 'AED ' + v.toLocaleString('en-US');
 };
-const aaParseNum = (s) => { const n = parseFloat(String(s).replace(/[^0-9.]/g, '')); return isNaN(n) ? 0 : n; };
+// One reader for every box where a figure is typed (scripts/lib/aa-money.js):
+// it knows 400k, 1.5 million, commas, minus signs and brackets. What it can't
+// read is 0 here, and aaNumNote says so beside the box, so no tool gives a
+// verdict on a figure it guessed.
+const aaParseNum = (s) => { const n = window.AAMoney.aaParseNumStrict(s); return n == null || isNaN(n) ? 0 : n; };
+const aaNumNote = (s, { negative = false, eg = '400,000' } = {}) => {
+  const n = window.AAMoney.aaParseNumStrict(s);
+  if (n == null || (!isNaN(n) && (negative || n >= 0))) return '';
+  return 'Please type a number like ' + eg + '.';
+};
+const BadNumber = ({ text }) => (text ? <p role="alert" style={{ fontSize: 13, fontWeight: 600, color: '#B42318', margin: '6px 0 0', lineHeight: 1.45 }}>{text}</p> : null);
 // jsPDF is 364 KB and is fetched at the moment the visitor clicks — the point
 // of highest intent and the worst moment to lose. The first version had no
 // retry, no timeout and rejected with a bare Event, so one dropped request
@@ -548,7 +558,8 @@ function VatChecker({ onNav }) {
   const isVoluntary = !isMandatory && (RR.test('vat.voluntary_threshold', t12) || RR.test('vat.voluntary_threshold', fwd));
   const status = isMandatory ? 'Mandatory' : isVoluntary ? 'Voluntary' : 'Not yet required';
   const statusColor = isMandatory ? 'var(--aa-cyan)' : isVoluntary ? '#ffd27a' : 'rgba(255,255,255,0.85)';
-  const showResult = f.t12.trim() !== '' || f.fwd.trim() !== '';
+  const badT12 = aaNumNote(f.t12), badFwd = aaNumNote(f.fwd);
+  const showResult = (f.t12.trim() !== '' || f.fwd.trim() !== '') && !badT12 && !badFwd;
 
   const verdict = () => {
     if (isMandatory) return { t: 'Mandatory VAT registration', b: 'Your taxable turnover has exceeded — or is expected to exceed — the AED 375,000 mandatory threshold. UAE law requires you to apply to register for VAT within 30 days of exceeding it; late registration carries an AED 10,000 penalty. Once registered you charge 5% VAT and file returns (usually quarterly) within 28 days of each period-end.' };
@@ -560,6 +571,7 @@ function VatChecker({ onNav }) {
     setErr('');
     if (!f.company.trim() || !f.name.trim() || !f.email.trim() || !f.phone.trim()) { setErr('Please complete company name, your name, email and phone.'); return; }
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email.trim())) { setErr('Please enter a valid work email.'); return; }
+    if (badT12 || badFwd) { setErr(badT12 || badFwd); return; }
     if (f.t12.trim() === '' && f.fwd.trim() === '') { setErr('Please enter your taxable turnover so we can check your registration status.'); return; }
     if (!f.consent) { setErr('Please confirm you agree to our Privacy Policy so we can prepare your result.'); return; }
     setBusy(true);
@@ -620,11 +632,13 @@ function VatChecker({ onNav }) {
         <div style={{ marginTop: 14 }}>
           <label htmlFor={uid + '-t12'} style={AA_TOOL_LABEL}>Taxable turnover — past 12 months (AED) *</label>
           <input id={uid + '-t12'} style={{ ...AA_TOOL_INPUT, fontFamily: 'var(--aa-font-mono)' }} inputMode="numeric" value={f.t12} onChange={upd('t12')} placeholder="e.g. 420,000" />
+          <BadNumber text={badT12} />
         </div>
         <div style={{ marginTop: 14 }}>
           <label htmlFor={uid + '-fwd'} style={AA_TOOL_LABEL}>Expected taxable turnover — next 30 days (AED)</label>
           <input id={uid + '-fwd'} style={{ ...AA_TOOL_INPUT, fontFamily: 'var(--aa-font-mono)' }} inputMode="numeric" value={f.fwd} onChange={upd('fwd')} placeholder="optional" />
-          <p style={{ fontSize: 12, color: 'var(--aa-steel)', marginTop: 8, lineHeight: 1.5 }}>Registration becomes mandatory once turnover exceeds AED 375,000, or when you expect it to within 30 days. Voluntary registration opens at AED 187,500 on the same two tests.</p>
+          <BadNumber text={badFwd} />
+          <p style={{ fontSize: 12, color: 'var(--aa-steel)', marginTop: 8, lineHeight: 1.5 }}>Registration becomes mandatory once turnover exceeds AED 375,000, or when you expect it to within 30 days. Voluntary registration opens above AED 187,500 on the same two tests.</p>
         </div>
       </div>
       <div style={{ padding: 32, background: 'var(--aa-charcoal)', '--aa-cyan-text': 'var(--aa-cyan)', color: '#fff', display: 'flex', flexDirection: 'column', justifyContent: 'center', minHeight: 320 }}>
@@ -888,11 +902,11 @@ function CorpTaxEstimator({ onNav }) {
   const effRate = taxable > 0 ? (ct / taxable) * 100 : 0;
   const yeIdx = parseInt(f.yearEnd, 10) - 1;
   const filingDue = MONTHS[(yeIdx + 9) % 12] + ((yeIdx + 9) >= 12 ? ' (following year)' : '');
-  const hasInput = f.profit.trim() !== '' && profit >= 0 && f.profit.trim() !== '';
-  const showResult = f.profit.trim() !== '';
+  const badProfit = aaNumNote(f.profit, { negative: true }), badRevenue = aaNumNote(f.revenue);   // a loss is a real answer; negative sales aren't
+  const showResult = f.profit.trim() !== '' && !badProfit && !badRevenue;
 
   const verdict = () => {
-    if (f.freezone) return { t: 'Free zone — a QFZP analysis is essential', b: 'As a free zone person you may qualify for the 0% rate on qualifying income — but only if you meet the substance, de minimis and qualifying-activity tests. Non-qualifying income is taxed at 9%, and Small Business Relief is not available to Qualifying Free Zone Persons. The figure shown assumes taxable (mainland-equivalent) income; your actual position depends on a QFZP assessment, which we can run for you.' };
+    if (f.freezone) return { t: 'Free zone — a QFZP analysis is essential', b: 'As a free zone person you may qualify for the 0% rate on qualifying income — but only if you meet the substance, de minimis and qualifying-activity tests. Other taxable income of a Qualifying Free Zone Person is taxed at 9% from the first dirham, and Small Business Relief is not available to Qualifying Free Zone Persons. The figure shown assumes taxable (mainland-equivalent) income; your actual position depends on a QFZP assessment, which we can run for you.' };
     if (sbrApplied) return { t: 'Likely AED 0 — Small Business Relief', b: 'Your revenue is at or below AED 3,000,000, so you may be able to elect Small Business Relief and be treated as having no taxable income for the period. Conditions apply: revenue must be AED 3M or below in this and all previous tax periods (from June 2023), the relief now runs to periods ending 31 December 2029 (extended from 2026 by Ministerial Decision 131 of 2026), and it is not available to Qualifying Free Zone Persons or to constituent companies of multinational groups with consolidated revenue of AED 3.15 billion or more. You still must register and file — the relief is claimed on the return, in every tax period.' };
     if (ct === 0) return { t: 'Within the 0% band', b: 'Your taxable income is at or below the AED 375,000 threshold, so the estimated Corporate Tax is nil at the 0% band. You must still register with the FTA and file a return for the period.' + priorNote };
     return { t: 'Estimated liability: ' + AA_MONEY(ct), b: 'Based on an accounting profit of ' + AA_MONEY(profit) + ', the first AED 375,000 is taxed at 0% and the balance at 9% — an effective rate of about ' + effRate.toFixed(1) + '%. This is an indicative estimate: your actual taxable income reflects add-backs, exempt income, reliefs and interest-limitation rules.' + priorNote };
@@ -902,6 +916,7 @@ function CorpTaxEstimator({ onNav }) {
     setErr('');
     if (!f.company.trim() || !f.name.trim() || !f.email.trim() || !f.phone.trim()) { setErr('Please complete company name, your name, email and phone.'); return; }
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email.trim())) { setErr('Please enter a valid work email.'); return; }
+    if (badProfit || badRevenue) { setErr(badProfit || badRevenue); return; }
     if (f.profit.trim() === '') { setErr('Please enter your accounting net profit so we can estimate your liability.'); return; }
     if (!f.consent) { setErr('Please confirm you agree to our Privacy Policy so we can prepare your estimate.'); return; }
     setBusy(true);
@@ -961,8 +976,8 @@ function CorpTaxEstimator({ onNav }) {
           <div><label htmlFor={uid + '-phone'} style={AA_TOOL_LABEL}>Phone / WhatsApp *</label><input id={uid + '-phone'} type="tel" autoComplete="tel" style={AA_TOOL_INPUT} value={f.phone} onChange={upd('phone')} placeholder="+971 …" /></div>
         </div>
         <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 16, marginTop: 14 }}>
-          <div><label htmlFor={uid + '-profit'} style={AA_TOOL_LABEL}>Accounting net profit (AED) *</label><input id={uid + '-profit'} style={{ ...AA_TOOL_INPUT, fontFamily: 'var(--aa-font-mono)' }} inputMode="numeric" value={f.profit} onChange={upd('profit')} placeholder="e.g. 900,000" /></div>
-          <div><label htmlFor={uid + '-revenue'} style={AA_TOOL_LABEL}>Annual revenue (AED)</label><input id={uid + '-revenue'} style={{ ...AA_TOOL_INPUT, fontFamily: 'var(--aa-font-mono)' }} inputMode="numeric" value={f.revenue} onChange={upd('revenue')} placeholder="e.g. 2,500,000" /></div>
+          <div><label htmlFor={uid + '-profit'} style={AA_TOOL_LABEL}>Accounting net profit (AED) *</label><input id={uid + '-profit'} style={{ ...AA_TOOL_INPUT, fontFamily: 'var(--aa-font-mono)' }} inputMode="numeric" value={f.profit} onChange={upd('profit')} placeholder="e.g. 900,000" /><BadNumber text={badProfit} /></div>
+          <div><label htmlFor={uid + '-revenue'} style={AA_TOOL_LABEL}>Annual revenue (AED)</label><input id={uid + '-revenue'} style={{ ...AA_TOOL_INPUT, fontFamily: 'var(--aa-font-mono)' }} inputMode="numeric" value={f.revenue} onChange={upd('revenue')} placeholder="e.g. 2,500,000" /><BadNumber text={badRevenue} /></div>
         </div>
         <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 16, marginTop: 14, alignItems: 'end' }}>
           <div><label htmlFor={uid + '-yearend'} style={AA_TOOL_LABEL}>Financial year-end</label>
@@ -2136,7 +2151,7 @@ const SIMPLE_SERVICES = {
     h1a: 'VAT refunds.', h1b: 'Evidence-led, review-ready.', cta: 'Scope your refund claim', intent: 'VAT compliance',
     intro: 'A VAT refund is an evidence exercise. We quantify the recoverable excess, make the carry-forward versus refund call in a documented memo, build the VAT311 claim and its invoice evidence pack on EmaraTax, and answer FTA queries until the claim is resolved — for businesses across all seven emirates.',
     faqKey: 'VAT_REFUND_FAQ',
-    glance: [['Scope', 'Business VAT refunds'], ['Form', 'VAT311 on EmaraTax'], ['FTA review', 'Typically 20 business days'], ['Evidence', 'Top-value tax invoices'], ['Also covers', 'Queries, audits, disclosures'], ['Engagement', 'Per claim or retained'], ['Pricing', 'Customised to your scope']],
+    glance: [['Scope', 'Business VAT refunds'], ['Form', 'VAT311 on EmaraTax'], ['FTA review', '20 business days, or longer if told'], ['Evidence', 'Top-value tax invoices'], ['Also covers', 'Queries, audits, disclosures'], ['Engagement', 'Per claim or retained'], ['Pricing', 'Customised to your scope']],
     covers: [['calculator', 'Refund position', 'Recoverable input VAT quantified, with a documented call on carry-forward versus a VAT311 refund claim.'], ['file-check', 'VAT311 preparation', 'The refund claim built and filed on EmaraTax, every figure reconciled to your VAT201 returns and the ledger.'], ['folder-search', 'Invoice evidence packs', 'Top-value tax invoices and supporting records compiled into a pack that answers the FTA’s first request.'], ['messages-square', 'FTA queries & audits', 'FTA query responses, refund-linked audit support and voluntary disclosures where an error surfaces.']],
     process: [['01', 'Assess', 'Quantify the recoverable excess and decide carry-forward versus refund — documented in a memo.'], ['02', 'Evidence', 'Compile the evidence pack — top-value tax invoices and the supporting trail behind each figure.'], ['03', 'File', 'Prepare and submit the VAT311 on EmaraTax, reconciled to your filed VAT201 returns.'], ['04', 'Respond', 'Answer FTA information requests within their deadlines — from the pack, not from scratch.'], ['05', 'Close', 'Track the claim to its decision; where an error surfaces, handle the voluntary disclosure.']],
     related: [['service-vat', 'VAT compliance'], ['service-vat-filing', 'VAT return filing'], ['service-audit-support', 'Audit support']],
@@ -2166,7 +2181,7 @@ const SIMPLE_SERVICES = {
     h1a: 'VAT registration.', h1b: 'From threshold to TRN.', cta: 'Start my VAT registration', intent: 'VAT compliance',
     intro: 'Registration is an event, not a form. We test where you sit against the AED 375,000 mandatory and AED 187,500 voluntary thresholds — including the 30-day forward test — build the EmaraTax application and document pack, structure a tax group where related entities warrant it, and set up your first return. Drift costs more than the AED 10,000 penalty.',
     faqKey: 'VAT_REGISTRATION_FAQ',
-    glance: [['Mandatory threshold', 'AED 375,000, past 12 months'], ['Apply within', '30 days of becoming liable'], ['Voluntary from', 'AED 187,500'], ['Applied on', 'EmaraTax, TRN issued'], ['Late registration', 'AED 10,000 + back-dated VAT'], ['Also covers', 'Tax groups · non-residents'], ['Pricing', 'Customised to your scope']],
+    glance: [['Mandatory threshold', 'AED 375,000, past 12 months'], ['Apply within', '30 days of becoming liable'], ['Voluntary above', 'AED 187,500'], ['Applied on', 'EmaraTax, TRN issued'], ['Late registration', 'AED 10,000 + back-dated VAT'], ['Also covers', 'Tax groups · non-residents'], ['Pricing', 'Customised to your scope']],
     covers: [['calculator', 'Threshold testing', 'Supplies and imports tested against AED 375,000, AED 187,500 and the 30-day forward test — call documented.'], ['file-check', 'EmaraTax application & TRN', 'The document pack assembled, the application built and filed on EmaraTax, and the TRN tracked through review.'], ['layers', 'Tax groups & non-residents', 'Common-control grouping tested, and non-resident registration where no other person accounts for the VAT.'], ['clipboard-check', 'First return set-up', 'Tax codes, invoice fields and the first VAT201 period set up so return one is routine, not a rebuild.']],
     process: [['01', 'Test', 'Measure taxable supplies, imports and expenses against both thresholds and the 30-day forward test.'], ['02', 'Structure', 'Confirm the registration shape — single entity, tax group or non-resident — and establish the effective date.'], ['03', 'Assemble', 'Build the document pack the application calls for: licence, ownership, banking and turnover evidence.'], ['04', 'Partner review', 'A partner tests the position, the effective date and the evidence before anything is submitted.'], ['05', 'File & set up', 'Submit on EmaraTax, track the TRN through FTA review, then set up your first return period.']],
     related: [['service-vat', 'VAT compliance'], ['service-vat-filing', 'VAT return filing'], ['service-bookkeeping', 'Bookkeeping']],
@@ -2433,4 +2448,4 @@ function AAPanelMark() {
 // Lead-tool helpers, surfaced for the tool bodies that scripts/build.mjs splits
 // into dist/tools/<slug>.js (see page-tools.jsx). Like window.AAArt for
 // articles: a fixed cost that does not grow with the number of tools.
-window.AATools = { aaSubmitLead, aaBuildBrandedPdf, AA_MONEY, aaParseNum, AA_TOOL_INPUT, AA_TOOL_LABEL, goContact, aaDubaiToday, AAPanelMark };
+window.AATools = { aaSubmitLead, aaBuildBrandedPdf, AA_MONEY, aaParseNum, aaNumNote, BadNumber, AA_TOOL_INPUT, AA_TOOL_LABEL, goContact, aaDubaiToday, AAPanelMark };

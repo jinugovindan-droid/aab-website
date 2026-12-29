@@ -153,7 +153,7 @@
     {
       slug: 'uae-tax-changes-october-2026',
       seoTitle: 'UAE Tax & Reporting Changes October 2026: Every Deadline', seoDesc: 'Decisions 13 and 17 and the amended VAT Regulation from 1 October, the 30 October e-invoicing deadline, Decision 4 records rules, CT and VAT dates.',
-      tag: 'Compliance', date: '6 Sep 2026', updated: '21 Dec 2026', read: '7 min',
+      tag: 'Compliance', date: '6 Sep 2026', updated: '29 Dec 2026', read: '7 min',
       title: 'What changes in UAE tax and reporting in October 2026: the dates, in order.',
       author: 'Jinu Kurikesu', reviewer: 'Jinu Govindan', reference: 'FTA Decisions No. 4, No. 13, No. 15 and No. 17 of 2026; Cabinet Decision No. 149 of 2026 amending the VAT Executive Regulation; Article 54 bis of Federal Decree-Law No. 8 of 2017; Federal Decree-Law No. 47 of 2022; Federal Decree-Law No. 28 of 2022 and Cabinet Decision No. 74 of 2023 as amended by Cabinet Decision No. 17 of 2026; Ministry of Finance e-invoicing timeline',
       excerpt: 'FTA decisions on supplier checks, staff benefits and Corporate Tax exemptions, a Cabinet Decision amending the VAT Executive Regulation and one e-invoicing deadline arrive within weeks of each other, with the routine Corporate Tax and VAT dates around them. Decision 4 has applied since 30 July; Decisions 13 and 17 and Cabinet Decision 149 start on 1 October; Phase 1 businesses appoint an ASP by 30 October; government-owned companies apply for the exemption catch-up by 31 October. Every date on one line, in order, with the detail behind each.',
@@ -162,10 +162,10 @@
     {
       slug: 'fta-decision-4-accounting-records',
       seoTitle: 'FTA Decision No. 4 of 2026: UAE Scanned Records Rules', seoDesc: 'In force since 30 July 2026: scanned and electronic accounting records must meet the FTA standard. No partial scans, legible copies, password access.',
-      tag: 'Compliance', date: '23 Aug 2026', updated: '28 Sep 2026', read: '8 min',
+      tag: 'Compliance', date: '23 Aug 2026', updated: '29 Dec 2026', read: '8 min',
       title: 'Your scanned records have a standard now — and it has applied since 30 July.',
       author: 'Jinu Kurikesu', reviewer: 'Jinu Govindan', reference: 'FTA Decision No. 4 of 2026 on the Rules and Requirements for Maintaining the Information Contained in Accounting Records and Commercial Books; Federal Decree-Law No. 28 of 2022 on Tax Procedures; Cabinet Decision No. 74 of 2023 as amended by Cabinet Decision No. 17 of 2026',
-      excerpt: 'FTA Decision No. 4 of 2026 sets a published standard for the scans, exports and photocopies almost every business keeps its books in. It took effect on 30 July 2026 and was published on the FTA website on 20 August, so it already applies to the records you keep today. Partial scans are expressly not accepted, copies must stay legible across a retention period that can run to eleven years, the Authority can require your encryption keys, and outsourcing the records does not move the responsibility.',
+      excerpt: 'FTA Decision No. 4 of 2026 sets a published standard for the scans, exports and photocopies almost every business keeps its books in. It took effect on 30 July 2026 and was published on the FTA website on 20 August, so it already applies to the records you keep today. Partial scans are expressly not accepted, copies must stay legible across a retention period that can run to 15 years or more, the Authority can require your encryption keys, and outsourcing the records does not move the responsibility.',
       published: true,
     },
     {
@@ -236,7 +236,7 @@
       seoTitle: 'UAE E-Invoicing Explained: Peppol 5-Corner Guide', seoDesc: 'Plain-English guide to the UAE’s mandatory B2B and B2G e-invoicing: what actually changes, why, and how the Peppol 5-corner model reshapes invoicing.',
       tag: 'E-Invoicing', date: '17 Nov 2025', read: '7 min',
       title: 'UAE e-invoicing explained: a plain-English guide for businesses.',
-      author: 'CA Kiran Prasad S', reviewer: 'Jinu Govindan', reference: 'Ministerial Decision 243 of 2025 (as amended by MD 197 and MD 269 of 2026) and Ministerial Decision 244 of 2025 (as amended by MD 66 of 2026), UAE Ministry of Finance', updated: '22 Dec 2026',
+      author: 'CA Kiran Prasad S', reviewer: 'Jinu Govindan', reference: 'Ministerial Decision 243 of 2025 (as amended by MD 197 and MD 269 of 2026) and Ministerial Decision 244 of 2025 (as amended by MD 66 of 2026), UAE Ministry of Finance', updated: '29 Dec 2026',
       excerpt: 'The UAE is moving to mandatory structured e-invoicing for B2B and B2G transactions. What that actually means, why it is happening, and how the OpenPeppol 5-corner model changes the way you issue an invoice.',
       published: true,
     },
@@ -245,7 +245,7 @@
       seoTitle: 'Free Zone Qualifying Income UAE — QFZP 0% Rules & Traps', seoDesc: 'What counts as qualifying income for a Qualifying Free Zone Person, the 5% / AED 5m de minimis cap, and three traps that cost the 0% rate at filing.',
       tag: 'Corporate Tax', date: '06 May 2025', read: '6 min',
       title: 'Free zone qualifying income — three traps in the UAE free-zone tax rules.',
-      author: 'Sabith Abdul Rahman', reviewer: 'Jinu Govindan', reference: 'Cabinet Decision 100 of 2023 · Ministerial Decision 229 of 2025 (replacing MD 265 of 2023)',
+      author: 'Sabith Abdul Rahman', updated: '29 Dec 2026', reviewer: 'Jinu Govindan', reference: 'Cabinet Decision 100 of 2023 · Ministerial Decision 229 of 2025 (replacing MD 265 of 2023)',
       excerpt: 'The UAE’s free-zone tax rules — Cabinet Decision 100 of 2023 and Ministerial Decision 229 of 2025 (which replaced MD 265 of 2023) — are being read three different ways by tax teams in the UAE. We unpack the three traps we keep seeing in client positions, and what the consequence is at filing.',
       published: true,
     },
@@ -254,7 +254,7 @@
       seoTitle: 'UAE Corporate Tax Guide for SMEs & Free Zones 2026', seoDesc: 'Who pays 0% and 9%, registration and the AED 10,000 late penalty, Small Business Relief now running to 2029, QFZP status and the 15% top-up tax.',
       tag: 'Corporate Tax', date: '18 Feb 2025', read: '8 min',
       title: 'UAE Corporate Tax: a complete guide for SMEs and free-zone businesses.',
-      author: 'Jinu Govindan', reviewer: 'Sabith Abdul Rahman', reference: 'Federal Decree-Law No. 47 of 2022 (UAE Corporate Tax)',
+      author: 'Jinu Govindan', updated: '29 Dec 2026', reviewer: 'Sabith Abdul Rahman', reference: 'Federal Decree-Law No. 47 of 2022 (UAE Corporate Tax)',
       excerpt: 'Who pays UAE Corporate Tax, the 0% and 9% bands, registration and the AED 10,000 late-registration penalty, the nine-month filing deadline, Small Business Relief now extended to 31 December 2029, free-zone QFZP status, and the 15% domestic minimum top-up tax — in plain English for UAE businesses.',
       published: true,
     },
@@ -263,8 +263,8 @@
       seoTitle: 'Outsourced Bookkeeping in Dubai: What Good Looks Like', seoDesc: 'What proper outsourced bookkeeping covers in a VAT and Corporate Tax world, the record-retention rules, and when to outsource versus hire in-house.',
       tag: 'Bookkeeping', date: '12 Sep 2023', read: '6 min',
       title: 'Outsourced bookkeeping in Dubai: what good looks like in a VAT and Corporate Tax world.',
-      author: 'Johncy', reviewer: 'Jinu Govindan', reference: 'UAE VAT (FDL 8 of 2017) & Corporate Tax (FDL 47 of 2022) record-keeping requirements',
-      excerpt: 'Since VAT and Corporate Tax arrived, clean books are a legal requirement, not a nicety. What proper outsourced bookkeeping covers, the record-retention rules (five years for VAT, seven for Corporate Tax), and when to outsource versus hire in-house.',
+      author: 'Johncy', updated: '29 Dec 2026', reviewer: 'Jinu Govindan', reference: 'UAE VAT (FDL 8 of 2017) & Corporate Tax (FDL 47 of 2022) record-keeping requirements',
+      excerpt: 'Since VAT and Corporate Tax arrived, clean books are a legal requirement, not a nicety. What proper outsourced bookkeeping covers, the record-retention rules (five years for VAT, 15 for real estate, seven for Corporate Tax), and when to outsource versus hire in-house.',
       published: true,
     },
     {
@@ -272,7 +272,7 @@
       seoTitle: 'UAE VAT Registration, Filing & Recovery: Dubai Guide', seoDesc: 'The 5% rate, AED 375,000 and AED 187,500 registration thresholds, EmaraTax filing deadlines, input-VAT recovery and the zero-rated vs exempt line.',
       tag: 'VAT', date: '20 Mar 2023', read: '7 min',
       title: 'VAT in the UAE: registration, filing and recovery — a Dubai business guide.',
-      author: 'Jinu Govindan', reviewer: 'Sabith Abdul Rahman', reference: 'Federal Decree-Law No. 8 of 2017 on VAT (as amended)',
+      author: 'Jinu Govindan', updated: '29 Dec 2026', reviewer: 'Sabith Abdul Rahman', reference: 'Federal Decree-Law No. 8 of 2017 on VAT (as amended)',
       excerpt: 'The 5% standard rate, the AED 375,000 mandatory and AED 187,500 voluntary registration thresholds, EmaraTax filing and the 28-day deadline, input-VAT recovery, and the zero-rated vs exempt distinction — what every UAE business needs to get right.',
       published: true,
     },
@@ -317,7 +317,7 @@
       seoTitle: 'UAE VAT at 5%: A First-Principles Primer (2018)', seoDesc: 'From 1 January 2018 the UAE introduced 5% VAT. A first-principles primer from the year it landed — who registers, what to charge, which records to keep.',
       tag: 'VAT', date: '26 Feb 2018', read: '4 min',
       title: 'VAT has arrived: a 5% primer for UAE businesses.',
-      author: 'Rijo Mathew', reviewer: 'Jinu Govindan', reference: 'Federal Decree-Law No. 8 of 2017 on VAT',
+      author: 'Rijo Mathew', updated: '29 Dec 2026', reviewer: 'Jinu Govindan', reference: 'Federal Decree-Law No. 8 of 2017 on VAT',
       excerpt: 'From 1 January 2018 the UAE introduced a 5% Value Added Tax. A first-principles primer from the year it landed — who registers, what to charge, and the records to keep from day one.',
       published: true,
     },
@@ -371,7 +371,7 @@
       seoTitle: 'UAE Transfer Pricing Thresholds & Documentation Guide', seoDesc: 'The thresholds that make UAE transfer pricing documentation mandatory — disclosure form, master file, local file — and what a Board should expect to see.',
       tag: 'Corporate Tax', date: '16 Sep 2024', read: '7 min',
       title: 'Transfer pricing thresholds and the documentation a Board should expect.',
-      author: 'Sabith Abdul Rahman', reviewer: 'Jinu Govindan',
+      author: 'Sabith Abdul Rahman', updated: '29 Dec 2026', reviewer: 'Jinu Govindan',
       excerpt: 'What documentation a UAE Board should expect to see on transfer pricing, and the thresholds that decide how much of it is mandatory.',
       published: true,
     },
@@ -481,7 +481,7 @@
     },
     'service-vat-refund': {
       title: 'VAT Refund UAE & Dubai: Claim Excess Input VAT (VAT311)',
-      description: 'Claim excess input VAT via the VAT311 form on EmaraTax; the FTA typically reviews within 20 business days. Evidence-led refund claims, Dubai & all UAE.',
+      description: 'Claim excess input VAT via the VAT311 form on EmaraTax; by law the FTA has 20 business days to decide, or longer if it tells you. Refund claims, Dubai & all UAE.',
     },
     'service-tax-advisory': {
       title: 'Tax Advisory UAE — Corporate Tax & VAT Consultants Dubai',
@@ -521,7 +521,7 @@
     },
     'service-vat-registration': {
       title: 'VAT Registration UAE — How to Register & Get a TRN',
-      description: 'Mandatory VAT registration above AED 375,000, voluntary from AED 187,500 — the EmaraTax application, document pack and TRN, run as one reviewed engagement.',
+      description: 'Mandatory VAT registration above AED 375,000, voluntary above AED 187,500 — the EmaraTax application, document pack and TRN, run as one reviewed engagement.',
     },
     'e-invoicing': {
       title: 'UAE E-Invoicing Readiness — ASP, Peppol & 2027 Go-Live',
@@ -691,7 +691,7 @@
   // Keep in sync with the EINVOICE_FAQ mirror in scripts/prerender.py.
   const EINVOICE_FAQ = [
     { q: 'Is e-invoicing mandatory in the UAE?',
-      a: 'Yes. The UAE is introducing mandatory structured e-invoicing for business-to-business (B2B) and business-to-government (B2G) transactions, under Ministerial Decisions 243 and 244 of 2025. Business-to-consumer (B2C) invoicing is currently optional. The rollout is phased by annual revenue.' },
+      a: 'Yes. The UAE is introducing mandatory structured e-invoicing for business-to-business (B2B) and business-to-government (B2G) transactions, under Ministerial Decisions 243 and 244 of 2025. Sales to consumers (B2C) are outside the system for now. The rollout is phased by annual revenue.' },
     { q: 'When is the UAE e-invoicing deadline for my business?',
       a: 'It depends on your annual revenue. Businesses with revenue of AED 50 million or more had to appoint an Accredited Service Provider (ASP) by 30 October 2026 and go live on 1 January 2027. Businesses under AED 50 million appoint by 31 March 2027 and go live on 1 July 2027. Government entities appoint by 31 March 2027 and go live on 1 October 2027.' },
     { q: 'What is an Accredited Service Provider (ASP)?',
@@ -703,7 +703,7 @@
     { q: 'Does a free zone company have to comply?',
       a: 'Yes. The mandate applies to B2B and B2G transactions across the UAE, including free zone companies, based on the same revenue thresholds.' },
     { q: 'What is the legal basis for UAE e-invoicing?',
-      a: 'Ministerial Decision 243 of 2025 establishes the system (as amended by MD 197 of 2026) and MD 244 of 2025 sets the phased timeline (as amended by MD 66 of 2026); ASP accreditation is governed by MD 168 of 2026, which replaced MD 64 of 2025 — all issued by the UAE Ministry of Finance under the framework created by Federal Decree-Laws 16 and 17 of 2024.' },
+      a: 'Ministerial Decision 243 of 2025 establishes the system (as amended by MD 197 and MD 269 of 2026) and MD 244 of 2025 sets the phased timeline (as amended by MD 66 of 2026); ASP accreditation is governed by MD 168 of 2026, which replaced MD 64 of 2025 — all issued by the UAE Ministry of Finance under the framework created by Federal Decree-Laws 16 and 17 of 2024.' },
     { q: 'How do I get my business ready?',
       a: 'Assess your transaction scope, appoint an Accredited Service Provider, map your ERP / accounting-system fields to the required e-invoice format, and run end-to-end testing before your go-live date.' },
   ];
@@ -719,7 +719,7 @@
     { q: 'What is Small Business Relief?',
       a: 'Businesses with revenue of AED 3 million or less in the relevant tax period AND all previous tax periods can elect Small Business Relief and be treated as having no taxable income. It is a transitional measure, extended by Ministerial Decision 131 of 2026 to tax periods ending on or before 31 December 2029 (it was to end in 2026). It is not available to Qualifying Free Zone Persons or to constituent companies of multinational groups with consolidated revenue of AED 3.15 billion or more (Cabinet Decision 44 of 2020), and it must be elected on the return in every tax period.' },
     { q: 'Do free zone companies pay Corporate Tax?',
-      a: 'A Qualifying Free Zone Person (QFZP) can benefit from a 0% rate on its qualifying income if it meets all conditions (adequate substance, qualifying activities and the de minimis limits) under Cabinet Decision 100 of 2023 and Ministerial Decision 229 of 2025. Non-qualifying income is taxed at 9%, and free zone businesses must still register and file.' },
+      a: 'A Qualifying Free Zone Person (QFZP) can benefit from a 0% rate on its qualifying income if it meets every condition: adequate substance in the zone, qualifying income, non-qualifying revenue within the de minimis limits, audited financial statements, market prices with related parties and the transfer pricing papers to show them, and no election to pay the normal rates. The rules are in Article 18 of the Corporate Tax Law, Cabinet Decision 100 of 2023 and Ministerial Decision 229 of 2025. Its other taxable income is taxed at 9% from the first dirham, and free zone businesses must still register and file.' },
     { q: 'When is my Corporate Tax return due?',
       a: 'The return must be filed, and any tax paid, within nine months of the end of your tax period. For a 31 December year-end, the return is due by 30 September of the following year.' },
     { q: 'What is the penalty for registering late?',
@@ -751,7 +751,7 @@
     { q: 'Do you perform the audit?',
       a: 'No. We are not your statutory auditor. We prepare your books, schedules and supporting evidence, act as the single point of contact with your appointed audit firm, and close out findings — so the external audit runs quickly and cleanly. You appoint the licensed auditor, and we can recommend suitable firms.' },
     { q: 'Does my UAE company need an audit?',
-      a: 'Most UAE mainland companies are required to prepare audited financial statements, and many free zones require audited accounts for licence renewal. Even where it is not mandatory, lenders, investors and group reporting usually require an audit.' },
+      a: 'Often, yes. Corporate Tax asks for audited financial statements when revenue is above AED 50 million, and from every free zone company that uses the 0% rate (Ministerial Decision 84 of 2025). A tax group prepares audited special purpose statements. Many free zones ask for them to renew the licence, and the companies law has its own rules on appointing an auditor. Even where none of these applies, lenders, investors and group reporting usually require an audit.' },
     { q: 'What do you prepare for the audit?',
       a: 'An audit-ready file: a tied-out trial balance, lead schedules for each material balance, reconciliations, and the supporting documents and explanations that answer the auditor’s prepared-by-client (PBC) list.' },
     { q: 'Which reporting standards do you work to?',
@@ -1057,7 +1057,7 @@
     { q: 'What services does an accounting firm in Dubai typically provide?',
       a: 'A full-service Dubai accounting firm covers bookkeeping, VAT and Corporate Tax compliance, financial statements, audit support and advisory work such as valuations, due diligence and CFO services. Authentic Accounting delivers these under one engagement, spanning compliance — monthly close, FTA filings, IFRS statements — and advisory, including financial modelling, tax planning and transaction support.' },
     { q: 'When must a UAE business register for VAT?',
-      a: 'A UAE business must register for VAT once its taxable supplies and imports exceed AED 375,000 over the previous 12 months, or are expected to within the next 30 days. Voluntary registration is available from AED 187,500. Registration, return preparation and FTA filing are part of our VAT compliance service, so thresholds are monitored before they become a problem.' },
+      a: 'A UAE business must register for VAT once its taxable supplies and imports exceed AED 375,000 over the previous 12 months, or are expected to within the next 30 days. Voluntary registration is available above AED 187,500. Registration, return preparation and FTA filing are part of our VAT compliance service, so thresholds are monitored before they become a problem.' },
     { q: 'What is the Corporate Tax rate in the UAE?',
       a: 'UAE Corporate Tax applies at 9% on taxable income above AED 375,000, with a 0% rate on taxable income up to that level. Qualifying free zone persons can access a 0% rate on qualifying income, subject to conditions. Our UAE Corporate Tax service handles registration, the period computation and return filing, including free-zone (QFZP) analysis where relevant.' },
     { q: 'When does e-invoicing become mandatory in the UAE?',
@@ -1079,7 +1079,7 @@
   // /industries/real-estate FAQ — single source for FAQPage JSON-LD + visible Q&A. Sync with prerender.py.
   const IND_REALESTATE_FAQ = [
     { q: 'How is VAT applied to real estate in the UAE?',
-      a: 'The first supply of a new residential building is zero-rated, subsequent residential sales and leases are exempt, and commercial property is taxed at the standard 5% rate. Mixed-use buildings need the treatment applied line by line, which also affects how much input VAT a property business can recover. Our VAT compliance work for property companies covers exactly this analysis.' },
+      a: 'The first supply of a new residential building, by sale or lease, is zero-rated if it is made within three years of completion. Later sales and ordinary home leases are exempt. Commercial property, hotels and serviced apartments are taxed at the standard 5% rate. Mixed-use buildings need the treatment applied line by line, which also affects how much input VAT a property business can recover. Our VAT compliance work for property companies covers exactly this analysis.' },
     { q: 'How do UAE developers recognise revenue on off-plan sales?',
       a: 'Under IFRS 15, off-plan revenue is recognised either over time as the project progresses or at a point in time on handover, depending on the contract terms and the developer’s enforceable right to payment. It is usually the biggest accounting judgement on a developer’s books, and one we document with audit-ready workings as part of our financial statements service.' },
     { q: 'What is service-charge accounting for jointly owned property in Dubai?',
@@ -1109,13 +1109,13 @@
     { q: 'Are goods in a UAE designated zone subject to VAT?',
       a: 'Goods inside a designated zone can be treated as outside the scope of UAE VAT while certain conditions are met, but supplies become taxable when goods move to the mainland or the conditions fail. The rules are transaction-specific, so blanket assumptions are risky. We map designated-zone flows for trading clients as part of VAT compliance.' },
     { q: 'Do free zone trading companies pay Corporate Tax in the UAE?',
-      a: 'Free zone companies are within the UAE Corporate Tax regime, but a Qualifying Free Zone Person can access a 0% rate on qualifying income if it meets the conditions; other income is taxed at 9% above AED 375,000. Whether trading activity qualifies depends on the facts, including who the customers are. Our Corporate Tax service includes this free-zone analysis.' },
+      a: 'Free zone companies are within the UAE Corporate Tax regime, but a Qualifying Free Zone Person can access a 0% rate on qualifying income if it meets the conditions; its other taxable income is taxed at 9% from the first dirham. Whether trading activity qualifies depends on the facts, including who the customers are. Our Corporate Tax service includes this free-zone analysis.' },
   ];
 
   // /industries/hospitality FAQ — single source for FAQPage JSON-LD + visible Q&A. Sync with prerender.py.
   const IND_HOSPITALITY_FAQ = [
     { q: 'Do restaurants in Dubai need to register for VAT?',
-      a: 'Yes — a restaurant must register for VAT once taxable supplies exceed AED 375,000 over the previous 12 months, and may register voluntarily from AED 187,500. Dine-in, delivery and aggregator sales all count towards the threshold, so multi-channel outlets often cross it earlier than expected. We handle VAT registration and returns for F&B businesses.' },
+      a: 'Yes — a restaurant must register for VAT once taxable supplies exceed AED 375,000 over the previous 12 months, and may register voluntarily above AED 187,500. Dine-in, delivery and aggregator sales all count towards the threshold, so multi-channel outlets often cross it earlier than expected. We handle VAT registration and returns for F&B businesses.' },
     { q: 'What is daily sales reconciliation for a restaurant?',
       a: 'Daily sales reconciliation matches what the POS says you sold to what actually arrived — cash counts, card settlements and aggregator payouts — every single day. It is the fastest way to catch leakage, missed settlements and aggregator fee errors in F&B. We run daily POS-to-bank reconciliation as part of multi-outlet bookkeeping for hospitality clients.' },
     { q: 'How are municipality and tourism fees accounted for by UAE restaurants?',
@@ -1167,7 +1167,7 @@
     { q: 'What is the penalty for filing a VAT return late in the UAE?',
       a: 'AED 1,000 for the first offence, and AED 2,000 if it is repeated within 24 months. Each VAT201 is due, with payment, within 28 days of the period end — shifted where the deadline falls on a UAE weekend or public holiday. Our cycle is built backwards from that date, so the partner-signed return is ready before the window closes.' },
     { q: 'Can I recover excess input VAT, and how long does a refund take?',
-      a: 'Yes. Recoverable excess input VAT can be carried forward against future returns or reclaimed through the VAT311 refund form on EmaraTax. The FTA typically reviews a claim within 20 business days — it can extend — and will ask for supporting evidence such as your top-value tax invoices. Because every return we file is archived with its workings, assembling that evidence is a retrieval exercise, not a reconstruction.' },
+      a: 'Yes. Recoverable excess input VAT can be carried forward against future returns or reclaimed through the VAT311 refund form on EmaraTax, within five years of the end of the tax period it arose in. The law gives the FTA 20 business days to decide a claim, though it can take longer if it tells you, and it will ask for supporting evidence such as your top-value tax invoices. Because every return we file is archived with its workings, assembling that evidence is a retrieval exercise, not a reconstruction.' },
     { q: 'How long do VAT records need to be kept in the UAE?',
       a: 'Five years for most VAT records, and 15 years for records relating to real estate. That covers tax invoices, credit notes, import documents and the workings behind each return — and the FTA can request any of it during an audit or a refund review. We archive every filed VAT201 with its complete evidence file, so retrieval never depends on a scramble through old inboxes.' },
   ];
@@ -1175,11 +1175,11 @@
   // service-vat-refund FAQ — single source for FAQPage JSON-LD + visible Q&A. Sync with prerender.py.
   const VAT_REFUND_FAQ = [
     { q: 'How do I claim a VAT refund from the FTA?',
-      a: 'Through the VAT311 refund form on EmaraTax. Where your recoverable input VAT exceeds your output VAT, you can either carry the excess forward against future returns or file VAT311 to reclaim it. The claim must reconcile to your filed VAT201 returns and be backed by supporting evidence — typically your top-value tax invoices — which the FTA can request before deciding. We prepare and file the claim with the evidence pack ready on day one.' },
+      a: 'Through the VAT311 refund form on EmaraTax. Where your recoverable input VAT exceeds your output VAT, you can either carry the excess forward against future returns or file VAT311 to reclaim it. Both are limited to five years from the end of the tax period the excess arose in. The claim must reconcile to your filed VAT201 returns and be backed by supporting evidence — typically your top-value tax invoices — which the FTA can request before deciding. We prepare and file the claim with the evidence pack ready on day one.' },
     { q: 'Should I take a refund or carry the credit forward?',
       a: 'It depends on how the excess arose. Carry-forward suits a temporary credit your next returns will absorb; a VAT311 refund claim suits a sustained excess — common for exporters, zero-rated suppliers and businesses in heavy capital expenditure. A claim also invites FTA review, so it should only carry figures your evidence fully supports. We document the decision in a short position memo before anything is filed.' },
     { q: 'How long does a VAT refund take in the UAE?',
-      a: 'The FTA typically reviews a refund claim within 20 business days of submission, and it can extend that period — particularly where it raises queries or asks for further evidence. The fastest claims are the ones that answer the first information request completely, which is why we build the invoice evidence pack before filing rather than after the questions arrive. No adviser can guarantee approval or a payment date.' },
+      a: 'The law gives the FTA 20 business days to decide a refund claim, and it can take longer if it tells you — particularly where it raises queries or asks for further evidence. The fastest claims are the ones that answer the first information request completely, which is why we build the invoice evidence pack before filing rather than after the questions arrive. No adviser can guarantee approval or a payment date.' },
     { q: 'Are there special VAT refund schemes outside the VAT311 business route?',
       a: 'Yes — separate schemes exist for UAE nationals building a new residence, for foreign business visitors, and for tourists, each with its own forms and conditions. This page covers business refunds of excess input VAT through VAT311; if you fall under a special scheme, we can point you to the right route in a short call.' },
   ];
@@ -1217,7 +1217,7 @@
     { q: 'Can you handle manufacturing accounts — inventory, WIP and costing?',
       a: 'Yes — Sharjah’s manufacturers and family industrial groups are exactly the businesses we build books for. Inventory and WIP need a costing method applied consistently, landed costs captured, and physical counts reconciled to the ledger — and Corporate Tax then relies on those same numbers. We run the monthly cycle remotely and attend stocktakes and fixed-asset verification at your plant in person.' },
     { q: 'Does a Sharjah free zone company automatically pay 0% Corporate Tax?',
-      a: 'No. The 0% rate belongs only to a Qualifying Free Zone Person — which requires adequate substance, audited financial statements and qualifying income tested against the conditions; fail them and the standard 9% applies above AED 375,000. Mainland Sharjah companies follow the standard regime, and Small Business Relief can apply where revenue is AED 3 million or less, for periods ending on or before 31 December 2029 (extended from 2026 by Ministerial Decision 131 of 2026).' },
+      a: 'No. The 0% rate belongs only to a Qualifying Free Zone Person — which requires adequate substance, audited financial statements and qualifying income tested against the conditions; fail them and the standard 9% applies above AED 375,000. Mainland Sharjah companies follow the standard regime, and Small Business Relief can apply where revenue is AED 3 million or less in this and every earlier tax period, for periods ending on or before 31 December 2029 (extended from 2026 by Ministerial Decision 131 of 2026).' },
   ];
 
   // /locations/ajman FAQ — single source for FAQPage JSON-LD + visible Q&A. Sync with prerender.py.
@@ -1241,7 +1241,7 @@
     { q: 'Can a RAKEZ company keep the 0% Corporate Tax rate?',
       a: 'Only as a Qualifying Free Zone Person, and the conditions are tested every year — audited IFRS financial statements, adequate substance in the zone, qualifying income assessed activity by activity, and arm’s-length pricing on related-party dealings. Fail a condition and the standard 9% regime can apply instead. We assess the position, keep the books and audited financials behind it, and document the conclusion so it can be defended.' },
     { q: 'How do designated zones in Ras Al Khaimah affect VAT?',
-      a: 'RAK Free Trade Zone, RAK Maritime City and RAK Airport Free Zone are designated zones — treated as outside the UAE for certain movements of goods. Goods moving into, out of or between the zones can fall outside the 5% charge, goods consumed inside them are generally taxed, and services follow the normal rules wherever you sit. The treatment turns on the exact flow, so we classify each route and keep the evidence behind it.' },
+      a: 'RAK Port Free Zone, RAK Maritime City and the Al Hamra, Al Ghail and Al Hulaila industrial zones are designated zones — treated as outside the UAE for certain movements of goods. Goods moving into, out of or between the zones can fall outside the 5% charge, goods consumed inside them are generally taxed, and services follow the normal rules wherever you sit. The treatment turns on the exact flow, so we classify each route and keep the evidence behind it.' },
   ];
 
   // /locations/fujairah FAQ — single source for FAQPage JSON-LD + visible Q&A. Sync with prerender.py.
@@ -1253,7 +1253,7 @@
     { q: 'Can you act as our statutory auditor in Fujairah?',
       a: 'No — we deliberately do not perform statutory audits, and we would not audit books we help prepare. What we provide is audit support: preparing the schedules, reconciliations and evidence packs your appointed auditor asks for, managing their queries and closing the findings afterwards. Free-zone entities that need audited IFRS financial statements — including QFZP claimants — lean on exactly this preparation.' },
     { q: 'What Corporate Tax rules apply to a Fujairah company?',
-      a: 'The same federal rules as everywhere in the UAE: 9% on taxable income above AED 375,000 and 0% below it, with the return and payment due on EmaraTax within nine months of year-end. Small Business Relief can apply where revenue stays at or under AED 3 million (conditions apply, for periods ending by 31 December 2029 following Ministerial Decision 131 of 2026), and free-zone entities may access the 0% QFZP rate if they meet its conditions — audited IFRS financial statements included.' },
+      a: 'The same federal rules as everywhere in the UAE: 9% on taxable income above AED 375,000 and 0% below it, with the return and payment due on EmaraTax within nine months of year-end. Small Business Relief can apply where revenue is AED 3 million or less in this and every earlier tax period (conditions apply, for periods ending by 31 December 2029 following Ministerial Decision 131 of 2026), and free-zone entities may access the 0% QFZP rate if they meet its conditions — audited IFRS financial statements included.' },
   ];
 
   // /locations/umm-al-quwain FAQ — single source for FAQPage JSON-LD + visible Q&A. Sync with prerender.py.
@@ -1283,7 +1283,7 @@
   // /services/transfer-pricing FAQ — single source for FAQPage JSON-LD + visible Q&A. Sync with prerender.py.
   const TRANSFER_PRICING_FAQ = [
     { q: 'When does a UAE business need a Master File and Local File?',
-      a: 'Where the taxable person is part of a multinational group with consolidated group revenue of AED 3.15 billion or more in the period, or where its own revenue is AED 200 million or more. Below those thresholds there is no Master File or Local File duty — but a transfer pricing disclosure schedule is still filed with the Corporate Tax return where the FTA’s own thresholds are crossed: aggregate related-party transactions above AED 40 million (then per-category above AED 4 million), or payments and benefits to a single connected person and its related parties above AED 500,000. A Local File is required in both cases; a Master File where the group has operations outside the UAE. Both are produced to the FTA within 30 days of a request, so we build them before they are asked for.' },
+      a: 'Where the taxable person is part of a multinational group with consolidated group revenue of AED 3.15 billion or more in the period, or where its own revenue is AED 200 million or more. Below those thresholds there is no Master File or Local File duty — but a transfer pricing disclosure schedule is still filed with the Corporate Tax return where the FTA’s own thresholds are crossed: aggregate related-party transactions above AED 40 million (then per-category above AED 4 million), or payments and benefits to a single connected person and its related parties above AED 500,000. The Decision asks for both files in either case. They are produced to the FTA within 30 days of a request, so we build them before they are asked for.' },
     { q: 'Which transfer pricing methods does the UAE accept?',
       a: 'Five recognised methods: comparable uncontrolled price (CUP), resale price, cost plus, the transactional net margin method (TNMM) and profit split. Where none of them fits the facts, another method can be applied if it produces an arm’s-length result — but the reasoning has to be documented. Method choice carries the analysis, so we set out why the chosen method beats the alternatives, in a memo a partner has signed off.' },
     { q: 'Do payments to owners and directors need transfer pricing support?',
@@ -1322,12 +1322,12 @@
     'service-vat': {
       h: 'VAT registration and return filing in the UAE — the short answer',
       text:
-      'UAE VAT is a 5% tax on most goods and services. Registration with the Federal Tax Authority is mandatory once taxable supplies and imports exceed AED 375,000 over the previous 12 months — or are expected to within the next 30 days — and voluntary from AED 187,500. Registered businesses file VAT returns on EmaraTax, quarterly for most, with the return and payment due within 28 days of the period end.',
+      'UAE VAT is a 5% tax on most goods and services. Registration with the Federal Tax Authority is mandatory once taxable supplies and imports exceed AED 375,000 over the previous 12 months — or are expected to within the next 30 days — and voluntary above AED 187,500. Registered businesses file VAT returns on EmaraTax, quarterly for most, with the return and payment due within 28 days of the period end.',
     },
     'service-corporate-tax': {
       h: 'UAE Corporate Tax registration and filing — the short answer',
       text:
-      'UAE Corporate Tax is charged at 9% on annual taxable income above AED 375,000 — the first AED 375,000 is taxed at 0%. Every taxable person must register with the Federal Tax Authority, then file a return and pay any tax due within 9 months of financial year-end. Qualifying Free Zone Persons can keep a 0% rate on qualifying income, and Small Business Relief may apply where revenue is AED 3 million or less, for tax periods ending on or before 31 December 2029 (extended by Ministerial Decision 131 of 2026).',
+      'UAE Corporate Tax is charged at 9% on annual taxable income above AED 375,000 — the first AED 375,000 is taxed at 0%. Every taxable person must register with the Federal Tax Authority, then file a return and pay any tax due within 9 months of financial year-end. Qualifying Free Zone Persons can keep a 0% rate on qualifying income, and Small Business Relief may apply where revenue is AED 3 million or less in this and every earlier tax period, for tax periods ending on or before 31 December 2029 (extended by Ministerial Decision 131 of 2026).',
     },
     'e-invoicing': {
       h: 'UAE e-invoicing deadlines and readiness — the short answer',
@@ -1337,7 +1337,7 @@
     'service-ct-filing': {
       h: 'When is corporate tax return filing due in the UAE?',
       text:
-      'Your Corporate Tax return must be filed — and any tax paid — within nine months of your financial year-end, on EmaraTax. For a 31 December 2025 year-end that means 30 September 2026. The rate is 9% on taxable income above AED 375,000 and 0% below — and a nil return is still a return: every registered business files.',
+      'Your Corporate Tax return must be filed — and any tax paid — within nine months of your financial year-end, on EmaraTax. For a 31 December 2026 year-end that means 30 September 2027. The rate is 9% on taxable income above AED 375,000 and 0% below — and a nil return is still a return: every registered business files.',
     },
     'service-vat-filing': {
       h: 'VAT return filing in the UAE — the short answer',
@@ -1347,7 +1347,7 @@
     'service-vat-refund': {
       h: 'How to claim a VAT refund in the UAE',
       text:
-      'Excess recoverable input VAT can be carried forward against future returns or reclaimed through the VAT311 form on EmaraTax. The FTA typically reviews a refund claim within 20 business days, though it can extend, and will ask for supporting evidence such as your top-value tax invoices. Strong claims are decided by the evidence pack — quantified, reconciled to your VAT201s, and ready before you file.',
+      'Excess recoverable input VAT can be carried forward against future returns or reclaimed through the VAT311 form on EmaraTax, within five years of the end of the tax period it arose in. The law gives the FTA 20 business days to decide a refund claim, though it can take longer if it tells you, and it will ask for supporting evidence such as your top-value tax invoices. Strong claims are decided by the evidence pack — quantified, reconciled to your VAT201s, and ready before you file.',
     },
     'service-tax-advisory': {
       h: 'What does tax advisory cover in the UAE?',
@@ -1397,7 +1397,7 @@
     'service-vat-registration': {
       h: 'How to register for VAT in the UAE and get a TRN — the short answer',
       text:
-      'VAT registration is mandatory once taxable supplies and imports exceeded AED 375,000 in the previous 12 months, or are expected to within the next 30 days; voluntary registration opens at AED 187,500 of taxable supplies or taxable expenses. You apply on EmaraTax and the FTA issues a Tax Registration Number (TRN). Registering late carries an AED 10,000 penalty on top of back-dated output VAT, and non-residents making taxable supplies here can be required to register with no threshold at all.',
+      'VAT registration is mandatory once taxable supplies and imports exceeded AED 375,000 in the previous 12 months, or are expected to within the next 30 days; voluntary registration opens above AED 187,500 of taxable supplies or taxable expenses. You apply on EmaraTax and the FTA issues a Tax Registration Number (TRN). Registering late carries an AED 10,000 penalty on top of back-dated output VAT, and non-residents making taxable supplies here can be required to register with no threshold at all.',
     },
   };
 
