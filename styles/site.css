@@ -2233,6 +2233,7 @@ body:has(.topnav__burger[aria-expanded="true"]) .aa-wa-fab { display: none; }
 .hm .cmp__card p { margin: 5px 0 0; font-size: 15.5px; line-height: 1.45; color: var(--aa-steel-700); }
 .cmp__ways { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 8px; align-content: start; min-height: 40px; }
 .cmp__ways a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border-radius: 20px; background: #fff; box-shadow: inset 0 0 0 1px rgba(20,70,95,0.3); color: var(--aa-charcoal); font-size: 15px; font-weight: 500; text-decoration: none !important; transition: background 0.15s, box-shadow 0.15s; }
+.cmp__ways a.is-play { gap: 7px; background: #DDF3FC; box-shadow: inset 0 0 0 1.5px #08719B; color: #0B4A66; font-weight: 600; } .cmp__ways a.is-play svg, .btn--play svg { flex: none; }
 .cmp__ways a:hover { background: var(--aa-cyan-050); box-shadow: inset 0 0 0 1.5px #08719B; }
 .cmp__go { grid-column: 1 / -1; justify-self: start; align-self: end; gap: 10px; } .cmp__go svg { transition: transform 0.2s; } .cmp__go:hover svg { transform: translateX(4px); }
 .hm .cmp__else { margin: 14px 0 0; font-size: 15.5px; color: var(--aa-steel-700); } .cmp__else svg { width: 17px; height: 17px; vertical-align: -3px; margin-right: 4px; }
