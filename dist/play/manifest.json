@@ -1,0 +1,2158 @@
+{
+ "base": "base.7d32f1aca6.css",
+ "pages": {
+  "home": [
+   "profit-glass",
+   "vat-scales",
+   "three-dials",
+   "digit-tubes"
+  ],
+  "try": [
+   "company-year"
+  ],
+  "your-company": [
+   "company-panel"
+  ],
+  "service-vat": [
+   "vat-scales",
+   "bucket-chain",
+   "note-counter"
+  ],
+  "service-vat-registration": [
+   "vat-window",
+   "sales-sieve"
+  ],
+  "service-vat-deregistration": [
+   "vat-gauge",
+   "fuse-box"
+  ],
+  "service-vat-filing": [
+   "pigeon-holes",
+   "invoice-faults",
+   "cash-register",
+   "stage-board"
+  ],
+  "service-vat-refund": [
+   "credit-belt",
+   "refund-scanner"
+  ],
+  "service-corporate-tax": [
+   "profit-glass",
+   "relief-valve",
+   "six-locks"
+  ],
+  "service-ct-filing": [
+   "height-gauge",
+   "cost-chutes",
+   "late-meter"
+  ],
+  "service-tax-planning": [
+   "six-locks",
+   "year-glass",
+   "loss-battery"
+  ],
+  "service-tax-advisory": [
+   "letter-opener",
+   "coin-sorter",
+   "cost-chutes"
+  ],
+  "service-transfer-pricing": [
+   "joined-tubes",
+   "go-no-go"
+  ],
+  "service-bookkeeping": [
+   "tick-ruler",
+   "paper-spike",
+   "records-shelf",
+   "read-desk"
+  ],
+  "service-financial-statements": [
+   "three-dials",
+   "pull-the-thread",
+   "drill-book"
+  ],
+  "service-audit-support": [
+   "pull-the-thread",
+   "sample-scoop"
+  ],
+  "service-fixed-asset-tagging": [
+   "asset-scan",
+   "pencil-years"
+  ],
+  "service-forensic-accounting": [
+   "uv-lamp",
+   "digit-tubes"
+  ],
+  "service-internal-controls": [
+   "job-badges",
+   "marble-run"
+  ],
+  "service-cfo": [
+   "cash-tank",
+   "week-rail"
+  ],
+  "service-financial-modelling": [
+   "gear-train",
+   "fader-desk"
+  ],
+  "service-valuations": [
+   "price-lever",
+   "far-coins"
+  ],
+  "service-transaction-advisory": [
+   "core-drill",
+   "handover-level"
+  ],
+  "service-feasibility-studies": [
+   "fill-the-pit",
+   "shop-turnstile"
+  ],
+  "service-strategic-advisory": [
+   "customer-bridge",
+   "share-ingot"
+  ],
+  "services": [
+   "tool-drawers"
+  ],
+  "industries": [
+   "cut-away",
+   "trade-sign"
+  ],
+  "industry-real-estate": [
+   "turning-floors",
+   "offplan-crane"
+  ],
+  "industry-construction": [
+   "spirit-level",
+   "retention-hook"
+  ],
+  "industry-trading": [
+   "landed-crate",
+   "money-loop"
+  ],
+  "industry-hospitality": [
+   "pizza-share",
+   "till-three"
+  ],
+  "industry-ecommerce": [
+   "parcel-lockers",
+   "parcel-chutes"
+  ],
+  "industry-manufacturing": [
+   "cost-press",
+   "scrap-scale"
+  ],
+  "locations": [
+   "key-rack",
+   "zone-stamp"
+  ],
+  "location-dubai": [
+   "harbour-chain",
+   "zone-stamp"
+  ],
+  "location-abu-dhabi": [
+   "harbour-chain",
+   "zone-stamp"
+  ],
+  "location-sharjah": [
+   "harbour-chain",
+   "zone-stamp"
+  ],
+  "location-ajman": [
+   "harbour-chain",
+   "zone-stamp"
+  ],
+  "location-ras-al-khaimah": [
+   "harbour-chain",
+   "zone-stamp"
+  ],
+  "location-fujairah": [
+   "harbour-chain",
+   "zone-stamp"
+  ],
+  "location-umm-al-quwain": [
+   "harbour-chain",
+   "zone-stamp"
+  ],
+  "e-invoicing": [
+   "invoice-lens",
+   "tube-post",
+   "ticket-machine",
+   "send-desk"
+  ],
+  "einv-deadline": [
+   "ticket-machine",
+   "tube-post"
+  ],
+  "starting-a-business": [
+   "start-levers",
+   "tape-measure",
+   "folder-tabs",
+   "suitcase-scale"
+  ],
+  "how-we-work": [
+   "three-desks",
+   "stage-board",
+   "month-lap"
+  ],
+  "about": [
+   "card-drawer",
+   "then-and-now"
+  ],
+  "careers": [
+   "trial-balance",
+   "signal-box"
+  ],
+  "contact": [
+   "switchboard",
+   "folder-tabs"
+  ],
+  "insights": [
+   "radio-tuner",
+   "plain-press"
+  ],
+  "dates": [
+   "perpetual-calendar",
+   "departures",
+   "late-meter"
+  ],
+  "tool-gratuity": [
+   "coin-stacks",
+   "suitcase-scale"
+  ],
+  "tool-vat": [
+   "cash-register",
+   "twenty-one"
+  ],
+  "insight:bookkeeping-foundation": [
+   "tick-ruler",
+   "paper-spike"
+  ],
+  "insight:cash-payments-input-vat-2027": [
+   "note-counter"
+  ],
+  "insight:choosing-accredited-service-provider-asp": [
+   "tube-post"
+  ],
+  "insight:control-framework-erp-migrations": [
+   "job-badges"
+  ],
+  "insight:cost-of-equity-gcc-buildup": [
+   "far-coins"
+  ],
+  "insight:ctp013-ctp014-tax-loss-transfer": [
+   "loss-battery"
+  ],
+  "insight:dcf-terminal-values-family-office": [
+   "far-coins"
+  ],
+  "insight:free-zone-qualifying-income": [
+   "six-locks"
+  ],
+  "insight:fta-decision-13-supplier-verification": [
+   "passport-desk"
+  ],
+  "insight:fta-decision-4-accounting-records": [
+   "records-shelf"
+  ],
+  "insight:ifrs-financial-statements-uae": [
+   "three-dials",
+   "pull-the-thread"
+  ],
+  "insight:management-accounts-that-drive-decisions": [
+   "fader-desk",
+   "gear-train",
+   "drill-book"
+  ],
+  "insight:outsourced-bookkeeping-dubai": [
+   "paper-spike",
+   "tick-ruler"
+  ],
+  "insight:prepare-erp-for-uae-e-invoicing": [
+   "invoice-lens"
+  ],
+  "insight:protecting-cash-flow-downturn": [
+   "week-rail",
+   "cash-tank"
+  ],
+  "insight:reconciliation-resolve-to-zero": [
+   "tick-ruler"
+  ],
+  "insight:small-business-relief-evidence-test": [
+   "relief-valve"
+  ],
+  "insight:small-business-relief-extended-2029": [
+   "relief-valve"
+  ],
+  "insight:tax-procedures-law-amendments-2026": [
+   "credit-belt",
+   "letter-opener"
+  ],
+  "insight:taxp010-free-zone-designated-zone": [
+   "six-locks"
+  ],
+  "insight:transfer-pricing-thresholds-board": [
+   "go-no-go",
+   "joined-tubes"
+  ],
+  "insight:uae-corporate-tax-guide-sme": [
+   "profit-glass",
+   "height-gauge"
+  ],
+  "insight:uae-corporate-tax-is-coming": [
+   "profit-glass"
+  ],
+  "insight:uae-e-invoicing-deadlines-phases": [
+   "ticket-machine"
+  ],
+  "insight:uae-e-invoicing-explained": [
+   "tube-post",
+   "invoice-lens"
+  ],
+  "insight:uae-tax-changes-october-2026": [
+   "late-meter"
+  ],
+  "insight:uae-vat-5-percent-primer": [
+   "twenty-one",
+   "bucket-chain"
+  ],
+  "insight:uae-vat-guide-dubai": [
+   "vat-scales",
+   "pigeon-holes"
+  ],
+  "insight:medical-products-zero-rate-vat": [
+   "rule-flaps"
+  ],
+  "insight:md-269-e-invoicing-exclusions": [
+   "ticket-machine"
+  ],
+  "insight:fta-decision-17-employee-benefits-input-vat": [
+   "staff-locker"
+  ],
+  "insight:vat-executive-regulation-amendments-october-2026": [
+   "rule-flaps",
+   "note-counter"
+  ],
+  "insight:designated-zone-reclassification": [
+   "harbour-chain",
+   "zone-stamp"
+  ],
+  "insight:working-capital-pegs-uae-deals": [
+   "handover-level"
+  ],
+  "insight:fta-decision-15-corporate-tax-exemption": [
+   "exempt-stamp"
+  ],
+  "insight:economic-substance-regulations-uae": [
+   "closed-counter"
+  ]
+ },
+ "models": {
+  "vat-scales": {
+   "t": "Will you pay VAT or get a refund?",
+   "i": "A brass balance. Put your sales on one pan and your costs on the other, and it tips towards paying or claiming back.",
+   "a": "Add up the VAT on your sales and take away the VAT you can claim on your purchases. If VAT on sales is more, you pay the difference. If it is less, you can ask for a refund or keep it for the next return.",
+   "j": "vat-scales.21fda337aa.js",
+   "c": "vat-scales.cb7f19e0e2.css",
+   "k": 1,
+   "v": [
+    "tap:More sales"
+   ],
+   "h": [
+    877,
+    1084,
+    86,
+    166
+   ]
+  },
+  "twenty-one": {
+   "t": "How do you calculate VAT on a price?",
+   "i": "A chocolate bar of 21 equal pieces. In a price with VAT, twenty pieces are yours and the one in blue foil is the tax. Break it off.",
+   "a": "To add 5% VAT, multiply the price by 1.05, so AED 1,000 becomes AED 1,050. To find the VAT inside a price that already includes it, divide by 21, so AED 1,050 has AED 50 of VAT in it.",
+   "j": "twenty-one.aba16b8099.js",
+   "c": "twenty-one.f3746871df.css",
+   "k": 1,
+   "v": [
+    "slide:Price with VAT:0.15"
+   ],
+   "h": [
+    969,
+    1172,
+    86,
+    139
+   ]
+  },
+  "vat-window": {
+   "t": "Have you passed the AED 375,000 VAT limit?",
+   "i": "A brass and glass frame, twelve months wide, slides over a printed chart of two years of sales. Neither calendar year is over the limit, and yet the limit is passed.",
+   "a": "At the end of every month, add up your taxable sales and imports of the last 12 months. If the total is above AED 375,000, you must register for VAT, and you have 30 days to apply.",
+   "j": "vat-window.63ecf3261d.js",
+   "c": "vat-window.4a5d493cb4.css",
+   "k": 1,
+   "y": 1,
+   "v": [
+    "slide:Slide the frame:0.2"
+   ],
+   "h": [
+    904,
+    1183,
+    86,
+    113
+   ]
+  },
+  "vat-gauge": {
+   "t": "When must you cancel your VAT registration?",
+   "i": "A brass pressure gauge for the past twelve months of sales. The needle falls through three zones, and each one asks something different of you.",
+   "a": "You must apply if you stop making taxable sales, or if they were below AED 187,500 in 12 months and you expect no more than that, in sales or costs, in the next 30 days. The law gives you 20 working days to apply.",
+   "j": "vat-gauge.b1e1dca430.js",
+   "c": "vat-gauge.ba9293f3fa.css",
+   "k": 1,
+   "y": 1,
+   "v": [
+    "slide:Taxable sales:0.2"
+   ],
+   "h": [
+    943,
+    1293,
+    113,
+    139
+   ]
+  },
+  "credit-belt": {
+   "t": "How long can you claim a VAT refund in the UAE?",
+   "i": "Five cartons on a conveyor belt are your old VAT credits, and the belt carries them towards the edge. After five years a credit drops into the bin, unless you ask for it back first.",
+   "a": "You can claim a VAT credit back for five years from the end of the tax period it came from. After that it is lost. If the five years ended before 2026, or end during 2026, the last day to claim or use the credit is 31 December 2026.",
+   "j": "credit-belt.d9d3811b8f.js",
+   "c": "credit-belt.f1055444f4.css",
+   "k": 1,
+   "v": [
+    "slide:Today is the end of:0.25"
+   ],
+   "h": [
+    903,
+    1095,
+    86,
+    189
+   ]
+  },
+  "invoice-lens": {
+   "t": "What is the difference between a PDF and an e-invoice?",
+   "i": "A brass magnifying glass over a tax invoice on a desk. Over an e-invoice it finds every field, ready to check. Over a PDF it finds only dots.",
+   "a": "A PDF is a page for people to read. An e-invoice is a data file in which each detail, such as the TRN, the date and the VAT, has its own field, so accounting software can read and check it.",
+   "j": "invoice-lens.d07d72463f.js",
+   "c": "invoice-lens.dbca039c49.css",
+   "k": 1,
+   "v": [
+    "tap:VAT rate"
+   ],
+   "h": [
+    884,
+    1226,
+    86,
+    166
+   ]
+  },
+  "note-counter": {
+   "t": "Can you claim VAT if you pay in cash?",
+   "i": "A banknote counter with a brass mark at AED 100,000. Press start, and when the notes pass the mark the VAT on the whole purchase is lost. The rule starts on 1 January 2027.",
+   "a": "For purchases from 1 January 2027, you can’t claim the VAT on a purchase above AED 100,000 if you pay it in cash. There is also a limit of AED 1,000,000 for all cash purchases in 12 months. Bank transfers have no such limit.",
+   "j": "note-counter.2c480e5630.js",
+   "c": "note-counter.bc810adc8f.css",
+   "k": 1,
+   "v": [
+    "tap:Start"
+   ],
+   "h": [
+    860,
+    1191,
+    86,
+    163
+   ]
+  },
+  "pull-the-thread": {
+   "t": "What papers will an auditor ask for?",
+   "i": "A board with your accounts on it. Every figure has a red cord. Pull it and out come the ledger, the invoice and the bank line behind it. One cord breaks.",
+   "a": "For a figure in your accounts, an auditor usually asks for the ledger behind it, picks some lines, and checks the tax invoice and the bank payment for each. For a sale, the auditor may also ask for the signed delivery note.",
+   "j": "pull-the-thread.ba10f9528e.js",
+   "c": "pull-the-thread.7e9a612de1.css",
+   "k": 1,
+   "v": [
+    "tap:Rent"
+   ],
+   "h": [
+    883,
+    1703,
+    113,
+    139
+   ]
+  },
+  "profit-glass": {
+   "t": "How much Corporate Tax do you pay on your profit?",
+   "i": "A laboratory measuring glass. Fill it with this year’s profit and watch the tap let out the tax, and only from the part above the line.",
+   "a": "Corporate Tax is normally 0% on taxable income up to AED 375,000 and 9% on the part above it. On taxable income of AED 1,250,000, for example, the tax is AED 78,750.",
+   "j": "profit-glass.f91f604689.js",
+   "c": "profit-glass.da216dd4ac.css",
+   "k": 1,
+   "y": 1,
+   "v": [
+    "slide:This year:0.2"
+   ],
+   "h": [
+    949,
+    1161,
+    113,
+    166
+   ]
+  },
+  "height-gauge": {
+   "t": "Which profit do you pay tax on?",
+   "i": "A walnut height measure, the kind you stand children against. Your book profit is a pile of account books. Some costs go back on, some income comes off, and the slide reads the profit that is taxed.",
+   "a": "You pay Corporate Tax on taxable income, not on the profit in your books. Costs such as fines and half of client entertainment are added back, and income such as UAE dividends comes off. The part above AED 375,000 is taxed at 9%.",
+   "j": "height-gauge.1da615c4d9.js",
+   "c": "height-gauge.7b7eba40c3.css",
+   "k": 1,
+   "v": [
+    "tap:Fines"
+   ],
+   "h": [
+    792,
+    1248,
+    86,
+    166
+   ]
+  },
+  "coin-sorter": {
+   "t": "Does a person pay Corporate Tax in the UAE?",
+   "i": "A walnut coin stand with four glass tubes. Salary, shares and rent fill up with silver and never count. Only the brass coins of the business can reach the ring at AED 1 million.",
+   "a": "A person pays Corporate Tax only on business income, once business sales pass AED 1 million in a calendar year. Profit above AED 375,000 is then taxed at 9%. Salary, personal investments and rent from your own flat normally don’t count.",
+   "j": "coin-sorter.dfe79e9272.js",
+   "c": "coin-sorter.ac01d9c95a.css",
+   "k": 1,
+   "v": [
+    "tap:Business"
+   ],
+   "h": [
+    878,
+    1143,
+    113,
+    215
+   ]
+  },
+  "year-glass": {
+   "t": "What must you do before your year ends?",
+   "i": "An hourglass of warm sand that runs until the last day of your year. Turn it over, and it counts the nine months to the tax return. Some doors close with the first run, some with the second.",
+   "a": "Before the last day, count your stock, make any gifts to approved charities, and apply for a tax group if you want one for that year. The Corporate Tax return and payment are due within nine months after the year ends.",
+   "j": "year-glass.80e787d101.js",
+   "c": "year-glass.437c88c840.css",
+   "k": 1,
+   "y": 1,
+   "v": [
+    "slide:Where you are|Now:0.3"
+   ],
+   "h": [
+    945,
+    1496,
+    86,
+    113
+   ]
+  },
+  "coin-stacks": {
+   "t": "What will you owe someone who leaves?",
+   "i": "Coins on a velvet counting tray, one for each year worked. Five silver ones, then thicker brass ones from year six, and the counter shows the end of service pay.",
+   "a": "After one full year, a full-time foreign employee is owed 21 days of basic pay for each of the first five years, and 30 days for each year after that. The total can’t be more than two years’ pay.",
+   "j": "coin-stacks.ce212b47a4.js",
+   "c": "coin-stacks.a85b379c68.css",
+   "k": 1,
+   "y": 1,
+   "v": [
+    "tap:+ 1 year"
+   ],
+   "h": [
+    945,
+    1406,
+    113,
+    166
+   ]
+  },
+  "cash-tank": {
+   "t": "How long will your cash last?",
+   "i": "A glass water tank of cash with two brass taps. Sales run in at the top, costs run out below, and a rack of small glasses shows the next 12 months.",
+   "a": "Start with your cash, and month by month add what customers will pay and take away your costs, until it goes below zero. With AED 200,000, costs of AED 120,000 a month and first payments after 60 days, it runs out in month 2.",
+   "j": "cash-tank.b0389b5c99.js",
+   "c": "cash-tank.e8eeb51bd2.css",
+   "k": 1,
+   "y": 1,
+   "v": [
+    "slide:Sales a month|Month:0.15"
+   ],
+   "h": [
+    892,
+    1143,
+    113,
+    166
+   ]
+  },
+  "customer-bridge": {
+   "t": "What if your biggest customer leaves?",
+   "i": "A table that carries your rent and salaries. Each leg is a customer, as thick as the money they bring. Take one away and see if the table still stands.",
+   "a": "Their money stops, but your rent and salaries stay the same. If that customer brings AED 45,000 a month after direct costs and your profit is AED 30,000 a month, you lose AED 15,000 every month until you cut costs or find new customers.",
+   "j": "customer-bridge.3430049f68.js",
+   "c": "customer-bridge.ada571ac38.css",
+   "k": 1,
+   "v": [
+    "tap:Customer E"
+   ],
+   "h": [
+    878,
+    1148,
+    113,
+    193
+   ]
+  },
+  "price-lever": {
+   "t": "What makes a business worth more?",
+   "i": "The old market scale. Your profit hangs on one side and the price in gold coins on the other. Every reason for a buyer to trust that profit makes the arm longer, and the same profit lifts a heavier price.",
+   "a": "The same profit is worth more when a buyer can trust that it will continue. Clean audited books, contracts that renew, no single big customer, tax returns filed on time and a team that can work without the owner all help.",
+   "j": "price-lever.a8f12638ce.js",
+   "c": "price-lever.fb5895749e.css",
+   "k": 1,
+   "y": 1,
+   "v": [
+    "tap:Contracts that renew|4Contracts that renew"
+   ],
+   "h": [
+    941,
+    1250,
+    86,
+    113
+   ]
+  },
+  "six-locks": {
+   "t": "Does your free zone company pay 0% Corporate Tax?",
+   "i": "A vault door with six bolts, one for each condition in the law. Turn the keys. The door opens only when all six are clear.",
+   "a": "A free zone company pays 0% only on qualifying income, and only if it meets every condition, such as real work in the zone, audited accounts and fair prices with related companies. Its other income is taxed at 9%, without the AED 375,000 band.",
+   "j": "six-locks.e7e5af26d5.js",
+   "c": "six-locks.60f0707431.css",
+   "k": 1,
+   "v": [
+    "tap:Have you stayed out"
+   ],
+   "h": [
+    892,
+    1424,
+    139,
+    268
+   ]
+  },
+  "late-meter": {
+   "t": "What is the penalty for late VAT or Corporate Tax?",
+   "i": "A taxi meter with a red and cream taxi on an evening road under it. Choose what is late, drive the taxi along the months, and the drums add up what the law adds.",
+   "a": "A late VAT return costs AED 1,000, or AED 2,000 if repeated within 24 months. A late Corporate Tax return costs AED 500 a month, and AED 1,000 a month from month 13. Tax paid late costs 14% a year.",
+   "j": "late-meter.f7a9d8cbf1.js",
+   "c": "late-meter.84bf95f89f.css",
+   "k": 1,
+   "v": [
+    "slide:How late:0.2"
+   ],
+   "h": [
+    953,
+    1570,
+    113,
+    216
+   ]
+  },
+  "marble-run": {
+   "t": "How do you stop wrong and fake payments?",
+   "i": "Four payment slips on a desk and four rubber stamps with walnut handles. Each stamp is one check. A slip that fails it is stopped, and the rest go to the bank.",
+   "a": "Check that the bill wasn’t paid before, pay only approved suppliers, and let a second person release every payment. Before you change a supplier’s bank details, call the number you already have.",
+   "j": "marble-run.b1341fdb44.js",
+   "c": "marble-run.b6aa975ec9.css",
+   "k": 1,
+   "v": [
+    "tap:Pay them"
+   ],
+   "h": [
+    809,
+    969,
+    86,
+    140
+   ]
+  },
+  "fill-the-pit": {
+   "t": "How many sales do you need to break even?",
+   "i": "A steel desk calendar of one month. The slate days pay the rent and salaries, the blue days are yours, and a brass ring sits on the day the month is paid for.",
+   "a": "Divide your fixed costs by what is left from each sale after its own costs. A shop with AED 50,000 a month of rent and salaries that keeps AED 25 on each sale needs 2,000 sales a month before it earns anything.",
+   "j": "fill-the-pit.9eef05f849.js",
+   "c": "fill-the-pit.efabc0841d.css",
+   "k": 1,
+   "v": [
+    "tap:12"
+   ],
+   "h": [
+    828,
+    1072,
+    86,
+    189
+   ]
+  },
+  "core-drill": {
+   "t": "What should you check before buying a business?",
+   "i": "A used car on a workshop lift. Slide the lamp along underneath, and every hidden thing it finds takes something off the asking price.",
+   "a": "Compare the sales with the bank statements, and look for customers who never paid, old stock, unpaid VAT, end of service pay owed to staff, and loans nobody told you about. Each one is a reason to ask for a lower price.",
+   "j": "core-drill.f241875305.js",
+   "c": "core-drill.5c6e7ba338.css",
+   "k": 1,
+   "v": [
+    "slide:Move the lamp:0.2"
+   ],
+   "h": [
+    900,
+    1079,
+    113,
+    188
+   ]
+  },
+  "joined-tubes": {
+   "t": "Two companies, one owner: who keeps the profit?",
+   "i": "Two glass tubes joined at the foot, with a brass wheel between them. Turn it, and the golden profit runs from one company to the other.",
+   "a": "Each company should keep the profit it would earn if the two were strangers. If they sell to each other above or below a fair market price, the tax office can move the profit back and tax it where it belongs.",
+   "j": "joined-tubes.9018910be5.js",
+   "c": "joined-tubes.47ee4e9b31.css",
+   "k": 1,
+   "v": [
+    "slide:What the shop pays|The shop pays the workshop:0.15"
+   ],
+   "h": [
+    897,
+    1115,
+    113,
+    166
+   ]
+  },
+  "uv-lamp": {
+   "t": "How do you spot fraud in your payments?",
+   "i": "A page of ordinary payments. Move the lamp down it, like the one a bank uses on notes, and the odd ones light up.",
+   "a": "Look for a bill paid twice, different suppliers with the same bank account, amounts just below the approval limit, and payments at odd hours. Any of these can have a good reason, so ask questions before you blame anyone.",
+   "j": "uv-lamp.61390a878f.js",
+   "c": "uv-lamp.25792ccddf.css",
+   "k": 1,
+   "v": [
+    "slide:Move the lamp:0.35"
+   ],
+   "h": [
+    925,
+    1500,
+    86,
+    162
+   ]
+  },
+  "records-shelf": {
+   "t": "How long must you keep accounting records?",
+   "i": "A walnut bookcase with one binder for each year. Turn the year calendar forward, and the binders you may clear come down onto the trolley. A binder that must stay jerks against the brass bar when you pull it.",
+   "a": "Keep VAT records for five years after the tax period, Corporate Tax records for seven years, and property records for 15 years. If the same paper is used for more than one tax, keep it for the longest time.",
+   "j": "records-shelf.d987373c3a.js",
+   "c": "records-shelf.7dacf01418.css",
+   "k": 1,
+   "v": [
+    "slide:Today is the year:0.2"
+   ],
+   "h": [
+    900,
+    1671,
+    113,
+    219
+   ]
+  },
+  "start-levers": {
+   "t": "New company: what comes first?",
+   "i": "A service centre with six counters. Carry the company folder to a counter and it gets a stamp. If a step has to wait, the shutter stays down and a card says what comes first.",
+   "a": "The trade licence comes first. Then open the bank account, start the books and register for Corporate Tax within three months. You must also register for VAT once taxable sales and imports pass AED 375,000 in 12 months.",
+   "j": "start-levers.8374264cc6.js",
+   "c": "start-levers.8cf9489b68.css",
+   "k": 1,
+   "v": [
+    "tap:2 Bank account"
+   ],
+   "h": [
+    918,
+    1178,
+    113,
+    166
+   ]
+  },
+  "asset-scan": {
+   "t": "How do you check your fixed asset list?",
+   "i": "Walnut shelves with things a company owns, and a barcode scanner. Sweep along it and see what is only in the books, and what the books forgot.",
+   "a": "Walk through your office or site, tick each item you find, and note the ones that were never listed. Then ask where the missing items went, take off the list what is gone, and add what was left out.",
+   "j": "asset-scan.f2553901f0.js",
+   "c": "asset-scan.f95e0db569.css",
+   "k": 1,
+   "v": [
+    "slide:Move the scanner:0.3"
+   ],
+   "h": [
+    955,
+    1558,
+    86,
+    163
+   ]
+  },
+  "invoice-faults": {
+   "t": "Can you claim the VAT on this invoice?",
+   "i": "Four invoices on a leather clipboard and three walnut stamps. Circle what looks wrong, stamp it, and see whether you were right.",
+   "a": "Yes, if it is for your business and it is a correct tax invoice with the supplier’s TRN, your company’s details, the dates and the right VAT. Up to AED 10,000, your details can be missing. VAT on entertaining clients can’t be claimed.",
+   "j": "invoice-faults.a2056c0f11.js",
+   "c": "invoice-faults.48b6ae8edf.css",
+   "k": 1,
+   "v": [
+    "tap:Invoice date"
+   ],
+   "h": [
+    894,
+    1484,
+    86,
+    113
+   ]
+  },
+  "gear-train": {
+   "t": "What changes your profit the most?",
+   "i": "A brass and steel gear train. Turn the wheel for price, sales, cost of goods, salaries or rent by 1%, and brass coins show in five glass tubes how much each one brings.",
+   "a": "In many businesses it is the selling price. In a shop with sales of AED 4,000,000 and profit of AED 600,000, a 1% higher price adds AED 40,000 if the customers stay, while selling 1% more adds only AED 18,000.",
+   "j": "gear-train.22b4677f10.js",
+   "c": "gear-train.f1a66a9b81.css",
+   "k": 1,
+   "v": [
+    "tap:Price"
+   ],
+   "h": [
+    833,
+    1256,
+    86,
+    139
+   ]
+  },
+  "cut-away": {
+   "t": "What VAT and accounting rules matter for your business?",
+   "i": "A building cut open to show eight trades at work. Send the lift to a room and see what usually goes wrong there and which VAT rule is special.",
+   "a": "It depends on what you do. For example, shop prices must include the 5% VAT, goods you export can be at 0% if they leave within 90 days and you keep the proof, and most home rent has no VAT.",
+   "j": "cut-away.0c0b0a33c8.js",
+   "c": "cut-away.e30b4d4a15.css",
+   "k": 1,
+   "v": [
+    "tap:Shop"
+   ],
+   "h": [
+    847,
+    1275
+   ]
+  },
+  "turning-floors": {
+   "t": "How much VAT can a landlord claim back?",
+   "i": "A building in the evening whose floors turn from flats to shops and offices. The glass lift at its side rises with the VAT you can take back.",
+   "a": "If you are registered for VAT, you can normally claim the VAT on costs for shops and offices, but not for ordinary homes, because home rent usually has no VAT. For shared costs, such as the lift, you claim only a part.",
+   "j": "turning-floors.857074c8a2.js",
+   "c": "turning-floors.13dddb08fb.css",
+   "k": 1,
+   "v": [
+    "tap:Floor 4"
+   ],
+   "h": [
+    860,
+    1094,
+    113,
+    188
+   ]
+  },
+  "cost-press": {
+   "t": "How do you calculate the cost of one product?",
+   "i": "One bottle of orange juice on a shop shelf, filled with what it costs: the material and its share of the rent and wages. Make more in a day and the level goes down. A brass ring marks your price.",
+   "a": "Add the material for one piece to its share of the day’s rent, wages and machine costs. If material is AED 6 and the day costs AED 4,000, one piece costs AED 16 when you make 400 and AED 10 when you make 1,000.",
+   "j": "cost-press.a2c5d05ae5.js",
+   "c": "cost-press.2cae6a1544.css",
+   "k": 1,
+   "v": [
+    "slide:Bottles made:0.2"
+   ],
+   "h": [
+    876,
+    1137,
+    86,
+    162
+   ]
+  },
+  "pizza-share": {
+   "t": "How much do you keep from a delivery app order?",
+   "i": "An order of AED 100 is a pizza. The delivery app, the VAT, the kitchen and the rent each take a slice. What is left on the board is yours.",
+   "a": "Often much less than you expect. If a customer pays AED 100 and the app takes 30%, then after AED 4.76 of VAT, AED 30 for food and box and AED 28 for rent, wages and gas, the restaurant keeps AED 7.24.",
+   "j": "pizza-share.f82c372884.js",
+   "c": "pizza-share.e3e0077435.css",
+   "k": 1,
+   "v": [
+    "slide:The app takes:0.2"
+   ],
+   "h": [
+    957,
+    1179,
+    86,
+    162
+   ]
+  },
+  "spirit-level": {
+   "t": "How much cash does a construction job need?",
+   "i": "A spirit level across two brick walls: the money you paid out and the money your client paid you. The bubble shows who is carrying the job.",
+   "a": "Enough to pay for the work until your client pays you. On a ten month job of AED 1,000,000, with costs of 85%, monthly bills paid after two months and 10% held back, you need about AED 170,000 of your own money.",
+   "j": "spirit-level.99ec881c79.js",
+   "c": "spirit-level.f252238e4e.css",
+   "k": 1,
+   "v": [
+    "tap:Next month|More: Month since"
+   ],
+   "h": [
+    915,
+    1241,
+    113,
+    188
+   ]
+  },
+  "parcel-lockers": {
+   "t": "What does a returned online order cost you?",
+   "i": "A cabinet of 50 parcel lockers, one for each order. Send one parcel back, and good orders turn grey to pay for it.",
+   "a": "You pay the courier twice, and the advert and packing are lost. With a courier at AED 20 each way and AED 15 for advert and packing, one return costs AED 55, more than many good orders earn.",
+   "j": "parcel-lockers.a534e3cf2f.js",
+   "c": "parcel-lockers.de53ea9e94.css",
+   "k": 1,
+   "v": [
+    "tap:Order 3"
+   ],
+   "h": [
+    899,
+    1292,
+    113,
+    188
+   ]
+  },
+  "money-loop": {
+   "t": "How long is your money stuck in stock and unpaid bills?",
+   "i": "A steel chronograph that times your money. It runs through your store and your customers, the supplier’s days take it back, and the hand stops on the day the money is home.",
+   "a": "Add the days goods stay in your store to the days customers take to pay, then take away the days your supplier waits. With 75, 60 and 30 days, your money comes back after 105 days, about 3.5 times a year.",
+   "j": "money-loop.1c7ce5e20e.js",
+   "c": "money-loop.bf8eb42a63.css",
+   "k": 1,
+   "v": [
+    "tap:Run the hand again"
+   ],
+   "h": [
+    861,
+    1348,
+    113,
+    216
+   ]
+  },
+  "cash-register": {
+   "t": "How much VAT is in this price?",
+   "i": "A steel shop till that really works. Press the keys, pull the lever, and the drawer shows which part of the sale is yours and which part is VAT.",
+   "a": "If the price already includes 5% VAT, divide it by 21 to find the VAT. For example, a price of AED 105 has AED 5 of VAT in it. If the price is without VAT, the VAT is 5% on top.",
+   "j": "cash-register.032dd77f89.js",
+   "c": "cash-register.30950f6bc2.css",
+   "k": 1,
+   "v": [
+    "tap:7",
+    "tap:5",
+    "tap:Add item"
+   ],
+   "h": [
+    882,
+    1370,
+    86,
+    189
+   ]
+  },
+  "pigeon-holes": {
+   "t": "Which box does it go in?",
+   "i": "A walnut post rack with brass labels on an office counter. Its holes are the boxes of the VAT return. Sort the letters. Wrong ones come back with the reason, and the return adds itself up.",
+   "a": "On the UAE VAT return, sales at 5% go in box 1, services from abroad in box 3, 0% sales in box 4, exempt sales in box 5 and imported goods in box 6. VAT your suppliers charged goes in box 9.",
+   "j": "pigeon-holes.e976d4f913.js",
+   "c": "pigeon-holes.83d7b60c56.css",
+   "k": 1,
+   "v": [
+    "tap:button[aria-label*=\"1b \"]"
+   ],
+   "h": [
+    809,
+    1048,
+    86,
+    139
+   ]
+  },
+  "sales-sieve": {
+   "t": "Which sales count towards AED 375,000?",
+   "i": "A stack of sieves on a kitchen table and six jars on the shelf. Pour in different kinds of sales, and only the ones that count for VAT registration reach the measuring glass.",
+   "a": "Sales at 5%, sales at 0% such as exports, and services you buy from abroad all count. Exempt sales such as rent for a home, old equipment you sell, and goods sold and kept abroad don’t count.",
+   "j": "sales-sieve.b6cae0e723.js",
+   "c": "sales-sieve.07b17eee40.css",
+   "k": 1,
+   "y": 1,
+   "v": [
+    "tap:Exports at 0%"
+   ],
+   "h": [
+    812,
+    1181,
+    86,
+    140
+   ]
+  },
+  "bucket-chain": {
+   "t": "Who really pays the VAT?",
+   "i": "A desk cradle with steel balls. The tax knocks at one end, passes through every business, and only the customer at the far end moves. Take a business out of VAT and see where it gets stuck.",
+   "a": "The final customer pays it. Each VAT registered business charges 5%, claims back the VAT it paid and sends the difference to the tax office. A business that isn’t registered can’t claim, so that VAT becomes part of its cost.",
+   "j": "bucket-chain.e95f902dc7.js",
+   "c": "bucket-chain.c25a3bd18d.css",
+   "k": 1,
+   "v": [
+    "tap:Swing it|Workshop is registered"
+   ],
+   "h": [
+    836,
+    1106,
+    113,
+    166
+   ]
+  },
+  "fuse-box": {
+   "t": "What has to be switched off before you leave VAT?",
+   "i": "A fuse box with five breakers. Switch them off in the right order and the main switch goes off. A wrong one jumps back, says why and shows which goes first, and applying late makes a penalty jump back on.",
+   "a": "File all old VAT returns, pay all tax and penalties, and apply within 20 working days of your last taxable sale. Then file and pay the final return within 28 days of the date your registration ends.",
+   "j": "fuse-box.84d857b0f3.js",
+   "c": "fuse-box.9c98a405c2.css",
+   "k": 1,
+   "v": [
+    "tap:Application sent"
+   ],
+   "h": [
+    829,
+    1118,
+    86,
+    86
+   ]
+  },
+  "refund-scanner": {
+   "t": "What stops a VAT refund?",
+   "i": "An airport baggage X-ray. Your refund claim goes through, and the screen shows what the tax office will look for. Fix it or take it out, and send it through again until the light is green.",
+   "a": "Common reasons are an invoice without the supplier’s TRN, VAT that can’t be claimed such as client dinners, a bank letter in another name, and old VAT returns that were never filed. Any tax you owe is taken off first.",
+   "j": "refund-scanner.6a1e436764.js",
+   "c": "refund-scanner.b78446323a.css",
+   "k": 1,
+   "v": [
+    "tap:New machine"
+   ],
+   "h": [
+    839,
+    1276,
+    86,
+    166
+   ]
+  },
+  "perpetual-calendar": {
+   "t": "When is everything due?",
+   "i": "A brass desk calendar. Turn the knobs to your year end and your VAT periods, and it rolls to every date you have to keep.",
+   "a": "VAT returns and payments are due by the 28th of the month after the VAT period ends. Corporate Tax returns and payments are due within nine months after your year ends, so by 30 September for a December year end.",
+   "j": "perpetual-calendar.dabd58c5a0.js",
+   "c": "perpetual-calendar.3d6413cfb6.css",
+   "k": 1,
+   "y": 1,
+   "v": [
+    "tap:The next date"
+   ],
+   "h": [
+    798,
+    1296,
+    86,
+    162
+   ]
+  },
+  "relief-valve": {
+   "t": "Can your company use Small Business Relief?",
+   "i": "A car park with a height bar at 3 million. Four cars, one for each tax year, carry your sales on the roof. Low enough drives in and pays no tax. One car too high, and the later ones are turned away too.",
+   "a": "A UAE resident company with revenue of AED 3 million or less, this year and every earlier year, can choose Small Business Relief and pay no Corporate Tax for years ending by 31 December 2029. Free zone companies on the 0% rate and very large groups can’t.",
+   "j": "relief-valve.4ab014eba1.js",
+   "c": "relief-valve.644be67e51.css",
+   "k": 1,
+   "y": 1,
+   "v": [
+    "tap:Choose relief, year 1"
+   ],
+   "h": [
+    936,
+    1069,
+    113,
+    166
+   ]
+  },
+  "cost-chutes": {
+   "t": "Is this cost deductible for Corporate Tax?",
+   "i": "Three walnut letter trays on a desk: all of it, half of it, none of it. Drop twelve ordinary receipts into the right tray, and learn why each one belongs there.",
+   "a": "Costs that are only for your business, such as rent and salaries, are normally deductible in full. Client entertainment counts for half. Fines, the owner’s private costs and Corporate Tax itself don’t count at all.",
+   "j": "cost-chutes.87d4e01b3b.js",
+   "c": "cost-chutes.fd59db6ef8.css",
+   "k": 1,
+   "v": [
+    "tap:All of it"
+   ],
+   "h": [
+    781,
+    839,
+    86,
+    113
+   ]
+  },
+  "loss-battery": {
+   "t": "How do Corporate Tax losses carry forward?",
+   "i": "A paper voucher of last year’s loss. Each year tears off a piece to cover its profit, but never more than 75% of any year.",
+   "a": "A tax loss carries forward with no time limit, and can cover up to 75% of taxable income in a later year. Losses from before Corporate Tax, or from a year when you chose Small Business Relief, can’t be carried forward.",
+   "j": "loss-battery.e8c6d66787.js",
+   "c": "loss-battery.83e62a05de.css",
+   "k": 1,
+   "y": 1,
+   "v": [
+    "slide:input[aria-label^=\"Profit in year 1\"]:0.2"
+   ],
+   "h": [
+    933,
+    1277,
+    109,
+    181
+   ]
+  },
+  "go-no-go": {
+   "t": "Would a stranger have paid that?",
+   "i": "A shop rail with nine paper price tags, each a price strangers agreed. Slide your own tag along and see if it hangs among theirs.",
+   "a": "The price between two companies with the same owner must be one that strangers would agree for the same deal. If it is outside that range, the tax office can change the taxable profit, even when no more money is paid.",
+   "j": "go-no-go.cd668d41e8.js",
+   "c": "go-no-go.a8491d1148.css",
+   "k": 1,
+   "v": [
+    "slide:input[aria-label^=\"Monthly fee\"]:0.2"
+   ],
+   "h": [
+    859,
+    1267,
+    139,
+    245
+   ]
+  },
+  "tape-measure": {
+   "t": "How long can your first tax year be?",
+   "i": "A tape measure on a workbench, hooked on the day your company was set up. Pull it to your first year end, and see when to register and when the first return is due.",
+   "a": "A mainland company’s first tax year can be 6 to 18 months long, counted from the day it was set up. The first Corporate Tax return and payment are due within nine months after that year ends.",
+   "j": "tape-measure.68763b94bc.js",
+   "c": "tape-measure.dcbb358965.css",
+   "k": 1,
+   "y": 1,
+   "v": [
+    "slide:input[aria-label^=\"First year ends\"]:0.2"
+   ],
+   "h": [
+    893,
+    1149,
+    86,
+    163
+   ]
+  },
+  "three-dials": {
+   "t": "Why do you have a profit but no cash?",
+   "i": "A walnut dashboard with three dials: profit, what you own less what you owe, and cash. Each switch is an everyday event, and the needles part ways.",
+   "a": "Profit counts a sale on the day you make it, even if the customer hasn’t paid yet. Cash also goes to things that are not costs, such as machines, loan repayments and money the owner takes out.",
+   "j": "three-dials.910ba512a2.js",
+   "c": "three-dials.3452a48c00.css",
+   "k": 1,
+   "y": 1,
+   "v": [
+    "tap:Customer pays"
+   ],
+   "h": [
+    933,
+    1071,
+    86,
+    189
+   ]
+  },
+  "digit-tubes": {
+   "t": "How do you spot fake invoice amounts?",
+   "i": "Nine glass tubes, one for each first digit. Make up invoice amounts, and steel balls show if they look like real ones.",
+   "a": "Look at the first digits: in a long list of real bills, about 30% of amounts start with 1 and fewer than 5% start with 9. Made-up amounts are often more even, but that is only a reason to look closer.",
+   "j": "digit-tubes.68ad9853be.js",
+   "c": "digit-tubes.c201dadfee.css",
+   "k": 1,
+   "v": [
+    "tap:20 made up"
+   ],
+   "h": [
+    891,
+    1219,
+    113,
+    216
+   ]
+  },
+  "sample-scoop": {
+   "t": "Do auditors check every invoice?",
+   "i": "A glass jar of a thousand beads on a walnut table, and sixty of them in a tray. Turn them over and see if the sample caught a mistake.",
+   "a": "Usually no: they check a sample, and look harder where a mistake is more likely. A sample can miss things, because if 10 of 1,000 entries are wrong, a random sample of 40 finds one or more only about 34 times in 100.",
+   "j": "sample-scoop.273756585f.js",
+   "c": "sample-scoop.c1d8cb2da8.css",
+   "k": 1,
+   "v": [
+    "tap:Turn them over"
+   ],
+   "h": [
+    853,
+    1214,
+    86,
+    166
+   ]
+  },
+  "job-badges": {
+   "t": "Can one person approve, pay and do the books?",
+   "i": "A wooden board with a brass hook for each job in a payment. Hang the staff badges, and red lines light up where one person could hide something.",
+   "a": "It is safer not to allow it, because that person could make a wrong payment and hide it. Let one person prepare a payment, another release it, and someone who doesn’t write the books check the bank statement every month.",
+   "j": "job-badges.9c1d30cebc.js",
+   "c": "job-badges.46f60856d0.css",
+   "k": 1,
+   "v": [
+    "tap:Pays: Accountant"
+   ],
+   "h": [
+    844,
+    1210,
+    113,
+    188
+   ]
+  },
+  "paper-spike": {
+   "t": "What does it cost to do your bookkeeping late?",
+   "i": "The brass spike that holds bills on a walnut desk. Slide the months you are behind, and the papers pile up with the dates you miss on the way.",
+   "a": "If three quarterly VAT returns are late in one year, the penalties are AED 5,000, plus 14% a year on any VAT you haven’t paid. You also can’t see which customers owe you money, and lost bills are harder to replace.",
+   "j": "paper-spike.fa1e11e8d0.js",
+   "c": "paper-spike.a688de2fb1.css",
+   "k": 1,
+   "v": [
+    "slide:Months you are behind:0.25"
+   ],
+   "h": [
+    915,
+    1212,
+    113,
+    188
+   ]
+  },
+  "pencil-years": {
+   "t": "How do you calculate depreciation on a machine?",
+   "i": "A pencil on a wooden ruler, and a brass sharpener. Every year of use takes a little off. What is left is the value in your books, and the shavings are the cost.",
+   "a": "Take the price, subtract what you expect to sell it for at the end, and divide by the years you expect to use it. A machine that costs AED 100,000, with AED 10,000 left after five years, has depreciation of AED 18,000 a year.",
+   "j": "pencil-years.890182d832.js",
+   "c": "pencil-years.ed0cb0dd13.css",
+   "k": 1,
+   "v": [
+    "tap:Sharpen"
+   ],
+   "h": [
+    862,
+    1145,
+    86,
+    163
+   ]
+  },
+  "week-rail": {
+   "t": "What is a 13 week cash flow forecast?",
+   "i": "A planning board of thirteen weeks, with a card for every payment in and out. Slide the cards that can really be moved, and keep the blue line above zero.",
+   "a": "It is a list of the money you expect in and out in each of the next 13 weeks, with the bank balance at the end of each week. It shows early which week you will be short, so you have time to act.",
+   "j": "week-rail.ec64ec06f9.js",
+   "c": "week-rail.4a895bb443.css",
+   "k": 1,
+   "v": [
+    "tap:1 week earlier"
+   ],
+   "h": [
+    880,
+    1065,
+    113,
+    188
+   ]
+  },
+  "fader-desk": {
+   "t": "What if prices fall, costs rise and customers pay late?",
+   "i": "A mixing desk for your year. Push price, costs and days to be paid up or down together, and watch the needles for profit and cash.",
+   "a": "You can still make a profit and run out of cash. For example, a plan with AED 240,000 of profit can become AED 48,000 of profit and an empty bank if prices fall 5%, goods cost 5% more and customers pay after 80 days.",
+   "j": "fader-desk.29e71c87c9.js",
+   "c": "fader-desk.9cb93c02d8.css",
+   "k": 1,
+   "y": 1,
+   "v": [
+    "slide:Your price:0.15"
+   ],
+   "h": [
+    831,
+    1153,
+    86,
+    113
+   ]
+  },
+  "far-coins": {
+   "t": "What is money in five years worth today?",
+   "i": "A post-dated cheque, and the banknotes somebody would give you for it today. Move the date further away and watch the notes go down.",
+   "a": "It depends on the yearly return you want. At 15% a year, AED 1,000,000 in five years is worth about AED 497,000 today, because AED 497,000 growing at 15% a year becomes about AED 1,000,000 in five years.",
+   "j": "far-coins.9ebde114e2.js",
+   "c": "far-coins.8adf2f1a84.css",
+   "k": 1,
+   "v": [
+    "slide:How far away:0.25"
+   ],
+   "h": [
+    907,
+    1176,
+    113,
+    216
+   ]
+  },
+  "handover-level": {
+   "t": "How much working capital must the seller leave?",
+   "i": "The fuel gauge of a hired car, with a strip of tape at the agreed level. Try the seller’s tricks, turn the key to hand it over, and see who pays.",
+   "a": "Normally the usual level: stock and unpaid customer invoices, less the bills the business owes. Take the average of a full year and write it in the sale agreement, so the price goes down if the seller leaves less.",
+   "j": "handover-level.6d6cc3707a.js",
+   "c": "handover-level.b753bc9460.css",
+   "k": 1,
+   "v": [
+    "tap:Runs stock down"
+   ],
+   "h": [
+    865,
+    1154,
+    113,
+    162
+   ]
+  },
+  "shop-turnstile": {
+   "t": "How many customers does a shop need to pay the rent?",
+   "i": "The turnstile at the door of a shop, with a big counter on the wall. Choose a place, open the doors, and see at what time of day the rent is paid.",
+   "a": "Add the month’s rent, salaries and other costs, and divide by what you keep from each sale after the cost of the goods. With costs of AED 52,000 a month and AED 21 kept from each sale, a shop needs about 83 customers a day.",
+   "j": "shop-turnstile.748e6b7cf5.js",
+   "c": "shop-turnstile.9bbe92875b.css",
+   "k": 1,
+   "v": [
+    "tap:Side street"
+   ],
+   "h": [
+    937,
+    1284,
+    113,
+    216
+   ]
+  },
+  "share-ingot": {
+   "t": "Bring in a partner: what do you give up?",
+   "i": "A bar of silver is your company. The partner’s money makes it longer, in gold, and the blade decides who takes which piece, and who can decide what.",
+   "a": "You give up part of the value and part of the votes. In a mainland LLC, daily matters normally need more than 50% of the votes and big changes need 75%, so a partner with more than 25% can block big changes.",
+   "j": "share-ingot.667ede6aa9.js",
+   "c": "share-ingot.fc0ec35287.css",
+   "k": 1,
+   "v": [
+    "slide:Share for the partner:0.15"
+   ],
+   "h": [
+    971,
+    1346,
+    86,
+    140
+   ]
+  },
+  "switchboard": {
+   "t": "Who should you talk to?",
+   "i": "An old telephone exchange. Plug the cable into your question, and the card of the right person lights up, with the message to send them.",
+   "a": "One phone number reaches everyone. Say what you need in your own words, and we pass you to the right person. The office is open 10 am to 6 pm, Monday to Saturday.",
+   "j": "switchboard.cf6a02a793.js",
+   "c": "switchboard.5c146d3965.css",
+   "k": 1,
+   "v": [
+    "tap:Our books are behind"
+   ],
+   "h": [
+    784,
+    1065,
+    113,
+    192
+   ]
+  },
+  "radio-tuner": {
+   "t": "What do you want to read?",
+   "i": "An old radio with a glass dial. Press a topic, then turn the knob: every station is one of our notes.",
+   "a": "Our notes explain UAE VAT, Corporate Tax, e-invoicing and bookkeeping in plain words, each with its date and the official document it rests on. The list below has all of them.",
+   "j": "radio-tuner.01fe5b7bf3.js",
+   "c": "radio-tuner.2833e6516e.css",
+   "k": 1,
+   "v": [
+    "tap:.rt__key:nth-of-type(3)"
+   ],
+   "h": [
+    768,
+    1140,
+    113,
+    139
+   ]
+  },
+  "three-desks": {
+   "t": "Can you get a mistake past us?",
+   "i": "Spoil a line on a small VAT return and send it over three desks. See what each person looks for, and where your mistake is normally seen.",
+   "a": "Sometimes, because nobody catches everything. That is why a VAT return goes over three desks: an accountant prepares it, a manager reviews it and a partner signs it off.",
+   "j": "three-desks.32860837fe.js",
+   "c": "three-desks.3701b8bc24.css",
+   "k": 1,
+   "v": [
+    "tap:.td__go"
+   ],
+   "h": [
+    894,
+    1222,
+    113,
+    188
+   ]
+  },
+  "trial-balance": {
+   "t": "Why is your trial balance not matching?",
+   "i": "An old adding machine and a page of balances that won’t agree. Find the wrong line with the tricks bookkeepers use.",
+   "a": "Often an amount is in the wrong column, so divide the difference by 2 and look for that amount. If the difference divides exactly by 9, look for two swapped digits or a missing zero.",
+   "j": "trial-balance.cce8bcc177.js",
+   "c": "trial-balance.70550a9b8b.css",
+   "k": 1,
+   "v": [
+    "tap:Divide it by 2"
+   ],
+   "h": [
+    878,
+    1258,
+    113,
+    166
+   ]
+  },
+  "key-rack": {
+   "t": "Which emirate are you in?",
+   "i": "A hotel key rack with a hook for each emirate. Try the key of a free zone in the lock: the gate opens only for a zone on the VAT list.",
+   "a": "The tax rules are the same in all seven emirates. Your free zone can make a difference: in a VAT designated zone, such as Jebel Ali or SAIF Zone, some movements of goods are outside normal VAT. DMCC and DIFC are not designated zones.",
+   "j": "key-rack.aa0be8fdf3.js",
+   "c": "key-rack.1a3337f5a7.css",
+   "k": 1,
+   "v": [
+    "tap:Sharjah"
+   ],
+   "h": [
+    823,
+    1076,
+    86,
+    113
+   ]
+  },
+  "tool-drawers": {
+   "t": "Which service do you need?",
+   "i": "A workshop chest with five drawers. Slide one open, press what is going on in your business, and see which service fits.",
+   "a": "It depends on what is happening in your business. Taxable sales above AED 375,000 in 12 months need VAT registration. The end of a VAT period needs a return within 28 days, and the end of a financial year a Corporate Tax return within nine months.",
+   "j": "tool-drawers.5fe8850f49.js",
+   "c": "tool-drawers.1e10bc23eb.css",
+   "k": 1,
+   "v": [
+    "tap:Corporate Tax"
+   ],
+   "h": [
+    874,
+    1133,
+    86,
+    113
+   ]
+  },
+  "tilt-maze": {
+   "t": "This page isn’t here",
+   "i": "A wooden tilting labyrinth. Roll the steel ball into Home, Services or Contact, and that page is one press away.",
+   "j": "tilt-maze.b90e5cdfbd.js",
+   "c": "tilt-maze.4248ae3f53.css",
+   "k": 1
+  },
+  "tube-post": {
+   "t": "What does an accredited service provider (ASP) do?",
+   "i": "The glass tube post of an old bank, running between five small buildings. Send an invoice through your provider to your customer and see where a bad one stops.",
+   "a": "An ASP is a company approved by the Ministry of Finance. It checks your e-invoice, sends it to your customer’s provider and passes the tax data to the FTA. If something is wrong, the invoice comes back to you.",
+   "j": "tube-post.c8e85b7bc2.js",
+   "c": "tube-post.8a43a0bd2d.css",
+   "k": 1,
+   "v": [
+    "tap:A good invoice"
+   ],
+   "h": [
+    914,
+    1236,
+    86,
+    140
+   ]
+  },
+  "ticket-machine": {
+   "t": "When must you start e-invoicing?",
+   "i": "A ticket machine on a station wall. Press what fits your company and it prints your two dates and the days left.",
+   "a": "With yearly sales of AED 50 million or more, from 1 January 2027. Below that, from 1 July 2027. Government bodies start on 1 October 2027, and new companies with their first invoice. Sales to consumers are outside for now.",
+   "j": "ticket-machine.24fe9472a2.js",
+   "c": "ticket-machine.cd8da026e1.css",
+   "k": 1,
+   "y": 1,
+   "v": [
+    "tap:AED 50 million or more"
+   ],
+   "h": [
+    889,
+    1303,
+    113,
+    192
+   ]
+  },
+  "passport-desk": {
+   "t": "How do you check a supplier before claiming VAT?",
+   "i": "A supplier’s folder open on your desk, with two rubber stamps. Read each paper, stamp it or ask why, and see which supplier is safe to buy from.",
+   "a": "Check the company in the official register, the ID of the person who signs, the place of work, the price and the payment, and keep the proof. Above AED 375,000 a year, get a bank letter too. Small purchases can often be left out.",
+   "j": "passport-desk.8d75a7994a.js",
+   "c": "passport-desk.27b0a9d0c5.css",
+   "k": 1,
+   "v": [
+    "tap:Cleaning company"
+   ],
+   "h": [
+    814,
+    1196,
+    113,
+    139
+   ]
+  },
+  "letter-opener": {
+   "t": "You got a message from the tax office. What now?",
+   "i": "Six envelopes in a rack and a steel letter opener. Pick the envelope that looks like yours and slit it open. The letter tells you what it means, how much time you have and what to do first.",
+   "a": "Sign in to EmaraTax and note the day the message came. You have 40 working days to question a penalty or a tax assessment, and 20 working days to pay after a payment notice. For other messages, follow the date written in them.",
+   "j": "letter-opener.e0b6521675.js",
+   "c": "letter-opener.de75324fc8.css",
+   "k": 1,
+   "v": [
+    "tap:Open it"
+   ],
+   "h": [
+    852,
+    1069,
+    86,
+    113
+   ]
+  },
+  "folder-tabs": {
+   "t": "Which papers do we need from you?",
+   "i": "A manila folder on a desk. Choose the job on a tab and press the papers you have. They fly into the folder, and when nothing is missing it closes.",
+   "a": "For a VAT return: sales and purchase invoices, credit notes, bank statements and your last return. For Corporate Tax: trial balance, financial statements, bank statements for the year, wages and a list of equipment. Other jobs have their own list.",
+   "j": "folder-tabs.97e4ddffa7.js",
+   "c": "folder-tabs.12143edb54.css",
+   "k": 1,
+   "v": [
+    "tap:VAT return"
+   ],
+   "h": [
+    834,
+    1277,
+    86,
+    139
+   ]
+  },
+  "card-drawer": {
+   "t": "What has changed in UAE tax since 2017?",
+   "i": "A walnut library drawer with one card for each real change. Flick through the cards or press a year on the dividers, and see what each one meant for a small company, and which came after yours was set up.",
+   "a": "VAT at 5% started on 1 January 2018. Corporate Tax at 9% applies to financial years from 1 June 2023. Since 2026, VAT credits end after five years and late VAT costs 14% a year. E-invoicing becomes compulsory in steps from 1 January 2027.",
+   "j": "card-drawer.30dc13ff2d.js",
+   "c": "card-drawer.e664a5d05d.css",
+   "k": 1,
+   "v": [
+    "tap:2024|’24"
+   ],
+   "h": [
+    833,
+    1215,
+    86,
+    162
+   ]
+  },
+  "departures": {
+   "t": "Which tax date leaves next?",
+   "i": "The flap board of an old airport, showing your next tax dates with the days left. Press a row to see what to do and to save it in your calendar.",
+   "a": "A VAT return and its payment are due by the 28th of the month after your VAT period ends. Corporate Tax is due nine months after your financial year ends. If the last day is on a weekend, it moves to the next working day.",
+   "j": "departures.6bebd1ff2f.js",
+   "c": "departures.fe844dc446.css",
+   "k": 1,
+   "y": 1,
+   "v": [
+    "tap:VAT return and payment"
+   ],
+   "h": [
+    846,
+    1116,
+    86,
+    189
+   ]
+  },
+  "landed-crate": {
+   "t": "What is the landed cost of your import?",
+   "i": "A shipping container on a dock scale. Load the supplier’s price, the freight, the duty and the rest, and the dial shows what one piece really costs you against the price you sell it for.",
+   "a": "Add the supplier’s price, freight, insurance, customs duty, clearing and transport, then divide by the number of pieces. Duty is usually 5% of price, insurance and freight together. Import VAT is a cost only if you can’t claim it back.",
+   "j": "landed-crate.49f0ebdd54.js",
+   "c": "landed-crate.69416e168f.css",
+   "k": 1,
+   "v": [
+    "tap:Clearing, truck"
+   ],
+   "h": [
+    929,
+    1067,
+    86,
+    140
+   ]
+  },
+  "suitcase-scale": {
+   "t": "What does an employee really cost in the UAE?",
+   "i": "An open suitcase on an airport scale. Pack the pay, the visa, the insurance, the ticket and the end of service pay, and see how far over the agreed salary you are.",
+   "a": "An employee costs more than the salary. You also pay for the visa and work permit, health insurance, usually a flight home at the end, and end of service pay: 21 days of basic pay a year for the first five years.",
+   "j": "suitcase-scale.5fba610421.js",
+   "c": "suitcase-scale.6e07d56b51.css",
+   "k": 1,
+   "y": 1,
+   "v": [
+    "tap:Flight home"
+   ],
+   "h": [
+    965,
+    1365,
+    86,
+    140
+   ]
+  },
+  "parcel-chutes": {
+   "t": "Which VAT goes on this parcel?",
+   "i": "A sorting hall with three roller chutes. Read the label of each parcel and send it to 5%, to 0% or to a credit note. A wrong one meets a red gate and rolls back with the reason.",
+   "a": "A sale inside the UAE has 5% VAT, usually also when goods go to a free zone. An export has 0% if the goods leave within 90 days and you keep the export papers. If goods come back, issue a tax credit note.",
+   "j": "parcel-chutes.d512a2a1da.js",
+   "c": "parcel-chutes.89ade8ee5b.css",
+   "k": 1,
+   "v": [
+    "tap:5% Normal"
+   ],
+   "h": [
+    860,
+    1021,
+    86,
+    140
+   ]
+  },
+  "retention-hook": {
+   "t": "Where is the money your client is holding?",
+   "i": "A tower crane with the retention money of three jobs on its hooks. Move the months, see what falls due, and press it to bring it down. It never comes down by itself.",
+   "a": "In many building contracts the client keeps back a part of every bill, for example 10%. Usually half is paid at handover and half when the defects period ends. Your contract gives the dates, and you have to ask for the money.",
+   "j": "retention-hook.b5fabc30b8.js",
+   "c": "retention-hook.e57370b382.css",
+   "k": 1,
+   "v": [
+    "slide:Move the months:0.25"
+   ],
+   "h": [
+    870,
+    1124,
+    113,
+    216
+   ]
+  },
+  "till-three": {
+   "t": "Did the whole day reach the bank?",
+   "i": "A cash drawer, a card terminal and a delivery phone on a restaurant counter each pay you on another day, after other fees. Find the three payments of one day in the bank statement, and the missing dirhams show themselves.",
+   "a": "Usually not on the same day and not in full. Card payments arrive less the card fee, and delivery apps pay some days later less their commission. VAT is still due on the full price your customers paid.",
+   "j": "till-three.8471bc3a36.js",
+   "c": "till-three.3b21402950.css",
+   "k": 1,
+   "v": [
+    "tap:Saturday"
+   ],
+   "h": [
+    848,
+    1322,
+    113,
+    166
+   ]
+  },
+  "scrap-scale": {
+   "t": "What does waste really cost you?",
+   "i": "A steel sheet with round parts cut out of it, and the bin of offcuts beside it. Only the brass parts are your profit. Push them closer together and more turn to brass.",
+   "a": "More than the metal. The first good pieces of a sheet only pay for the sheet and the work. Your profit is in the last few, so each spoiled piece takes its whole selling price out of your profit.",
+   "j": "scrap-scale.44d38bc3e4.js",
+   "c": "scrap-scale.aef647f698.css",
+   "k": 1,
+   "v": [
+    "slide:Space between them:0.3"
+   ],
+   "h": [
+    913,
+    1167,
+    113,
+    215
+   ]
+  },
+  "offplan-crane": {
+   "t": "When can you count an off-plan flat as income?",
+   "i": "A crane builds a tower at dusk, floor by floor, and the lights go on where the income is earned, while the builder’s lift beside it shows how much the buyer has paid. Change what the contract says and the lights go out.",
+   "a": "Under IFRS 15, count it step by step while you build, if the flat has no other use for you and you have a right to be paid for the work done so far. If not, count it when the buyer takes control, usually at handover.",
+   "j": "offplan-crane.3592c5a204.js",
+   "c": "offplan-crane.b4ed622cb1.css",
+   "k": 1,
+   "v": [
+    "tap:Build one floor"
+   ],
+   "h": [
+    923,
+    1151,
+    113,
+    188
+   ]
+  },
+  "read-desk": {
+   "t": "What happens to a bill you send us?",
+   "i": "A desk scanner that reads bills, receipts and bank lines. Feed it a paper, spoil it first if you like, and see what it stops before anything reaches the books.",
+   "a": "We read it, check it and enter it only once. We check that the VAT is right, the supplier’s tax number has 15 digits, the date is clear and the bill isn’t already in the books. Anything unclear waits for a person.",
+   "j": "read-desk.6b1e87b389.js",
+   "c": "read-desk.a1616ae288.css",
+   "k": 1,
+   "v": [
+    "tap:Petrol receipt"
+   ],
+   "h": [
+    962,
+    1664,
+    86,
+    163
+   ]
+  },
+  "stage-board": {
+   "t": "Who checks your VAT return before it goes?",
+   "i": "A cork planning board with pinned cards. Move four VAT returns through nine steps. A card won’t pass if a step is missing, or if the same person checks their own work.",
+   "a": "One person enters the figures and a different person checks them. The client agrees before the return is sent to the FTA, and someone new looks at it again after that. The return is due by the 28th day after the tax period ends.",
+   "j": "stage-board.fb69ab2726.js",
+   "c": "stage-board.119e3a3e4b.css",
+   "k": 1,
+   "v": [
+    "tap:Next day"
+   ],
+   "h": [
+    859,
+    1312,
+    86,
+    139
+   ]
+  },
+  "send-desk": {
+   "t": "Can you write an e-invoice that goes through?",
+   "i": "An old teleprinter with a whole UAE e-invoice in it: all 51 required fields, each one open to change. Press Send and every box is checked by the real rules. It comes out as the real file, or it comes back with the reasons.",
+   "a": "A standard tax invoice sent as an e-invoice in the UAE has 51 required fields, and one wrong field is enough to send it back: a tax number that hasn’t got 15 digits, an address without a city or a date in the future. Clean customer and item lists prevent most of it.",
+   "j": "send-desk.0e78303a20.js",
+   "c": "send-desk.b4bcb8c21f.css",
+   "k": 1,
+   "v": [
+    "tap:Send"
+   ],
+   "h": [
+    1242,
+    1938,
+    86,
+    162
+   ]
+  },
+  "drill-book": {
+   "t": "Sales went up. Why didn’t the profit?",
+   "i": "A walnut cabinet whose trays slide out of each other. Pull a line of the profit and loss and out come its accounts, its entries and the paper itself, with last year beside each one.",
+   "a": "Usually because costs rose more than sales. Compare each cost with last year, start with the biggest change, and open the entries and bills behind it. Look for dearer materials, new staff, higher rent, or a machine wrongly recorded as a repair.",
+   "j": "drill-book.982e480db6.js",
+   "c": "drill-book.026bd58586.css",
+   "k": 1,
+   "v": [
+    "tap:Repairs"
+   ],
+   "h": [
+    855,
+    930,
+    86,
+    140
+   ]
+  },
+  "company-year": {
+   "t": "Can you run a company for one year?",
+   "i": "A walnut and brass machine with a drum of twelve months. Pick one of three lit shop fronts, answer one card a month, and see at the end why profit and cash are two different things.",
+   "a": "A company can make a profit and still run out of cash, because customers pay late, stock is paid for early, and the VAT and tax money in the bank was never its own. Plan the cash as carefully as the sales.",
+   "j": "company-year.9728c17622.js",
+   "c": "company-year.ee53fd2056.css",
+   "k": 1,
+   "h": [
+    834,
+    1280,
+    86,
+    140
+   ]
+  },
+  "harbour-chain": {
+   "t": "Which VAT do your goods get?",
+   "i": "A yellow harbour crane and one wooden crate. Carry it from the mainland to a free zone, a designated zone, Saudi Arabia or further, and it gets its VAT stamp and the paper you must keep.",
+   "a": "Goods sold inside the UAE have 5% VAT, also when they go into a designated zone. Exports are 0% if they leave within 90 days and you keep the customs papers. Goods coming in have 5% import VAT. Goods staying between designated zones for resale have none.",
+   "j": "harbour-chain.7da33c4cfc.js",
+   "c": "harbour-chain.913ad89598.css",
+   "k": 1,
+   "v": [
+    "tap:Saudi Arabia"
+   ],
+   "h": [
+    865,
+    1162,
+    60,
+    86
+   ]
+  },
+  "staff-locker": {
+   "t": "Can you claim the VAT on staff benefits?",
+   "i": "A row of staff lockers with ten things a company pays for. A door opens green, red or empty, or it stops half way and asks you one question first.",
+   "a": "Health insurance: yes. Housing, phones and parking: only if the work needs them and the paperwork fits FTA Decision 17. Gym cards and staff parties: no. Flights home and cash have no VAT to claim. Always keep the tax invoice.",
+   "j": "staff-locker.cf1ac02bfd.js",
+   "c": "staff-locker.10bca7faa9.css",
+   "k": 1,
+   "v": [
+    "tap:Phone 3"
+   ],
+   "h": [
+    912,
+    967,
+    86,
+    162
+   ]
+  },
+  "rule-flaps": {
+   "t": "Which VAT answers changed?",
+   "i": "An old station board with nine everyday VAT questions and one heavy lever for the date. Pull it from before October 2026 to 2028 and only the answers that changed turn over.",
+   "a": "Five of nine everyday answers changed on 1 October 2026: staff rooms, staff phones, packages, medical goods and used goods. Cash above AED 100,000 follows on 1 January 2027, and the claim for partly exempt companies in 2028.",
+   "j": "rule-flaps.e9e0c49a99.js",
+   "c": "rule-flaps.e507e0421e.css",
+   "k": 1,
+   "v": [
+    "tap:Claim VAT on AED 150,000"
+   ],
+   "h": [
+    840,
+    1192,
+    86,
+    86
+   ]
+  },
+  "signal-box": {
+   "t": "Debit or credit?",
+   "i": "A small steam train for every payment. Pull the right account to the right side, and when both sides weigh the same, the train leaves.",
+   "a": "Debit shows where the value went, and credit shows where it came from. If you pay AED 6,000 rent from the bank, debit rent and credit the bank with AED 6,000. The two sides must always be equal.",
+   "j": "signal-box.a9289cb141.js",
+   "c": "signal-box.2745044277.css",
+   "k": 1,
+   "v": [
+    "tap:Bank: debit"
+   ],
+   "h": [
+    896,
+    1078,
+    142,
+    196
+   ]
+  },
+  "plain-press": {
+   "t": "What does the tax law really say?",
+   "i": "A small printing press. On the left a real sentence from a UAE tax law in lead type, in a walnut frame. Pull the ink roller across and it prints in plain words.",
+   "a": "Some everyday rules in plain words: send the VAT invoice within 14 days of the sale, pay Corporate Tax within nine months of your year end, and count only half of client entertainment as a cost for tax. The Arabic text is the law.",
+   "j": "plain-press.cc89117bba.js",
+   "c": "plain-press.3d8b64cdf4.css",
+   "k": 1,
+   "v": [
+    "tap:Print it"
+   ],
+   "h": [
+    942,
+    1277,
+    60,
+    86
+   ]
+  },
+  "then-and-now": {
+   "t": "What changed in UAE tax from 2017 to 2027?",
+   "i": "An accountant’s desk behind a sliding pane of glass. Pull it across, and each thing on the desk changes on the day its rule began.",
+   "a": "VAT at 5% started on 1 January 2018, and Corporate Tax applies to years starting on or after 1 June 2023. E-invoicing between businesses starts on 1 January 2027 with revenue of AED 50 million or more, and on 1 July 2027 below it.",
+   "j": "then-and-now.95ef8fe0fd.js",
+   "c": "then-and-now.79851edc73.css",
+   "k": 1,
+   "v": [
+    "drag:.tn__grip:220:0"
+   ],
+   "h": [
+    858,
+    985,
+    113,
+    188
+   ]
+  },
+  "trade-sign": {
+   "t": "What accounts does your type of business need?",
+   "i": "A lit revolving shop sign with six trades, beside four brass dials on a walnut board. Turn the sign and the dials move one after the other, or cover it and guess the trade from them.",
+   "a": "Every business needs accounts for sales, costs, unpaid invoices and VAT. The focus differs: a trader follows the cost of goods, a builder the profit on each job, a restaurant its daily sales and food cost, and a property company its 5%, 0% and exempt income.",
+   "j": "trade-sign.44444dbd7b.js",
+   "c": "trade-sign.50e34426eb.css",
+   "k": 1,
+   "v": [
+    "tap:Construction|The next trade"
+   ],
+   "h": [
+    841,
+    1241,
+    113,
+    188
+   ]
+  },
+  "month-lap": {
+   "t": "How does monthly bookkeeping work?",
+   "i": "A letter tray with six levels, one for each step of a month of bookkeeping. Hand in the folder, answer the question, and see what piles up behind it when you don’t.",
+   "a": "You send the papers, each sale and cost is entered, and the entries are matched with the bank statement. Then you answer questions about payments with no paper, the work is reviewed, and you get the month’s report.",
+   "j": "month-lap.4302e45312.js",
+   "c": "month-lap.99e3236ced.css",
+   "k": 1,
+   "v": [
+    "tap:Hand in January"
+   ],
+   "h": [
+    856,
+    1072,
+    86,
+    162
+   ]
+  },
+  "zone-stamp": {
+   "t": "Does your emirate or free zone change your tax?",
+   "i": "A wooden hand stamp with two bands, one for the emirate and one for the kind of place. Press it on a card and see what your address changes.",
+   "a": "On the mainland, your emirate registers the company. In a free zone, the zone does, and you need audited accounts at any size if you use the 0% Corporate Tax rate. Your emirate also decides which line of box 1 your 5% sales go on.",
+   "j": "zone-stamp.bb82d7e6c0.js",
+   "c": "zone-stamp.63e0f00e42.css",
+   "k": 1,
+   "y": 1,
+   "v": [
+    "tap:Emirate: next"
+   ],
+   "h": [
+    849,
+    1245,
+    113,
+    166
+   ]
+  },
+  "invoice-maker": {
+   "t": "Is your tax invoice complete?",
+   "i": "Type your invoice on the paper itself, on a walnut desk. A stamp press over it prints “Tax invoice” only when everything the law asks for is there.",
+   "a": "A UAE tax invoice needs the words “Tax Invoice”, both names, addresses and TRNs, a number, the dates, each item with quantity, price and VAT rate, and the VAT and total in dirhams. Up to AED 10,000, a shorter one is enough.",
+   "j": "invoice-maker.c04b60a416.js",
+   "c": "invoice-maker.066cff4c4e.css",
+   "k": 1
+  },
+  "bank-sorter": {
+   "t": "Where did the money in your bank go?",
+   "i": "Open a bank statement saved as CSV. Every line drops as a paper slip into a labelled wooden tray, the running balance proves nothing was misread, and you download the sorted list for Excel.",
+   "a": "A bank statement sorter puts every line of your statement into an account, such as sales, rent, salaries or suppliers. Open the CSV file from your bank. The tool checks the balance, lists the invoices to find and flags payments that may have been made twice.",
+   "j": "bank-sorter.445cd52d50.js",
+   "c": "bank-sorter.c8eb75326c.css",
+   "k": 1
+  },
+  "cash-planner": {
+   "t": "Will your cash last 13 weeks?",
+   "i": "A glass channel with thirteen chambers. The water is your money. Put in what comes in and what goes out, and move payments until no chamber runs dry.",
+   "a": "Start with the money in your bank today. For each of the next 13 weeks, add what customers will pay and take off salaries, rent, suppliers, loans, VAT and Corporate Tax. The first week below zero shows when you run short, and by how much.",
+   "j": "cash-planner.66239825f7.js",
+   "c": "cash-planner.e6459e47b5.css",
+   "k": 1,
+   "y": 1
+  },
+  "einvoice-reader": {
+   "t": "What does this e-invoice file say?",
+   "i": "A brass ruler on a desk, half on paper and half on code. Open the XML file, pull the ruler down, and read it as a normal invoice, with a first check beside it.",
+   "a": "Open the XML file in this reader and it shows as a normal invoice. A first check points at wrong TRNs, sums that don’t add up and missing fields. The official check is done by an accredited service provider. Nothing is uploaded.",
+   "j": "einvoice-reader.e93831ef59.js",
+   "c": "einvoice-reader.3144bf0ee2.css",
+   "k": 1
+  },
+  "year-planner": {
+   "t": "Put your 2027 on the wall",
+   "i": "A wall planner in a walnut frame. Choose your year end and VAT months, the magnets land on your dates, and you print it for the wall.",
+   "a": "In 2027, UAE VAT returns are due within 28 days after each tax period, and Corporate Tax within nine months after your year end. Choose both, and the planner puts every date on one sheet to print or save to your phone.",
+   "j": "year-planner.acd7ae578e.js",
+   "c": "year-planner.b2ba1128d5.css",
+   "k": 1,
+   "y": 1
+  },
+  "penalty-calculator": {
+   "t": "What does being late cost?",
+   "i": "A petrol adding machine on a walnut desk. Press what is late, and its paper roll prints the penalty line by line with the rule, and what changes if you act today.",
+   "a": "A late UAE VAT return costs AED 1,000, or AED 2,000 if repeated within 24 months. Late VAT costs 14% a year, by the month. Late Corporate Tax registration costs AED 10,000, cancelled if your first return is sent within seven months.",
+   "j": "penalty-calculator.7595135478.js",
+   "c": "penalty-calculator.fc6ed67124.css",
+   "k": 1,
+   "y": 1
+  },
+  "vat-return": {
+   "t": "What goes in which box?",
+   "i": "A walnut sorting tray with the 14 boxes of the VAT return. Paste your sales and purchases, and each paper drops into its box. A brass plate shows what you pay.",
+   "a": "A UAE VAT return calculator puts your sales and purchases in the 14 boxes of the VAT return. Paste your lists, answer what is missing, and see what you pay or claim and the due date. You then file the return in EmaraTax.",
+   "j": "vat-return.cec9f2551b.js",
+   "c": "vat-return.aaa9512df9.css",
+   "k": 1,
+   "y": 1
+  },
+  "tb-reader": {
+   "t": "What do your books say?",
+   "i": "Paste a trial balance. Every account lands on its line of a sheet of accounts on a desk, and you get a profit and loss, a balance sheet and a list of what to look at.",
+   "a": "Paste a trial balance from Tally, Zoho Books, QuickBooks or Excel. The tool checks that it balances, puts each account on a line and shows a profit and loss and a balance sheet. These are not audited accounts.",
+   "j": "tb-reader.85a06092a7.js",
+   "c": "tb-reader.44f8ce7d09.css",
+   "k": 1,
+   "y": 1
+  },
+  "who-owes": {
+   "t": "Who owes you money, and how late is it?",
+   "i": "Paste your open invoices. Every customer gets a wooden drawer, and it slides out further the later they are. A polite reminder is ready for each one.",
+   "a": "Paste your open invoices and each customer is sorted by days late: not due, 1 to 30, 31 to 60, 61 to 90 and over 90. You see the total and your biggest risk, and get a polite reminder in English or Arabic.",
+   "j": "who-owes.e397630dab.js",
+   "c": "who-owes.aadf4ca40b.css",
+   "k": 1
+  },
+  "asset-labels": {
+   "t": "What does your company own, and what is it worth now?",
+   "i": "A label press on a walnut bench. Type what the company owns and press. Each thing gets a numbered label with a code to scan, a line in the register and its wear for the year.",
+   "a": "Type or paste what your company owns. Each thing gets a number, a label with a QR code to print, and a line in a register with its yearly wear and its worth at your year end. You can count everything on your phone.",
+   "j": "asset-labels.8009a3b52b.js",
+   "c": "asset-labels.b53f1e15e7.css",
+   "k": 1,
+   "y": 1
+  },
+  "cheque-writer": {
+   "t": "How do you write this amount on a cheque?",
+   "i": "A cheque on a desk fills itself in. A pen writes the amount in words, in English or in Arabic, and a year of rent cheques becomes one list for your file.",
+   "a": "Write the amount in words first, then the word only. AED 1,250.50 is “One thousand two hundred and fifty dirhams and fifty fils only”. Under UAE law the words count if they differ from the figures. Present a cheque within six months of its date.",
+   "j": "cheque-writer.924c369622.js",
+   "c": "cheque-writer.faa49bb187.css",
+   "k": 1
+  },
+  "lease-schedule": {
+   "t": "What does your lease look like in the books?",
+   "i": "A model of the office and a pile of rent cheques on a walnut desk: what you may use, and what you owe. Pay a year, and the lights go out floor by floor while the pile goes down.",
+   "a": "Under IFRS 16 you add up the rent still to pay at today’s value, using your borrowing rate. That is the lease liability. The asset is that plus rent and costs paid at the start. Leases up to 12 months can stay a plain expense.",
+   "j": "lease-schedule.77ad3e683f.js",
+   "c": "lease-schedule.61937fe48f.css",
+   "k": 1,
+   "y": 1
+  },
+  "payslip-maker": {
+   "t": "What do you pay your people?",
+   "i": "Wage envelopes on a walnut desk, one for each person. Open one, and the payslip slides out for you to type on. The window of the envelope shows what they get.",
+   "a": "A UAE payslip shows the basic wage, allowances, overtime, deductions and net pay for the month. Overtime is basic pay plus 25%, or 50% at night. Deductions can’t pass half the wage. Private sector wages are due on the first of the next month.",
+   "j": "payslip-maker.36796ca972.js",
+   "c": "payslip-maker.c003c7ced0.css",
+   "k": 1,
+   "y": 1
+  },
+  "ct-computation": {
+   "t": "How much Corporate Tax do you pay?",
+   "i": "A tax computation on cream paper, on a walnut desk. Answer a question and its line is printed on the paper, from the profit in the books down to the tax on a brass plate.",
+   "a": "UAE Corporate Tax is 9% of taxable income above AED 375,000. Taxable income is the profit in your books plus costs that don’t count, less untaxed income and old losses. Return and payment are due within nine months after the tax period ends.",
+   "j": "ct-computation.0adc167590.js",
+   "c": "ct-computation.c065f56860.css",
+   "k": 1,
+   "y": 1
+  },
+  "business-value": {
+   "t": "What could your business be worth?",
+   "i": "Three steel rules with one scale: what the business earns, the cash it will bring and what it owns. Slide the jaws, and a glass plate drops where the three meet.",
+   "a": "Look at a business in three ways: what it earns in a normal year times a multiple, the cash it will bring, and what it owns less its bills. Where they meet is a first range. Take off loans and add cash for the shares.",
+   "j": "business-value.d0774366d4.js",
+   "c": "business-value.d8cd122fec.css",
+   "k": 1,
+   "y": 1
+  },
+  "price-setter": {
+   "t": "Does your price pay the rent?",
+   "i": "A label printer on a walnut shop shelf prints your price and shows what is inside it. On the shelf below, the plain boxes pay the rent and salaries, and only the blue ones are yours.",
+   "a": "Take the price without VAT, less the cost and any app or card fee. Divide your monthly rent, salaries and other fixed costs by what is left. That is how many you must sell each month to break even.",
+   "j": "price-setter.4306f78a72.js",
+   "c": "price-setter.55b1542616.css",
+   "k": 1,
+   "y": 1
+  },
+  "exempt-stamp": {
+   "t": "Who can be exempt from Corporate Tax?",
+   "i": "A wax seal and a candle that counts the days. Press the seal while the wax is soft, then break a condition and watch the seal crack.",
+   "a": "Government bodies are exempt from Corporate Tax without asking. Public benefit bodies register and need a Cabinet listing. Funds, and companies wholly owned by a fund or government body, register, then ask the FTA within 90 working days after the tax year. One broken condition normally loses the whole year.",
+   "j": "exempt-stamp.ffc8fc27fe.js",
+   "c": "exempt-stamp.f39be3df62.css",
+   "k": 1,
+   "y": 1,
+   "v": [
+    "tap:Press the seal"
+   ],
+   "h": [
+    808,
+    1493,
+    60,
+    86
+   ]
+  },
+  "closed-counter": {
+   "t": "Do you still send economic substance reports?",
+   "i": "Six counters, one for each year, with steel shutters. Press the year your letter names: its shutter rolls up, or it rattles and stays shut, and you read what can still be asked.",
+   "a": "Economic substance reports covered 2019 to 2022 only. Later years are cancelled, fines included. The FTA has six years after a year ends to check it, so keep what you sent for six years.",
+   "j": "closed-counter.5dc6e71c53.js",
+   "c": "closed-counter.c17da6e714.css",
+   "k": 1,
+   "v": [
+    "tap:2019"
+   ],
+   "h": [
+    912,
+    1315,
+    113,
+    166
+   ]
+  },
+  "tick-ruler": {
+   "t": "How do you do a bank reconciliation?",
+   "i": "The bank statement and the books lie side by side. A steel ruler goes down both, line by line. Every pair that matches gets a tick, and the ruler stops where they differ.",
+   "a": "Match every line of the bank statement with an invoice, bill or receipt in your books for the same month. Find the reason for each difference, such as a missing bill, a card fee or a receipt entered twice, and correct the books.",
+   "j": "tick-ruler.99c30cac76.js",
+   "c": "tick-ruler.2e58a28929.css",
+   "k": 1,
+   "v": [
+    "slide:Move the ruler:0.3"
+   ],
+   "h": [
+    937,
+    1412,
+    86,
+    166
+   ]
+  },
+  "company-panel": {
+   "t": "Put your company on the panel",
+   "i": "Turn the knobs to your own sales, profit and staff. The instruments show what the UAE tax rules ask of a company like yours, with your dates and what to put aside.",
+   "a": "Almost every UAE company has to register for Corporate Tax, whatever its size. It must register for VAT when taxable sales pass AED 375,000 in 12 months. Corporate Tax is normally 9% on taxable income above AED 375,000.",
+   "j": "company-panel.37066422ea.js",
+   "c": "company-panel.75a2f0831f.css",
+   "k": 1,
+   "h": [
+    1776,
+    3365
+   ]
+  }
+ }
+}

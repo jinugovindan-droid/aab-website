@@ -4,39 +4,56 @@
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="robots" content="noindex"/>
-  <title>Page not found — Authentic Accounting</title>
+  <title>Page not found | Authentic Accounting</title>
+  <link rel="stylesheet" href="/styles/fonts.css"/>
   <style>
-    :root { --charcoal:#1A1A2E; --cyan:#00B0F0; --cyan-700:#00B0F0; --steel:#6E7887; --rule:#E4E5E7; }
     * { box-sizing: border-box; margin: 0; }
-    body { font-family: Inter, -apple-system, "Segoe UI", Arial, sans-serif; color: var(--charcoal); background:#fff;
-           min-height:100vh; display:flex; align-items:center; justify-content:center; padding:24px; }
-    .card { max-width:560px; width:100%; border:1px solid var(--rule); border-top:3px solid var(--cyan); padding:48px 40px; text-align:center; }
-    .card img { height:64px; margin:0 auto 28px; display:block; }
-    .code { font-size:13px; letter-spacing:.14em; color:var(--cyan-700); font-weight:600; text-transform:uppercase; }
-    h1 { font-size:clamp(28px,6vw,40px); line-height:1.1; margin:10px 0 14px; text-transform:uppercase; letter-spacing:.01em; }
-    p { color:var(--steel); font-size:15px; line-height:1.6; }
-    .links { margin-top:28px; display:flex; gap:10px 22px; justify-content:center; flex-wrap:wrap; }
-    .links a { color:var(--cyan-700); font-weight:600; font-size:14px; text-decoration:none; }
-    .links a:hover { text-decoration:underline; }
-    .btn { display:inline-block; margin-top:26px; background:var(--charcoal); color:var(--cyan); border:1px solid var(--cyan); font-weight:600; font-size:14px;
-           padding:12px 22px; text-decoration:none; }
+    body { font: 400 17px/1.6 Inter, -apple-system, "Segoe UI", Arial, sans-serif; color: #1A1A2E; background: #ECF7FC; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px; }
+    main { max-width: 640px; width: 100%; background: #fff; border-radius: 14px; overflow: hidden; }
+    .art { display: block; width: 100%; height: auto; }
+    .in { padding: 32px 36px 36px; }
+    .logo { height: 44px; display: block; margin-bottom: 24px; }
+    h1 { font-family: "Bricolage Grotesque", Inter, sans-serif; font-size: clamp(28px, 6vw, 38px); line-height: 1.15; letter-spacing: -0.015em; margin-bottom: 12px; }
+    p { color: #4A5260; }
+    .btn { display: inline-block; margin: 24px 0 26px; background: #0A7CA8; color: #fff; font-weight: 600; font-size: 16px; padding: 13px 22px; border-radius: 10px; text-decoration: none; }
+    .in > nav, main > nav { border-top: 1px solid #E4E5E7; padding-top: 18px; display: flex; gap: 8px 22px; flex-wrap: wrap; }
+    body.is-maze { display: block; padding: 0 0 40px; } .is-maze main { max-width: none; background: none; border-radius: 0; overflow: visible; } .is-maze .art, .is-maze .in > h1, .is-maze .in > p, .is-maze .in > .btn { display: none; } .is-maze .in { max-width: 1200px; margin: 0 auto; padding: 22px 32px 0; } .is-maze .logo { margin: 0; } .is-maze main > nav { max-width: 1136px; margin: 26px auto 0; justify-content: flex-start; } #maze { margin: 0; }
+    @media (max-width: 760px) { .is-maze .in { padding: 16px 20px 0; } .is-maze .logo { margin-bottom: 14px; } .is-maze main > nav { margin: 20px 20px 0; } }
+    .in > nav a, main > nav a { color: #0A7CA8; font-weight: 600; font-size: 15px; padding: 6px 0; }
   </style>
 </head>
 <body>
-  <main class="card">
-    <img src="/assets/logos/aab-short-eng-classic.png" alt="Authentic Accounting"/>
-    <div class="code">404 · Page not found</div>
-    <h1>This page doesn&rsquo;t reconcile.</h1>
-    <p>The address may have changed or never existed. Everything we publish is one click away below.</p>
-    <a class="btn" href="/">Go to the homepage</a>
-    <nav class="links" aria-label="Popular pages">
-      <a href="/services">Services</a>
-      <a href="/services/corporate-tax">Corporate Tax</a>
-      <a href="/services/vat">VAT</a>
-      <a href="/e-invoicing">E-Invoicing</a>
-      <a href="/insights">Insights</a>
-      <a href="/contact">Contact</a>
-    </nav>
+  <main>
+    <img class="art" src="/assets/drawings/uae-row.svg" width="960" height="480" alt=""/>
+    <div class="in">
+      <a href="/"><img class="logo" src="/assets/logos/aab-short-eng-classic.png" alt="Authentic Accounting home"/></a>
+      <h1>This page isn&rsquo;t here</h1>
+      <p>It may have moved, or the address has a typo. You can go back to the start, or call us on <a href="tel:+97143960399" style="color:inherit;font-weight:600;white-space:nowrap">04 396 0399</a>.</p>
+      <a class="btn" href="/">Go to the home page</a>
+      <nav aria-label="Popular pages">
+        <a href="/services">Services</a>
+        <a href="/services/vat">VAT</a>
+        <a href="/services/corporate-tax">Corporate Tax</a>
+        <a href="/dates">Tax dates</a>
+        <a href="/e-invoicing">E-invoicing</a>
+        <a href="/insights">Insights</a>
+        <a href="/contact">Contact</a>
+      </nav>
+    </div>
   </main>
+  <!-- The words above are the page. If the browser can, the marble maze (scripts/trials/tilt-maze.jsx) takes the place of the picture. File names between the marks: scripts/build-play.mjs. -->
+  <script>
+  /*maze*/var F = ["/assets/vendor/react-18.3.1.min.js","/assets/vendor/react-dom-18.3.1.min.js","/dist/play/base.7d32f1aca6.css","/dist/play/tilt-maze.4248ae3f53.css","/dist/play/tilt-maze.b90e5cdfbd.js"];/*end*/
+  (function () {
+    if (!F.length) return;
+    function js(u) { return new Promise(function (ok, no) { var s = document.createElement('script'); s.src = u; s.onload = ok; s.onerror = no; document.head.appendChild(s); }); }
+    function css(u) { return new Promise(function (ok, no) { var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = u; l.onload = ok; l.onerror = no; document.head.appendChild(l); }); }
+    js(F[0]).then(function () { return js(F[1]); }).then(function () { return Promise.all([css('/styles/tokens.css').then(function () { return css('/styles/site.css'); }).then(function () { return css(F[2]); }).then(function () { return css(F[3]); }), js(F[4])]); }).then(function () {
+      var M = window.AAPlayModels && window.AAPlayModels['tilt-maze']; if (!M) return;
+      var d = document.createElement('div'), inn = document.querySelector('.in'); d.id = 'maze'; d.className = 'tr'; inn.insertBefore(d, inn.querySelector('h1')); document.body.className = 'is-maze';
+      document.querySelector('main').appendChild(d); document.querySelector('main').appendChild(inn.querySelector('nav')); ReactDOM.createRoot(d).render(React.createElement(M));
+    }).catch(function () { document.body.className = ''; });
+  })();
+  </script>
 </body>
 </html>

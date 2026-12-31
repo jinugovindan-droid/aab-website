@@ -15,6 +15,14 @@ node_modules/
 package.json
 package-lock.json
 
+# Tools for working on the site, not part of it.
+tests/
+start-dev-site.py
+Open draft site.cmd
+
 # LinkedIn post visuals are attachments for social, not site assets — nothing
 # on the site links to them, so they do not need deploying.
 assets/linkedin/
+
+# Trial models are for the draft only.
+trial/

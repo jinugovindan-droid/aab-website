@@ -72,9 +72,9 @@
      ========================================================== */
 
   /* Families */
-  --aa-font-display:    'Oswald', 'Archivo', 'Antique Olive', 'Helvetica Neue Condensed', sans-serif;
+  --aa-font-display:    'Bricolage Grotesque', 'Bricolage as Arial', 'Bricolage as Roboto', 'Archivo', 'Antique Olive', 'Helvetica Neue Condensed', sans-serif;
   --aa-font-display-alt:'Archivo', 'Helvetica Neue', sans-serif;
-  --aa-font-sans:       'Inter', 'Helvetica Neue', Arial, sans-serif;
+  --aa-font-sans:       'Inter', 'Inter as Arial', 'Inter as Roboto', 'Helvetica Neue', Arial, sans-serif;
   --aa-font-mono:       'IBM Plex Mono', 'SF Mono', Menlo, Consolas, monospace;
 
   /* Weights */
@@ -361,5 +361,6 @@ code, .aa-mono, .aa-num {
    REDUCED MOTION
    ============================================================ */
 @media (prefers-reduced-motion: reduce) {
-  * { transition: none !important; animation: none !important; }
+  /* .aa-dev is set only in the draft: the office server has Windows animations off, and the team looks at the draft there. :where adds no weight, so the exceptions in site.css still win. */
+  :where(html:not(.aa-dev)) *, :where(html:not(.aa-dev)) { transition: none !important; animation: none !important; }
 }

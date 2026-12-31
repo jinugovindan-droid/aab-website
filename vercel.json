@@ -48,7 +48,7 @@
     },
     {
       "source": "/vat-de-registration-in-uae",
-      "destination": "/services/vat-registration",
+      "destination": "/services/vat-deregistration",
       "permanent": true
     },
     {

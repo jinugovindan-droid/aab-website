@@ -42,3 +42,9 @@ Do not open `index.html` directly as a `file://` URL; use a local server so scri
 
 `index.html` is the new home page. It is built from the redesign, not here: `node scripts/build-home-release.mjs` in the redesign folder writes it, with `dist/home`, `dist/play`, `assets/drawings` and `assets/play`.
 The template of all the other pages is the old home page, kept in `scripts/home-classic.html`. After publishing a note here, run the home build again so that it shows among the latest three.
+
+## The whole site since 31 December 2026
+
+Every page, `dist/`, `styles/` and `assets/` here are finished files made from the redesign, which is kept in its own folder and is not in this repository
+(`node scripts/build-release.mjs`, then `node scripts/build-release.mjs copy`, both run there). The older `scripts/` and `tests/` in this repository
+are kept for history: running them would put the old site back. To undo the change of 31 December 2026, revert that one commit.
