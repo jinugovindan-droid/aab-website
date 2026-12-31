@@ -1718,7 +1718,9 @@ def tool_script_tags(slugs):
 
 
 def main():
-    with open(os.path.join(ROOT, "index.html"), encoding="utf-8") as f:
+    # The template of every page below home. index.html itself is the new home page since 31 Dec 2026 and is
+    # built from the redesign (its scripts/build-home-release.mjs), so this script never writes it.
+    with open(os.path.join(ROOT, "scripts", "home-classic.html"), encoding="utf-8") as f:
         template = f.read()
 
     written = []
@@ -1814,13 +1816,6 @@ def main():
             )
         written.append(write(path, html))
 
-    # Home (the root index.html is the template): only refresh its #root crawlable
-    # body in place, leaving the head/markers pristine so it stays a clean template.
-    home_html = inject_root(template, seo_body("home"))
-    with open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8", newline="\n") as f:
-        f.write(home_html)
-    written.append("index.html (home)")
-
     n_urls = write_sitemap()
     print("Prerendered %d routes:" % len(written))
     for w in written:
@@ -1831,7 +1826,6 @@ def main():
     # noindex) — snapshot must expect the file count, not the sitemap count.
     manifest = [PAGE_TO_PATH[k] for k in PAGE_TO_PATH if k != "home"]
     manifest += ["/insights/" + a["slug"] for a in INSIGHTS]
-    manifest += ["/"]
     with open(os.path.join(ROOT, ".routes-manifest.json"), "w", encoding="utf-8", newline="\n") as mf:
         json.dump(sorted(manifest), mf, indent=1)
     print("Wrote .routes-manifest.json with %d routes" % len(manifest))

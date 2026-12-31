@@ -83,6 +83,8 @@ function AppRoot() {
 
   const navigateTo = (next, nextSlug) => {
     const id = VALID_PAGES.has(next) ? next : 'home';
+    // The home page is a page of its own since 31 Dec 2026 (dist/home, built from the redesign), so going there is a real page load.
+    if (id === 'home') { window.location.assign('/'); return; }
     const slug = id === 'insight' ? (nextSlug || null) : null;
     setPageState(id);
     setInsightSlug(slug);
@@ -96,6 +98,7 @@ function AppRoot() {
 
   useEffect(() => {
     const syncFromUrl = () => {
+      if (window.location.pathname === '/') { window.location.reload(); return; } // the home page is not in this bundle's care any more
       setPageState(pageFromLocation());
       setInsightSlug(slugFromLocation());
     };

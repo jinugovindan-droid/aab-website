@@ -60,7 +60,7 @@ async function findRoutes() {
     }
   }
   await walk(ROOT, '');
-  routes.push({ url: '/', file: join(ROOT, 'index.html') }); // home template last
+  // Not the home page: since 31 Dec 2026 it is built from the redesign (its scripts/build-home-release.mjs).
   return routes;
 }
 
@@ -294,10 +294,10 @@ if (prevSitemap) {
 // cached old bundle, so a brand-new article rendered as the previous one.
 // Cheap to check, expensive to miss.
 {
-  const built = await readFile(join(ROOT, 'index.html'), 'utf8');
+  const built = await readFile(join(ROOT, 'scripts/home-classic.html'), 'utf8');
   const want = (built.match(/dist\/app\.min\.js\?v=([a-z0-9]+)/) || [])[1];
   if (!want) {
-    console.error('\nCANNOT VERIFY: no versioned bundle reference in index.html.');
+    console.error('\nCANNOT VERIFY: no versioned bundle reference in scripts/home-classic.html.');
     process.exit(1);
   }
   const stale = [];

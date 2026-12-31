@@ -238,7 +238,9 @@ await writeFile('dist/app.min.js', runtimeMaps + min, 'utf8');
 // whenever the bytes do, so replacing the artwork is enough on its own.
 const STAMPED = ['dist/app.min.js', 'styles/site.css', 'styles/tokens.css', 'styles/fonts.css', 'assets/vendor/lucide-subset.js',
   'assets/logos/favicon.png', 'assets/logos/apple-touch-icon.png'];
-let tpl = await readFile('index.html', 'utf8');
+// Since 31 Dec 2026 index.html is the new home page, built from the redesign (its scripts/build-home-release.mjs).
+// The template of all the other pages is the old home page, kept in scripts/home-classic.html.
+let tpl = await readFile('scripts/home-classic.html', 'utf8');
 const before = tpl;
 for (const asset of STAMPED) {
   let bytes;
@@ -257,4 +259,4 @@ for (const asset of STAMPED) {
   tpl = tpl.replace(new RegExp(`(${asset.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\?v=)[^"']*`, 'g'), `$1${hash}`);
   console.log(`  cache-bust ${asset} -> ?v=${hash}`);
 }
-if (tpl !== before) await writeFile('index.html', tpl, 'utf8');
+if (tpl !== before) await writeFile('scripts/home-classic.html', tpl, 'utf8');

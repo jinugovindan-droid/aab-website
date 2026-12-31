@@ -1,0 +1,52 @@
+/* Shared look of the trial models. Classes start with tr-. Each model adds its own file with its own prefix. */
+.tr { --aa-cyan-text: #08688E; } /* a step darker than the site's: the models stand on a blue wash, and words need 4.5 to 1 there */
+:where(.tr) :is(h1, h2, h3, h4) { text-transform: none; letter-spacing: -0.018em; font-weight: 650; } /* tokens.css prints headings in capitals */
+.tr *, .tr *::before, .tr *::after { box-sizing: border-box; }
+.tr-wrap { max-width: 1200px; margin: 0 auto; padding: 0 32px; width: 100%; }
+.tr-head { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 12px 48px; align-items: end; }
+.tr .tr-h { margin: 0; max-width: none; font-family: var(--aa-font-display); font-size: clamp(31px, 3.2vw, 46px) !important; line-height: 1.1 !important; text-wrap: balance; }
+.tr-lead { margin: 0; font-size: 18px; line-height: 1.55; color: var(--aa-steel-700); text-wrap: pretty; }
+.tr-sets { display: flex; flex-wrap: wrap; gap: 14px 24px; margin-top: 16px; }
+.tr-seg { border: 0; margin: 0; padding: 0; min-width: 0; } .tr-seg legend { padding: 0; margin-bottom: 6px; font-size: 14px; color: var(--aa-steel-700); }
+.tr-seg > div { display: inline-flex; border: 1px solid var(--aa-border-control); border-radius: 8px; background: #fff; overflow: hidden; }
+.tr-seg label { position: relative; padding: 11px 15px; font-size: 14.5px; font-weight: 500; line-height: 1.4; cursor: pointer; white-space: nowrap; text-align: center; } .tr-seg label + label { border-left: 1px solid var(--aa-border-control); }
+.tr-seg label.is-on { background: var(--aa-charcoal); color: #fff; } .tr-seg input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; } .tr-seg label:focus-within { box-shadow: inset 0 0 0 3px #00B0F0; }
+.tr-slides { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px 40px; }
+.tr-slide__top { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; font-size: 14.5px; color: var(--aa-steel-700); } .tr-slide__top strong { font: 650 19px/1.3 var(--aa-font-display); color: var(--aa-charcoal); white-space: nowrap; }
+.tr-slide__row { display: flex; align-items: center; gap: 12px; margin-top: 6px; } .tr-slide__row input { touch-action: pan-y; flex: 1; min-width: 0; height: 32px; margin: 0; accent-color: var(--aa-cyan-text); }
+.tr-slide__row button, .tr-btn { min-width: 44px; height: 44px; border: 1px solid var(--aa-border-control); border-radius: 8px; background: #fff; font: 500 20px/1 var(--aa-font-sans); color: var(--aa-charcoal); cursor: pointer; } .tr-btn { padding: 0 16px; font-size: 14.5px; }
+/* A steel knob in a milled groove, the same on every model that has a slider. --at is the share of the way, set by Slide(). */
+.tr-slide__row input { -webkit-appearance: none; appearance: none; background: none; cursor: grab; } .tr-slide__row input:active { cursor: grabbing; }
+.tr-slide__row input::-webkit-slider-runnable-track { height: 8px; border-radius: 4px; background: linear-gradient(90deg, #0a7ca8, #00b0f0) 0 0 / var(--at, 0%) 100% no-repeat, linear-gradient(180deg, #5d6c76, #8d9aa3); box-shadow: inset 0 1.5px 2.5px rgba(10,30,44,0.6), 0 1px 0 #fff; }
+.tr-slide__row input::-moz-range-track { height: 8px; border-radius: 4px; background: linear-gradient(180deg, #5d6c76, #8d9aa3); box-shadow: inset 0 1.5px 2.5px rgba(10,30,44,0.6), 0 1px 0 #fff; } .tr-slide__row input::-moz-range-progress { height: 8px; border-radius: 4px; background: linear-gradient(90deg, #0a7ca8, #00b0f0); }
+.tr-slide__row input::-webkit-slider-thumb { -webkit-appearance: none; width: 28px; height: 28px; margin-top: -10px; border: 1px solid #6d7a83; border-radius: 50%; background: radial-gradient(circle at 50% 50%, #1a5674 0 4px, transparent 4.8px), conic-gradient(from 30deg, #fff, #aab6bd 12%, #f3f6f7 25%, #8d99a2 40%, #fff 52%, #aab6bd 64%, #f3f6f7 76%, #8d99a2 90%, #fff); box-shadow: 0 1px 0 rgba(255,255,255,0.9) inset, 0 3px 6px rgba(12,41,60,0.45); }
+.tr-slide__row input::-moz-range-thumb { width: 28px; height: 28px; box-sizing: border-box; border: 1px solid #6d7a83; border-radius: 50%; background: radial-gradient(circle at 50% 50%, #1a5674 0 4px, transparent 4.8px), conic-gradient(from 30deg, #fff, #aab6bd 12%, #f3f6f7 25%, #8d99a2 40%, #fff 52%, #aab6bd 64%, #f3f6f7 76%, #8d99a2 90%, #fff); box-shadow: 0 3px 6px rgba(12,41,60,0.45); }
+.tr-slide__row input:focus-visible { outline: 3px solid #00B0F0; outline-offset: 2px; border-radius: 8px; }
+.tr-slide__row button { background: linear-gradient(180deg, #fff, #eef2f4 55%, #d7dfe3); box-shadow: 0 1px 0 #fff inset, 0 2px 3px rgba(12,41,60,0.18); } .tr-slide__row button:active { background: linear-gradient(180deg, #d7dfe3, #eef2f4); box-shadow: inset 0 1px 3px rgba(12,41,60,0.3); }
+.tr-slide__row button[aria-disabled="true"], .tr-btn:disabled { opacity: 0.45; cursor: default; } .tr-btn:hover:not(:disabled) { border-color: var(--aa-charcoal); }
+.tr-stage { position: relative; user-select: none; -webkit-user-select: none; } .tr-stage svg { display: block; overflow: visible; }
+.tr-say { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 16px 64px; margin-top: 18px; }
+.tr .tr-say h2, .tr .tr-say h3 { margin: 0; font: 600 21px/1.3 var(--aa-font-sans) !important; letter-spacing: 0 !important; display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; } .tr-say h2 span, .tr-say h3 span { font-size: 14.5px; font-weight: 600; color: var(--aa-cyan-text); }
+.tr-say > div:first-child { min-height: max(92px, var(--sh, 0px)); } .tr-say p { margin: 6px 0 0; font-size: 17px; line-height: 1.55; color: var(--aa-steel-700); max-width: 40em; }
+.tr-say a { color: var(--aa-cyan-text); font-weight: 600; } .tr-ask a { font-size: 16px; color: #075a7c; } .tr-ask p { font-size: 14.5px; line-height: 1.5; }
+.tr-note { margin-top: 18px; font-size: 14px; line-height: 1.5; color: var(--aa-steel-700); }
+.tr button:focus-visible, .tr a:focus-visible, .tr [tabindex]:focus-visible { outline: 3px solid #00B0F0; outline-offset: 2px; }
+/* The metal and glass, for parts made of HTML */
+.tr-steel { background: linear-gradient(180deg, #fff, #cbd4d9 5%, #f5f7f8 36%, #cdd6da 58%, #a9b5bc 76%, #73828c 95%, #9fabb3); box-shadow: 0 1px 0 rgba(255,255,255,0.9) inset, 0 3px 4px rgba(16,40,56,0.35), 0 16px 22px -4px rgba(16,40,56,0.5); }
+.tr-win { border-radius: 4px; background: linear-gradient(180deg, #0b1f2f, #163f58); color: #fff; box-shadow: inset 0 2px 5px rgba(0,0,0,0.7), 0 1px 0 rgba(255,255,255,0.9); } .tr-win span { font-size: 12.5px; line-height: 1.3; color: #d6e8f1; display: block; } .tr-win strong { font: 650 23px/1.2 var(--aa-font-display); letter-spacing: -0.01em; display: block; }
+@media (max-width: 1000px) { .tr-head, .tr-say { grid-template-columns: 1fr; } .tr-ask { min-height: 48px; } .tr-ask:not(.is-fig) p { display: none; } }
+@media (max-width: 759px) { .tr-wrap { padding: 0 20px; } .tr .tr-h { font-size: clamp(27px, 7.8vw, 33px) !important; } .tr-lead { font-size: 16.5px; line-height: 1.5; } .tr-seg label { padding: 11px 10px; font-size: 13.5px; } .tr-say > div:first-child { min-height: max(130px, var(--shm, 0px)); } }
+/* index */
+@media (max-width: 400px) { .tr-list { grid-template-columns: 1fr; } }
+/* Windows "contrast themes" throw away backgrounds and shadows: buttons get a line round them, and what is chosen a thick one. */
+@media (forced-colors: active) {
+  .tr button, .tr [role="slider"], .tr-win, .tr-seg label { border: 1px solid ButtonText; } .tr rect[role="slider"] { stroke: ButtonText; }
+  .tr button[aria-pressed="true"], .tr button[aria-checked="true"], .tr button.is-on, .tr-seg label.is-on, .tr label:has(input:checked) { border: 4px solid Highlight; }
+  .tr-slide__row input { -webkit-appearance: auto; appearance: auto; }
+  .tr button:disabled, .tr button[aria-disabled="true"] { opacity: 1; border-color: GrayText; color: GrayText; } .tr-seg label:focus-within { outline: 3px solid Highlight; outline-offset: 2px; }
+}
+.tr-calm *, .tr-calm *::before, .tr-calm *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; }
+/* bars that stay on the screen lose their gradient in a contrast theme: without a ground the page shows through their figures */
+@media (forced-colors: active) { .ctc__res, .bvl__now, .prc__now, .im-strip, .psl-strip { background: Canvas !important; border: 1px solid CanvasText; } }
+.tr-top { margin: 14px 0 0; font-size: 15px; line-height: 1.5; color: #43565f; text-align: center; }
+.tr-top button { border: 0; background: none; padding: 6px 2px; font: inherit; font-weight: 600; color: #08719B; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }

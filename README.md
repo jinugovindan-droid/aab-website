@@ -37,3 +37,8 @@ If you see `Address already in use`, another server is still running. Stop it wi
 Use hash URLs (`/#page`) for direct links. Opening `/contact` without the hash will 404 — the site is a single `index.html` with client-side routing.
 
 Do not open `index.html` directly as a `file://` URL; use a local server so scripts and assets load correctly.
+
+## The home page (since 31 Dec 2026)
+
+`index.html` is the new home page. It is built from the redesign, not here: `node scripts/build-home-release.mjs` in the redesign folder writes it, with `dist/home`, `dist/play`, `assets/drawings` and `assets/play`.
+The template of all the other pages is the old home page, kept in `scripts/home-classic.html`. After publishing a note here, run the home build again so that it shows among the latest three.
