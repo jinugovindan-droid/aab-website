@@ -1,3 +1,5 @@
+/* The site has one look, a light one. Without "only", Safari's Adaptive Dark Mode (iOS 27.3, December 2026) and Chrome's auto dark repaint half of a page: light words ended up on light windows (Jinu's phone, 1 January 2027). Check: scripts/qc-dark.mjs */
+:root { color-scheme: light only; }
 /* Site-specific styles layered on top of design system tokens */
 
 * { box-sizing: border-box; }
@@ -1974,7 +1976,7 @@ body.has-cookie .hm-switch { bottom: 76px; }
 .play-over { width: min(1240px, calc(100vw - 32px)); max-width: none; height: min(900px, calc(100dvh - 32px)); max-height: none; margin: auto; padding: 0; border: 0; border-radius: 14px; background: #eef6fa; color: var(--aa-charcoal); overflow: auto; overscroll-behavior: contain; box-shadow: 0 40px 90px -20px rgba(3,20,30,0.6); outline: none; } .play-over::backdrop { background: rgba(6,28,41,0.72); }
 .play-over__bar { position: sticky; top: 0; z-index: 30; display: flex; align-items: center; gap: 8px; padding: 9px 14px; background: #0b2c3f; color: #fff; } .play-over__bar button, .play-over__bar a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; height: 44px; padding: 0 12px; border: 1px solid rgba(255,255,255,0.35); border-radius: 8px; background: none; color: #fff; font: 600 15px/1 var(--aa-font-sans); text-decoration: none; cursor: pointer; } .play-over__bar a { border-color: transparent; text-decoration: underline; text-underline-offset: 3px; } .play-over__bar button:hover, .play-over__bar a:hover { background: rgba(255,255,255,0.14); } .play-over__bar button:first-child, .play-over__bar button:nth-child(2) { font-size: 24px; } .play-over__shut { margin-left: auto; }
 @media (max-width: 760px) { .play-bar { top: 64px; } .play-bar .container { flex-wrap: wrap; gap: 0 12px; padding-block: 8px; } .play-bar__find { flex: 1 1 100%; } .play-bar__find input { width: 100%; } .play-bar p { display: none; } .play-over { width: 100vw; height: 100dvh; margin: 0; border-radius: 0; } }
-.hm-try { background: linear-gradient(#eef6fa, #dfebf2); } .hm-try .play { background: none; } .hm-try__more { display: flex; flex-wrap: wrap; gap: 12px; padding-bottom: 64px; }
+.hm-send .hm-try__more { padding-top: 10px; padding-bottom: 60px; } .hm-try { background: linear-gradient(#eef6fa, #dfebf2); } .hm-try .play { background: none; } .hm-try__more { display: flex; flex-wrap: wrap; gap: 12px; padding-bottom: 64px; }
 
 /* ---- /one-invoice: the sheet travels as you scroll (scripts/page-journey.jsx) ---- */
 .pg--jr { overflow: visible; } .jr { position: relative; background: #0b3a54; color: #fff; } .jr__stage { position: sticky; top: 72px; height: calc(100vh - 72px); overflow: hidden; } .jr__gl { position: absolute; inset: 0; } .jr__gl canvas { display: block; width: 100%; height: 100%; }

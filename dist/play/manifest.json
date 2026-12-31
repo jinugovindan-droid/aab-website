@@ -175,8 +175,8 @@
    "zone-stamp"
   ],
   "e-invoicing": [
-   "invoice-lens",
    "tube-post",
+   "invoice-lens",
    "ticket-machine",
    "send-desk"
   ],
@@ -1478,7 +1478,7 @@
    "t": "What does an accredited service provider (ASP) do?",
    "i": "The glass tube post of an old bank, running between five small buildings. Send an invoice through your provider to your customer and see where a bad one stops.",
    "a": "An ASP is a company approved by the Ministry of Finance. It checks your e-invoice, sends it to your customer’s provider and passes the tax data to the FTA. If something is wrong, the invoice comes back to you.",
-   "j": "tube-post.c8e85b7bc2.js",
+   "j": "tube-post.c577ecf124.js",
    "c": "tube-post.8a43a0bd2d.css",
    "k": 1,
    "v": [
